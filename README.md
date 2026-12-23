@@ -2,7 +2,7 @@
 
 Odborný komentár k slovenskému Obchodnému zákonníku — základnému kódexu obchodného práva Slovenskej republiky upravujúcemu postavenie podnikateľov, obchodné meno a konanie podnikateľa, obchodné tajomstvo, hospodársku súťaž a nekalú súťaž, obchodné spoločnosti a družstvo (verejnú obchodnú spoločnosť, komanditnú spoločnosť, spoločnosť s ručením obmedzeným, akciovú spoločnosť vrátane jednoduchej spoločnosti na akcie, a družstvo — ich založenie, vznik, orgány, zmeny základného imania, zrušenie a zánik) a obchodné záväzkové vzťahy vrátane jednotlivých obchodných zmluvných typov (kúpna zmluva, zmluva o predaji podniku, zmluva o úvere, licenčná zmluva, zmluva o dielo, mandátna a komisionárska zmluva, zasielateľská zmluva, zmluva o preprave veci, zmluva o nájme a prevádzke dopravného prostriedku, zmluva o tichom spoločenstve, bankové zmluvy a ďalšie). Zákon bol prijatý ešte v období ČSFR a po vzniku samostatnej Slovenskej republiky prevzatý a mnohonásobne novelizovaný; zostáva dodnes ústredným predpisom obchodného práva popri Občianskom zákonníku. Zákon nadobudol účinnosť 1. januára 1992. Komentár pokrýva celý normatívny text (§ 1 – § 775) — **915 paragrafových jednotiek** (vrátane väčšieho počtu vložených ustanovení s písmenovým označením, pridaných postupnými novelami).
 
-Konsolidované znenie k **17. 8. 2026**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/1991/513/20260817.html).
+Konsolidované znenie k **17. 12. 2026**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/1991/513/20261217.html). Komentár bol aktualizovaný na znenie účinné od 17. 12. 2026; prepracované boli ustanovenia § 105b. Na Slov-Lexe je už evidované aj budúce znenie účinné od 1. 4. 2027, na ktoré komentár zatiaľ nie je aktualizovaný.
 
 ## Obsah
 

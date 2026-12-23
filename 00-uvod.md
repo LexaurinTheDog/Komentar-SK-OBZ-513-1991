@@ -4,12 +4,12 @@
 
 ## O tomto komentári
 
-Komentár vznikol z **konsolidovaného znenia zo štátneho portálu** [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **17. 8. 2026**). Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol z **konsolidovaného znenia zo štátneho portálu** [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **17. 12. 2026**). Komentár bol aktualizovaný na znenie účinné od 17. 12. 2026; prepracované boli ustanovenia § 105b. Na Slov-Lexe je už evidované aj budúce znenie účinné od 1. 4. 2027, na ktoré komentár zatiaľ nie je aktualizovaný. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
 
 ## Základné údaje
 
 - **Číslo:** 513/1991 Zb., **Účinnosť od:** 1. januára 1992
-- **Konsolidované znenie k:** 17. 8. 2026, **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/1991/513/20260817.html)
+- **Konsolidované znenie k:** 17. 12. 2026, **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/1991/513/20261217.html)
 
 ## Metóda
 
