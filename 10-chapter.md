@@ -31,6 +31,13 @@ Toto ustanovenie zakotvuje generálnu klauzulu zákazu zneužitia práva v obcho
 Diel II
 Niektoré ustanovenia o právnych úkonoch
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/28/2016](https://obcan.justice.sk/content/public/item/a742fb0c-3b0a-4cfc-9d44-59842d9ec7f4) — 20. 4. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-28-2016.md)
+  > „Dovolací súd odkazuje na rozhodnutie Najvyššieho súdu Slovenskej republiky sp. zn. 4Obo/216/96, v ktorom sa vyslovil názor, že hoci pre určenie úrokov z omeškania v obchodných záväzkových vzťahoch platí zmluvná voľnosť, neznamená to, že by bola úplne neobmedzená. Úrok z omeškania má vo svojej podstate zabezpečovaciu funkciu a je akousi paušalizovanou náhradou a má veriteľovi zabezpečiť primeranú satisfakciu za nesplnenie dohodnutých povinností zo strany dlžníka. Táto satisfakcia však nemôže veriteľovi priniesť bezdôvodné zvýhodnenie, preto priznanie dohodnutého úroku v neobmedzenej výške, by mohlo druhej strane zakladať vznik bezdôvodného obohatenia v záujme predídenia ktorému je súd povinný neposkytnúť ochranu ust. § 265 Obchodného zákonníka.“
+  >
+  > „Napokon aj z rozhodnutia Najvyššieho súdu Slovenskej republiky ako dovolacieho súdu sp. zn. 6MObdo/5/2009 vyplýva, že ak výška dohodnutých úrokov podstatnou mierou prevyšuje hornú hranicu úrokovej sadzby, ktorú poskytovali banky v čase dohody účastníkov a nevyžadovali si to okolnosti súvisiace so záväzkom povinnej strany, resp. hroziace dôsledky nesplnenia záväzku, potom by takáto dohoda bola v rozpore so zásadami poctivého obchodného styku a právu z takejto dohody nemožno priznať ochranu.“
+
 ### § 266
 
 **Doslovné znenie:**
@@ -48,6 +55,13 @@ Niektoré ustanovenia o právnych úkonoch
 > (6) Ak podľa tejto časti zákona je rozhodné sídlo, miesto podnikania, miesto závodu alebo prevádzkárne alebo bydlisko strany zmluvy, je rozhodné miesto, ktoré je v zmluve uvedené, dokiaľ nie je zmena oznámená druhej strane.
 
 Ustanovenie predstavuje komplexnú výkladovú úpravu právnych úkonov v obchodných záväzkových vzťahoch a stanovuje hierarchiu výkladových kritérií. Prvým a prioritným kritériom podľa odseku 1 je subjektívny úmysel konajúcej osoby, avšak len vtedy, ak bol tento úmysel adresátovi prejavu známy alebo musel byť známy – ide o tzv. kombinovanú (subjektívno-objektívnu) teóriu výkladu, ktorá zohľadňuje aj legitímne očakávania adresáta. Ak subjektívny úmysel nemožno zistiť alebo nebol adresátovi poznateľný, nastupuje podľa odseku 2 objektivizované kritérium – výklad podľa významu, ktorý by prejavu prikladala rozumná osoba v postavení adresáta, pričom pri obchodných výrazoch sa navyše prihliada na ich zaužívaný význam v obchodnom styku. Odsek 3 rozširuje okruh relevantných okolností o kontextuálne prvky – priebeh predzmluvných rokovaní, doterajšiu prax medzi stranami a ich následné správanie sa po uzavretí zmluvy, čo umožňuje súdu rekonštruovať skutočný zmysel dojednania aj z okolností mimo samotného textu zmluvy. Odsek 4 zakotvuje výkladové pravidlo contra proferentem v obchodnoprávnej podobe – pri viacvýznamovom vyjadrení sa pochybnosť vykladá v neprospech strany, ktorá dvojznačný výraz do rokovania prvá vniesla, čím sa motivuje precíznosť pri formulovaní zmluvných textov. Odsek 5 predstavuje osobitnú spotrebiteľskú ochranu (výklad contra proferentem v prospech spotrebiteľa, bez ohľadu na to, kto výraz použil), ktorá reflektuje smernice EÚ o ochrane spotrebiteľa a je kogentná v prospech spotrebiteľa. Odsek 6 napokon rieši dôkaznú otázku rozhodného miesta (sídla, miesta podnikania, bydliska) tak, že rozhodujúce je miesto uvedené v zmluve, kým zmena nie je oznámená druhej strane, čo chráni dobromyseľnú stranu pred dôsledkami neoznámených zmien na strane partnera (napríklad pri určovaní miesta plnenia peňažného záväzku podľa § 337).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/16/2024](https://obcan.justice.sk/content/public/item/6e20bfba-dad5-49ad-a3ad-d2c382f69c14) — 17. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-16-2024.md)
+  > „Najvyšší súd vo všeobecnosti pripomína, že výklad prejavu vôle podľa interpretačných pravidiel obsiahnutých v § 266 Obchodného zákonníka je potrebný len v prípade, ak prejav vôle konajúcej osoby nie je celkom zrozumiteľný alebo určitý (4Obdo/73/2021).“
+  >
+  > „K tejto interpretácii by bolo dôvodné pristúpiť výlučne za predpokladu, že by súdy pripustili, že význam dotknutých právnych úkonov je aspoň do istej miery nejasný, resp. neurčitý.“
 
 ### § 267
 
@@ -86,6 +100,13 @@ Rokovanie o uzavretí zmluvy
 > (3) Dohoda o určitej časti zmluvy sa môže nahradiť dohodou strán o spôsobe umožňujúcom dodatočné určenie obsahu záväzku, ak tento spôsob nezávisí len od vôle jednej strany. Ak má chýbajúcu časť zmluvy určiť súd alebo určitá osoba, vyžaduje sa, aby dohoda mala písomnú formu, a platí obdobne § 291.
 
 Ustanovenie definuje kritériá, podľa ktorých sa zmluva kvalifikuje ako niektorý z pomenovaných (typových) zmluvných typov upravených v hlave II tretej časti Obchodného zákonníka. Odsek 1 stanovuje, že na aplikáciu osobitnej úpravy konkrétneho zmluvného typu (napríklad kúpnej zmluvy, zmluvy o dielo) postačuje, aby dohodnutý obsah zmluvy zahŕňal podstatné (esenciálne) náležitosti vymedzené v základnom ustanovení daného typu – nie je teda potrebné, aby strany zmluvu výslovne označili jej zákonným názvom, rozhodujúci je materiálny obsah dohody. Odsek 2 potvrdzuje zásadu zmluvnej slobody aj vo vzťahu k tzv. nepomenovaným (inominátnym) zmluvám, ktoré nezodpovedajú žiadnemu zákonom upravenému typu – tie sú platné, pokiaľ strany dostatočne určia predmet svojich záväzkov; ak táto určitosť chýba, zmluva vôbec nevznikne pre nedostatok konsenzu o podstatných náležitostiach. Odsek 3 rieši situáciu neúplnej dohody o niektorej časti zmluvy tak, že ju možno nahradiť mechanizmom dodatočného určenia obsahu, ktorý však nesmie závisieť výlučne od vôle jednej strany (čo by odporovalo požiadavke konsenzu oboch strán); ak má chýbajúci obsah určiť tretia osoba alebo súd, takáto dohoda musí mať písomnú formu a subsidiárne sa použije procesný postup podľa § 291 (napríklad pre prípad, že určenie obsahu treťou osobou zlyhá).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/41/2019](https://www.nsud.sk/data/att/b71/638564.e9462d.pdf) — 30. 7. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-41-2019.md)
+  > „Vzhľadom na vyššie uvedené dovolací súd konštatuje, že priamo zo zákona o podpore vyplýva povinnosť pre poskytovateľa a prijímateľa uzatvoriť zmluvu o poskytnutí NFP podľa ust. § 269 ods. 2 Obchodného zákonníka.“
+  >
+  > „Zmluva o poskytnutí NFP preto predstavuje inominátnu zmluvu. To znamená, že sa nejedná o zmluvu, ktorú by bolo možné subsumovať pod niektorý zo zmluvných typov podľa jej podstatných náležitostí, ktorá skutočnosť však nevylučuje jej platné uzavretie, pokiaľ si účastníci dostatočne určia predmet svojich záväzkov.“
 
 ### § 270
 
@@ -606,6 +627,13 @@ Zánik záväzku jeho splnením
 Oddiel 1
 Spôsob plnenia
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/13/2023](https://obcan.justice.sk/content/public/item/c0ce8e3b-41ae-4896-b684-40e5c367ceba) — 29. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-13-2023.md)
+  > „Právnym dôsledkom uznania záväzku podľa § 323 OBZ je vznik vyvrátiteľnej domnienky, že záväzok v čase jeho uznania existoval a začatie plynutia novej štvorročnej premlčacej doby. Z právnej úpravy uznania záväzku obsiahnutej v § 323 OBZ nevyplýva, že by zákon s uznaním záväzku spájal účinky nahradenia pôvodných záväzkov novým záväzkom (privatívna novácia v zmysle § 570 ods. 1 OZ). Uvedené by bolo možné uskutočniť výlučne dohodou zmluvných strán.“
+  >
+  > „Právna úprava uznania záväzku takýto právny účinok s uznaním záväzku nespája.“
+
 ### § 324
 
 **Doslovné znenie:**
@@ -936,6 +964,15 @@ Ustanovenie upravuje kľúčové hmotnoprávne účinky odstúpenia od zmluvy, k
 
 Oddiel 2
 Niektoré ustanovenia o dodatočnej nemožnosti plnenia
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/28/2023](https://obcan.justice.sk/content/public/item/529165e0-e828-4e2c-a250-a48bee54f179) — 26. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-28-2023.md)
+  > „Dovolací súd zastáva názor, podľa ktorého pokiaľ § 354 ObZ stanovuje, že pri zániku záväzku pre nemožnosť plnenia alebo jeho časti nastávajú obdobné účinky uvedené v § 351 ObZ, tak tieto účinky nemožno ani výkladom rozširovať na iné účinky, upravené v iných ustanoveniach zákona v súvislosti s odstúpením od zmluvy, teda ani na účinky odstúpenia od zmluvy pre omeškanie objednávateľa podľa § 548 ods. 2 ObZ.“
+  >
+  > „V otázkach, ktoré neupravuje špeciálne ustanovenie § 544 ObZ, sa riadi majetkové vyrovnanie medzi stranami zmluvy pri zániku záväzku v dôsledku dodatočnej nemožnosti plnenia všeobecnou úpravou obsiahnutou v ustanovení § 351 ObZ v spojení s § 354 ObZ.“
+- *NS SR* [3Obdo/80/2019](https://www.nsud.sk/data/att/91e/638957.763c27.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-80-2019.md)
+  > „Súdy nižšej inštancie taktiež v rozpore s vyššie uvedenými právnymi závermi dovolacieho súdu nezohľadnili, že odstúpenie od zmluvy (a ani následné vzájomné vyporiadanie zmluvných strán podľa § 351 ods. 2 Obchodného zákonníka) nemá byť prostriedkom na nápravu dojednaného obchodu, ktorý si jedna zo strán následne rozmyslela, osobitne v situácii, ak ide o zmluvnú stranu, ktorá počas trvania zmluvy dohodnuté plnenie (ktorého ocenenie je obsiahnuté v zmluve) - a ktoré nemožno vrátiť - prijala a sama svoju zmluvnú povinnosť do zániku zmluvného záväzku nesplnila. Jediným spôsobom, akým možno vyporiadať vzájomný vzťah podľa § 351 ods. 2 Obchodného zákonníka, je poskytnutie peňažnej náhrady vo výške zmluvne dohodnutého plnenia.“
 
 ### § 352
 

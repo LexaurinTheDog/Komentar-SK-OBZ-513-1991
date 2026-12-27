@@ -96,6 +96,11 @@ Oddiel 4
 
 Povinnosti kupujúceho
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1VObdo/2/2020](https://obcan.justice.sk/content/public/item/5742a6c1-6550-470c-ae6d-eaa5b0e2986f) — 27. 4. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1VObdo-2-2020.md)
+  > „Dobrá viera nadobúdateľa má právny význam len vtedy, ak to uvádza zákon (k tomu viď rozhodnutia citované v bode 49. odôvodnenia vyššie, rovnako aj rozsudok najvyššieho súdu z 20. marca 2008, sp. zn. 5Cdo/45/2007). Uvedené znamená, že v súvislosti s nadobudnutím vlastníckeho práva je dobrá viera nadobúdateľa významná v prípade vydržania podľa § 134 Občianskeho zákonníka, v prípade nadobudnutia veci z dedičstva od dediča, ktorému bolo dedičstvo potvrdené podľa § 486 Občianskeho zákonníka, v prípade nadobudnutia vlastníckeho práva od predávajúceho podľa § 446 Obchodného zákonníka (len v prípade hnuteľných vecí), v prípade dobromyseľného nadobudnutia veci v konkurze podľa § 93 ods. 3 ZKR, v prípade nadobudnutia cenného papiera podľa § 19 ods. 3 zákona o cenných papieroch a v prípade nadobudnutia veci v exekúcii podľa § 61 Exekučného poriadku v znení účinnom do 31. marca 2017, resp. v prípade vydraženia nehnuteľnosti v exekúcii, ak do začatia dražby nebolo preukázané právo inej osoby nepripúšťajúce dražbu podľa § 140 ods. 2 písm. l/ v spojení s § 150 ods. 2 Exekučného poriadku v znení účinnom od 1. apríla 2017.“
+
 ### § 447
 
 **Doslovné znenie:**
@@ -608,6 +613,18 @@ Zmluva o úvere
 
 Ustanovenie definuje základné znaky zmluvy o úvere ako samostatného obchodnoprávneho zmluvného typu, ktorý treba odlišovať od občianskoprávnej zmluvy o pôžičke. Kľúčovým konštrukčným prvkom je, že zmluvou o úvere vzniká veriteľovi záväzok poskytnúť peňažné prostriedky až na základe následnej žiadosti (výzvy) dlžníka, a to do vopred dohodnutej maximálnej sumy (úverového rámca) – samotné uzavretie zmluvy teda ešte nezakladá povinnosť veriteľa okamžite peniaze vyplatiť, ale iba pripravenosť tak urobiť na požiadanie, čo zásadne odlišuje úver od pôžičky, ktorá je reálnym kontraktom vznikajúcim až odovzdaním peňazí. Protistranou tohto záväzku je povinnosť dlžníka poskytnuté prostriedky vrátiť a zaplatiť z nich úroky, čo odplatnosť radí medzi typické (aj keď podľa § 499 nie nevyhnutné) znaky úverového vzťahu. Tento zmluvný typ je základom pre všetky bankové a iné úverové produkty v obchodnom styku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/40/2017](https://obcan.justice.sk/content/public/item/a72f19a5-e978-443c-b1c2-c810fb68e03b) — 21. 3. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-40-2017.md)
+  > „Dovolací súd v prvom rade poukazuje na rozhodnutie Najvyššieho Slovenskej republiky, sp. zn. ObdoV/47/2001, publikované v odbornom časopise ZSP 8/2004, podľa ktorého „§ 497 Obchodného zákonníka, ani ďalšie ustanovenia o úverovej zmluve, bližšie neupravujú spôsob, akým sa majú peňažné prostriedky dlžníkovi poskytnúť a ponechávajú v tomto účastníkom úplnú zmluvnú voľnosť. Rovnako žiadne z ustanovení zákona, ktoré upravuje úverovú zmluvu, ničím neobmedzuje účel, na ktorý by bolo možné úver poskytnúť. Žiadne zákonné ustanovenie nebráni ani tomu, aby bol úver poskytnutý na splnenie dlhu toho, komu sa poskytuje alebo tretej osoby, ktorý vznikol poskytnutím iného, predchádzajúceho úveru“.“
+  >
+  > „Ďalším rozhodnutím Najvyššieho súdu Slovenskej republiky zo dňa 30.05.2007, č. k. 1ObdoV/28/2005, dovolací súd konštatoval, že úver charakteru „reúveru“, nie je podľa žiadnej právnej zákonnej úpravy zakázaný, a teda neprípustný.“
+- *NS SR* [1Cdo/106/2022](https://obcan.justice.sk/content/public/item/bd87c85b-37a7-4e57-9afb-34e38ba6d1d6) — 27. 9. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-106-2022.md)
+  > „Dovolaciemu súdu sú známe závery rozhodnutia Najvyššieho súdu Slovenskej republiky z 27. marca 2013, sp. zn. 6MCdo/4/2012, v zmysle ktorých „Zmluva o úvere upravená ustanoveniami § 497 až § 507 Obchodného zákonníka je tzv. absolútnym obchodom, čo znamená, že sa tento právny vzťah bez ohľadu na povahu jeho účastníkov spravuje Obchodným zákonníkom“, avšak tieto (vzhľadom na osobitnú úpravu postavenia Fondu a podmienok pre poskytovanie podpory) nemožno bez ďalšieho aplikovať i v posudzovanej veci.“
+  >
+  > „Nešlo teda o úverovú zmluvu uzatváranú podľa § 497 a nasl. Obchodného zákonníka. Ak strany mali záujem riadiť sa pri poskytovaní úveru ustanoveniami Obchodného zákonníka, mohli si v Zmluve dohodnúť, že ich záväzkový vzťah sa bude spravovať Obchodným zákonníkom (§ 262 Obchodného zákonníka).“
+  *Poznámka:* Dovolací súd tu cituje a preberá odôvodnenie rozsudku NS SR sp. zn. 8Cdo/164/2020; týka sa úveru Štátneho fondu rozvoja bývania poskytnutého podľa osobitného zákona.
+
 ### § 498
 
 **Doslovné znenie:**
@@ -653,6 +670,12 @@ Ustanovenie konkretizuje samotnú realizačnú povinnosť veriteľa poskytnúť 
 > (2) Pri pochybnostiach sa predpokladá, že dojednaná výška úrokov sa týka ročného obdobia.
 
 Ustanovenie upravuje kľúčovú odplatnú zložku úverového vzťahu – povinnosť platiť úroky, ktorá vzniká od okamihu skutočného poskytnutia (čerpania) peňažných prostriedkov, nie už od uzavretia samotnej rámcovej zmluvy. Zákon stanovuje hierarchiu prameňov pre určenie výšky úroku: primárne platí dohodnutá zmluvná sadzba; ak nie je dohodnutá, uplatní sa najvyššia prípustná sadzba ustanovená zákonom alebo na jeho základe (ak taká existuje); ak ani takáto sadzba nie je určená, nastupuje trhové kritérium – obvyklá úroková sadzba požadovaná bankami v mieste sídla dlžníka v čase uzavretia zmluvy. Tretia veta zavádza ochranný korektív proti úžerníckym alebo inak neprimerane vysokým úrokom presahujúcim zákonom stanovenú maximálnu hranicu (ak taká existuje) – dojednanie vyššej sadzby sa neguje na najvyššiu prípustnú výšku, čím zákon obmedzuje zmluvnú voľnosť strán v prospech ochrany dlžníka pred zjavne neprimeraným zaťažením. Odsek 2 rieši interpretačnú pochybnosť týkajúcu sa časového rámca dohodnutej úrokovej sadzby – ak nie je výslovne uvedené inak, predpokladá sa, že ide o ročnú úrokovú sadzbu (per annum), čo zodpovedá štandardnej obchodnej a bankovej praxi.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/206/2020](https://www.nsud.sk/data/att/af4/503276.ef807b.pdf) — 21. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-206-2020.md)
+  > „Z odôvodnenia vyplýva právny záver, že dohodnutie úrokov je podstatnou náležitosťou zmluvy o úvere, t. j. zmluva o úvere teda nemôže byť dohodnutá ako bezúročná (§ 497 a § 502 ods. 1 Obchodného zákonníka), a že pri spotrebiteľských úveroch je jednou z povinných náležitostí úverovej zmluvy uvedenie doby jej trvania (§ 9 ods. 2 písm. d) Zákona o spotrebiteľských úveroch), čo znamená, že zmluva o spotrebiteľskom úvere je vždy už pri svojom vzniku časovo ohraničená. V súčasnej právnej úprave týkajúcej sa právneho inštitútu úverov (vrátane spotrebiteľských úverov) explicitné stanovenie konečného okamihu povinnosti dlžníka platiť úroky z poskytnutých peňažných prostriedkov avšak absentuje; v § 502 ods. 1 prvá veta Obchodného zákonníka sa uvádza len to, že dlžník je povinný platiť veriteľovi úroky z úveru od doby poskytnutia peňažných prostriedkov. Z uvedeného dovolací súd vyvodil, že zo žiadneho ustanovenia Obchodného zákonníka, Občianskeho zákonníka či zákona o spotrebiteľských úveroch nevyplýva zákaz dohody účastníkov úverovej zmluvy o povinnosti dlžníka platiť úroky z úveru až do úplného splatenia úveru.“
+  *Poznámka:* Dovolací súd tu rekapituluje a preberá právny záver uznesenia NS SR sp. zn. 5Cdo/42/2020.
 
 ### § 503
 
@@ -1021,6 +1044,17 @@ Ustanovenie otvára úpravu zmluvy o dielo, ďalšieho zo základných obchodnop
 Oddiel 2
 
 Vykonanie diela
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/41/2022](https://obcan.justice.sk/content/public/item/1826bb7d-2d6f-4ede-a72e-b4d44b977c10) — 27. 2. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-41-2022.md)
+  > „Tu však treba pripomenúť, že dôkazné bremeno ohľadom uzavretia ústnej zmluvy o dielo, vrátane jej podstatných náležitostí, medzi ktoré patrí aj niektorá z foriem dohody o cene za dielo podľa § 536 ods. 3 Obchodného zákonníka, nezaťažovalo žalovaného, ale žalobcu.“
+  >
+  > „Nejde pritom o drobnú nuansu, ako by sa mohlo zdať, ale o podstatnú náležitosť, ktorá v kontexte ustanovenia § 536 ods. 3 Obchodného zákonníka rozhoduje o tom, či k uzavretiu zmluvy o dielo (s jej nevyhnutnými podstatnými náležitosťami) došlo alebo nie. Pokiaľ medzi zmluvnými stranami nebola dohodnutá cena za dielo a ani spôsob jej budúceho určenia, sú pre platné uzavretie zmluvy o dielo podľa § 536 ods. 3 Obchodného zákonníka potrebné výslovné a jednoznačné prejavy vôle oboch zmluvných strán, že chcú uzavrieť zmluvu aj bez určenia ceny.“
+- *NS SR* [3Obdo/62/2016](https://www.nsud.sk/data/att/24f/571312.a6d4ab.pdf) — 27. 6. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-62-2016.md)
+  > „Pre platné uzatvorenie zmluvy o dielo sa vyžaduje označenie zmluvných strán, dohoda zmluvných strán o predmete (určení) diela a o cene diela.“
+  >
+  > „Pokiaľ ide o otázku neplatnosti zmluvy o dielo pre neurčitosť dojednaného rozsahu diela, v zmysle judikatúry nie je možné považovať za označenie určitého diela v súlade s ustanovením § 536 ods. 1 Obchodného zákonníka, ak je dielo vymedzené len všeobecne (viď rozsudok Najvyššieho súdu Českej republiky z 24. júna 2013, sp. zn. 23Cdo/4262/2011). Za neurčite dojednaný predmet zmluvy o dielo naopak nemožno považovať prípad, ak je v samotnej zmluve dielo síce vymedzené všeobecne, ale v prílohách tvoriacich neoddeliteľnú súčasť zmluvy sú podrobne uvedené práce, ktoré majú byť vykonané, prípadne materiály, ktoré majú byť pri zhotovení diela použité (viď rozsudok Najvyššieho súdu Českej republiky zo 17. apríla 2013, sp. zn. 23Cdo/964/2012).“
 
 ### § 537
 

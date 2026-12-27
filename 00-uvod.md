@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vznikol z **konsolidovaného znenia zo štátneho portálu** [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **17. 12. 2026**). Komentár bol aktualizovaný na znenie účinné od 17. 12. 2026; prepracované boli ustanovenia § 105b. Na Slov-Lexe je už evidované aj budúce znenie účinné od 1. 4. 2027, na ktoré komentár zatiaľ nie je aktualizovaný. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol z **konsolidovaného znenia zo štátneho portálu** [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **17. 12. 2026**). Komentár bol aktualizovaný na znenie účinné od 17. 12. 2026; prepracované boli ustanovenia § 105b. Na Slov-Lexe je už evidované aj budúce znenie účinné od 1. 4. 2027, na ktoré komentár zatiaľ nie je aktualizovaný. Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).
 
 ## Základné údaje
 

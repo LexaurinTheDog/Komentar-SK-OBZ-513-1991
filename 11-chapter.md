@@ -76,6 +76,13 @@ Omeškanie dlžníka
 
 Ustanovenie definuje kľúčový inštitút omeškania dlžníka, ktorý je základom pre uplatnenie väčšiny sankčných a nápravných nástrojov v obchodnom práve (úroky z omeškania, náhrada škody, odstúpenie od zmluvy). Odsek 1 stanovuje všeobecné pravidlo, že dlžník je v omeškaní vždy, keď nesplní svoj záväzok riadne (vecne, kvalitatívne, kvantitatívne v súlade so zmluvou) a včas (v dohodnutej alebo zákonom určenej lehote), pričom stav omeškania trvá až do poskytnutia riadneho dodatočného plnenia alebo do zániku záväzku iným spôsobom (napríklad odstúpením, započítaním, premlčaním uplatneným námietkou a podobne). Odseky 2 a 3 predstavujú osobitnú, tzv. subsidiárnu (dispozitívnu) úpravu splatnosti peňažných záväzkov pre prípad, že si strany splatnosť v zmluve výslovne nedohodli – zákon v takom prípade určuje 30-dňovú lehotu odvíjajúcu sa buď od doručenia dokladu (faktúry) alebo od poskytnutia plnenia veriteľom (podľa toho, ktorá skutočnosť nastala neskôr), respektíve od skončenia prehliadky plnenia, ak si ju strany dohodli ako podmienku overenia riadnosti plnenia veriteľa. Táto úprava reflektuje transpozíciu smernice EÚ o boji proti oneskoreným platbám v obchodných transakciách a má chrániť veriteľov (najmä menšie podniky) pred neprimerane dlhými, jednostranne vynucovanými lehotami splatnosti. Odsek 4 napokon zakotvuje korektív v podobe tzv. omeškania veriteľa ako prekážky vzniku omeškania dlžníka (mora creditoris vylučuje moru debitoris) – ak dlžník nemôže plniť práve preto, že veriteľ neposkytol potrebnú súčinnosť alebo neprevzal riadne ponúknuté plnenie, dlžník sám v omeškaní nie je, čo úzko nadväzuje na úpravu omeškania veriteľa v § 370 a nasl.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/108/2019](https://www.nsud.sk/data/att/57e/502035.2863e0.pdf) — 31. 5. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Obdo-108-2019.md)
+  > „Na uvedenú situáciu reflektuje ustanovenie § 365 ods. 4 Obchodného zákonníka, v zmysle ktorého dlžník nie je v omeškaní, pokiaľ nemôže plniť svoj záväzok v dôsledku omeškania veriteľa.“
+  >
+  > „Z dikcie citovaného zákonného ustanovenia vyplýva, že ak dôvodom omeškania dlžníka je porušenie záväzku zo strany veriteľa tým, že neprevezme riadne ponúknuté plnenie alebo neposkytne dohodnuté potrebné spolupôsobenie, nie je dlžník v omeškaní. Nedostatok spolupôsobenia veriteľa spôsobí jeho omeškania vtedy, ak bol povinný takéto spolupôsobenie poskytnúť.“
+
 ### § 366
 
 **Doslovné znenie:**
@@ -219,6 +226,13 @@ Náhrada škody
 > Kto poruší svoju povinnosť zo záväzkového vzťahu, je povinný nahradiť škodu tým spôsobenú druhej strane, ibaže preukáže, že porušenie povinností bolo spôsobené okolnosťami vylučujúcimi zodpovednosť.
 
 Ustanovenie zakotvuje základný, generálny predpoklad zodpovednosti za škodu v obchodnom práve, ktorá je na rozdiel od úpravy v Občianskom zákonníku koncipovaná ako objektívna zodpovednosť s možnosťou liberácie (nie ako zodpovednosť subjektívna, založená na zavinení). Zodpovednostný vzťah vzniká už samotným porušením zmluvnej (alebo inej záväzkovej) povinnosti a vznikom škody v príčinnej súvislosti s týmto porušením, bez toho, aby poškodená strana musela preukazovať zavinenie škodcu. Škodca sa zodpovednosti zbaví (liberuje) len vtedy, ak preukáže, že porušenie povinnosti bolo spôsobené okolnosťami vylučujúcimi zodpovednosť v zmysle presnej definície v § 374 – dôkazné bremeno teda leží na škodcovi, čo výrazne posilňuje postavenie poškodenej strany v porovnaní s klasickým zavinostným modelom zodpovednosti. Táto koncepcia zodpovedá medzinárodnému štandardu obchodnoprávnej zodpovednosti (porovnateľnej napríklad s Viedenským dohovorom o zmluvách o medzinárodnej kúpe tovaru) a reflektuje profesionálnu povahu obchodných vzťahov, v ktorých sa od podnikateľa očakáva vyššia miera predvídavosti a starostlivosti pri plnení záväzkov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/61/2016](https://www.nsud.sk/data/att/c68/653943.05a462.pdf) — 30. 11. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-61-2016.md)
+  > „Pre úspešnosť žaloby o náhradu škody je nevyhnutné, aby žalobca preukázal kumulatívne predpoklady zodpovednosti za škodu v zmysle ustanovenia § 373 Obchodného zákonníka, a to protiprávnosť konania (správania) žalovaného, existenciu škody, ako aj príčinnú súvislosť medzi protiprávnym konaním a vznikom škody.“
+- *NS SR* [1Obo/6/2012](https://www.nsud.sk/data/att/bac/663409.5e578b.pdf) — 29. 5. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Obo-6-2012.md)
+  > „Pokiaľ teda dôjde k majetkovej ujme na strane účastníka zmluvy ktorá má byť spôsobená konaním druhého účastníka porušením zmluvných dojednaní, je potrebné aplikovať ust. § 373 Obchodného zákonníka z ktorého vyplýva, že kto poruší svoju povinnosť zo záväzkového vzťahu je povinný nahradiť škodu tým spôsobenú druhej strane, ibaže preukáže, že porušenie povinnosti bolo spôsobené okolnosťami vylučujúcimi zodpovednosť. Takáto formulácia zodpovednosti za škodu zodpovedá objektívnej zodpovednosti s možnosťou liberácie. pričom jedinou úlohou súdu je skúmať naplnenie liberačných dôvodov, ktoré musí preukazovať osoba v konaní žalovaná. Pokiaľ žalovaný neunesie dôkazné bremeno spočívajúce v naplnený existencie liberačných dôvodov formulovaných či už zmluvou alebo zákonom, nemôže sa svojej zodpovednosti zbaviť.“
 
 ### § 374
 
