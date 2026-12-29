@@ -254,6 +254,13 @@ Prokúra je osobitný, výlučne obchodnoprávny druh plnomocenstva, ktorý sa v
 
 Ustanovenie upravuje takzvané zákonné plnomocenstvo poverených zamestnancov alebo iných osôb, ktoré vzniká priamo zo zákona bez potreby výslovného udelenia plnomocenstva, na rozdiel od prokúry, ktorá vyžaduje osobitné zapísané udelenie. Osoba poverená určitou činnosťou pri prevádzke podniku, napríklad predavač v prevádzkárni alebo obchodný zástupca poverený uzatváraním bežných zmlúv, je automaticky splnomocnená na všetky úkony, ktoré s touto činnosťou obvykle súvisia, čo zjednodušuje bežný obchodný styk a chráni tretie osoby, ktoré sa nemusia zaoberať vnútorným rozsahom oprávnenia konkrétneho zamestnanca. Odsek 2 rieši prípad prekročenia rozsahu tohto poverenia a stanovuje, že takéto konanie napriek prekročeniu zaväzuje podnikateľa, ak tretia osoba o prekročení nevedela a s prihliadnutím na okolnosti prípadu ani nemohla vedieť, čím zákon chráni dobromyseľnú tretiu osobu na úkor podnikateľa, ktorý si má zvoliť a kontrolovať svojich zamestnancov. Ide o vyjadrenie širšej zásady ochrany dôvery v zdanie oprávnenia, ktorá je typická pre obchodné právo a odlišuje ho od prísnejšieho prístupu k zastúpeniu v občianskom práve.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/57/2019](https://www.nsud.sk/data/att/2a8/643262.26125c.pdf) — 27. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-57-2019.md)
+  > „Dovolací súd preto uzatvára, že členovia dozornej rady nemajú zákonné oprávnenie uskutočňovať právne úkony s tretími osobami v mene akciovej spoločnosti. Oprávnenie členom dozornej rady zaväzovať vlastnými úkonmi akciovú spoločnosť nevyplýva ani zo znenia ustanovenia § 15 ods. 1 Obchodného zákonníka upravujúceho zákonné zastúpenie podnikateľa, keďže členov dozornej rady nemožno považovať za osoby, ktoré by boli pri prevádzkovaní podniku poverené určitou činnosťou.“
+- *NS SR* [3Obdo/65/2020](https://www.nsud.sk/data/att/546/507414.134813.pdf) — 25. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-65-2020.md)
+  > „Zákon v určitých prípadoch umožňuje, aby bol dohodnutý aj spôsob, ako budú členovia štatutárneho orgánu navonok vystupovať a svojím konaním zaväzovať právnickú osobu napríklad vymedzením počtu členov, potrebných na urobenie určitého právneho úkonu (napríklad tak, že musia konať vždy aspoň dvaja členovia štatutárneho orgánu). Ak tieto podmienky splnené nie sú a koná člen štatutárneho orgánu samostatne, ešte nemusí ísť o neplatný právny úkon, ak oprávnenie konajúceho člena orgánu konať v mene spoločnosti vyplýva z iných právnych noriem (napr. podľa § 15 alebo 16 Obchodného zákonníka)“
+
 ### § 16
 
 **Doslovné znenie:**
@@ -497,6 +504,11 @@ Ustanovenie upravuje územnú a osobnú pôsobnosť právnej úpravy hospodársk
 > h) ohrozovanie zdravia spotrebiteľov a životného prostredia.
 
 Paragrafom 44, ktorý otvára Diel II venovaný priamo nekalej súťaži, sa zavádza generálna klauzula nekalej súťaže, ktorá je základným a najdôležitejším nástrojom celej tejto časti zákona. Generálna klauzula v odseku 1 vyžaduje splnenie troch kumulatívnych znakov, konanie musí prebiehať v hospodárskej súťaži, musí byť v rozpore s dobrými mravmi súťaže, teda s objektívne chápanou poctivosťou obchodného styku, a musí byť spôsobilé privodiť ujmu iným súťažiteľom alebo spotrebiteľom, pričom postačuje samotná spôsobilosť privodiť ujmu, nie je potrebné preukazovať jej skutočný vznik. Táto generálna klauzula má samostatný normatívny význam, pretože umožňuje postihnúť aj konania, ktoré nezodpovedajú žiadnej z osobitných skutkových podstát vymenovaných v odseku 2, ktorý demonštratívnym, nie taxatívnym výpočtom uvádza osem najtypickejších foriem nekalej súťaže, od klamlivej reklamy cez vyvolávanie nebezpečenstva zámeny až po porušenie obchodného tajomstva, pričom každá z nich je podrobnejšie rozpracovaná v samostatnom paragrafe nasledujúceho textu tohto dielu. Vzťah medzi generálnou klauzulou a osobitnými skutkovými podstatami je taký, že konanie napĺňajúce niektorú z osobitných skutkových podstát je vždy potrebné posúdiť aj cez prizmu generálnej klauzuly, zatiaľ čo konanie nezodpovedajúce žiadnej osobitnej podstate, no napĺňajúce znaky generálnej klauzuly, je tiež nekalou súťažou.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obo/2/2012](https://obcan.justice.sk/content/public/item/c49c2e86-f4ae-464d-a748-33739b4a7a29) — 22. 5. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Obo-2-2012.md)
+  > „Krajský súd tak nemal preukázané kumulatívne splnenie všetkých troch podmienok definovaných v ust. § 44 ods. 1 Obchodného zákonníka, ktorých súčasné splnenie je predpokladom pre to, aby určité konanie v hospodárskej súťaži … spĺňalo znaky generálnej klauzuly nekalej súťaže podľa ust. § 44 ods. 1 Obchodného zákonníka.“
 
 ### § 45
 

@@ -369,6 +369,13 @@ Ustanovenie otvára komplexnú úpravu premlčania v obchodnom práve, ktorá je
 Oddiel 2
 Účinky premlčania
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obo/10/2020](https://www.nsud.sk/data/att/058/503263.83e8c2.pdf) — 22. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obo-10-2020.md)
+  > „Súd prvej inštancie správne aplikoval úpravu o premlčaní obsiahnutú v Obchodnom zákonníku“
+  >
+  > „pričom ide o samostatnú osobitnú právnu úpravu, vzťahujúcu sa na obchodné záväzkové vzťahy, medzi ktoré patrí aj zákonné ručenie podľa ust. § 59 ods. 4 OBZ, ktoré vzniklo za účinnosti citovaného kódexu obchodného práva (od 1. januára 1992).“
+
 ### § 388
 
 **Doslovné znenie:**
@@ -569,6 +576,11 @@ Ustanovenie upravuje inštitút uznania záväzku ako samostatný, veriteľovi p
 
 Oddiel 5
 Všeobecne obmedzenie premlčacej doby
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obdo/1/2024](https://obcan.justice.sk/content/public/item/b754eb47-7ba7-4b8a-aa0d-5f79ef32ab07) — 26. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-1-2024.md)
+  > „Zároveň len čiastočné plnenie záväzku dlžníkom nestačí na to, aby nastali účinky predpokladané ustanovením § 407 ods. 3 OBZ, ale je potrebné, aby poskytnutie čiastočného plnenia bolo uskutočnené takým spôsobom, že z konkrétnych okolností prípadu možno vyvodiť, že dlžník čiastočným plnením uznal aj zvyšnú časť záväzku.“
 
 ### § 408
 

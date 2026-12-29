@@ -826,6 +826,14 @@ Ustanovenie definuje obchodný podiel ako kľúčovú kategóriu, ktorá vyjadru
 
 Ustanovenie komplexne upravuje prevod obchodného podielu, teda zmenu v osobe spoločníka s. r. o. Rozlišuje dva režimy podľa toho, či nadobúdateľom je existujúci spoločník alebo tretia osoba – prevod na spoluspoločníka je dispozitívne podmienený súhlasom valného zhromaždenia (odsek 1), zatiaľ čo prevod na tretiu osobu je prípustný len vtedy, ak to spoločenská zmluva výslovne pripúšťa, pričom aj tu môže byť vyžadovaný súhlas valného zhromaždenia (odsek 2) – tento rozdiel odráža vyšší stupeň uzavretosti spoločnosti voči externým osobám v porovnaní s vnútornými presunmi medzi existujúcimi spoločníkmi. Odsek 3 zavádza zákaz prevodu v krízových situáciách spoločnosti (prebiehajúce zrušenie, konkurz, reštrukturalizácia) alebo pri exekúcii vedenej voči prevodcovi, čím sa bráni účelovým prevodom smerujúcim k úniku majetkovej hodnoty podielu pred veriteľmi alebo pred insolvenčným konaním. Zmluva o prevode podlieha prísnej forme – notárska zápisnica alebo zmluva autorizovaná advokátom (odsek 4), čo zvyšuje právnu istotu a znižuje riziko sporov o platnosť prevodu; nadobúdateľ, ktorý nie je doterajším spoločníkom, musí pristúpiť k spoločenskej zmluve (prípadne stanovám), čím sa viaže existujúcimi vnútornými pravidlami spoločnosti, a prevodca zostáva ručiteľom za splatenie vkladu nadobúdateľom, čo chráni spoločnosť pred rizikom platobnej neschopnosti nového spoločníka. Účinky prevodu voči spoločnosti nastávajú doručením zmluvy spoločnosti, najskôr však po udelení prípadného súhlasu valného zhromaždenia (odsek 5), čím sa oddeľuje účinnosť prevodu medzi stranami zmluvy od jeho účinnosti voči spoločnosti. Odsek 6 napokon zakazuje nadobudnutie obchodného podielu osobou vedenou v registri exekučných poverení, a to bez ohľadu na to, či ide o spoluspoločníka alebo tretiu osobu, čím dopĺňa podobné obmedzenie zakladania spoločnosti podľa § 105b.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obo/3/2019](https://www.nsud.sk/data/att/ba7/523882.5d8465.pdf) — 13. 6. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obo-3-2019.md)
+  > „Základné formálne náležitosti zmluvy o prevode obchodného podielu majúce vplyv na jej platnosť sú upravené v ustanovení § 115 ods. 3 Obchodného zákonníka (od 1. septembra 2018 v ustanovení § 115 ods. 4 Obchodného zákonníka - pozn. odvolacieho súdu), v zmysle ktorého zmluva o prevode obchodného podielu musí mať písomnú formu a podpisy na zmluve sa musia osvedčiť.“
+  >
+  > „Predmetné zákonné ustanovenie však nie je možné vykladať tak, že absencia iných obsahových náležitosti zmluvy o prevode obchodného podielu nemôže mať za následok jej neplatnosť.“
+  *Poznámka:* Najvyšší súd rozhodoval ako odvolací súd; uvedené náležitosti sú od 1. 9. 2018 v § 115 ods. 4.
+
 ### § 116
 
 **Doslovné znenie:**

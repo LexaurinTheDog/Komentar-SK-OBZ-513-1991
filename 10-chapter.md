@@ -10,6 +10,14 @@
 
 Ustanovenie § 263 je kľúčovým vyjadrením zmluvnej voľnosti, ktorá ovláda celú tretiu časť Obchodného zákonníka upravujúcu záväzkové vzťahy. Zákonodarca tu explicitne priznáva dispozitívnu povahu drvivej väčšine ustanovení o jednotlivých zmluvných typoch aj o všeobecných ustanoveniach záväzkových vzťahov, čo znamená, že zmluvné strany sa od nich môžu odchýliť alebo ich úplne vylúčiť dohodou, ak zákon výslovne neustanovuje inak. Odsek 1 obsahuje rozsiahly taxatívny výpočet kogentných ustanovení, od ktorých sa strany odchýliť nemôžu – ide predovšetkým o normy chrániace tretie osoby, verejný poriadok, slabšiu zmluvnú stranu (spotrebiteľa) alebo základné mechanizmy fungovania obchodných záväzkov (napríklad ustanovenia o premlčaní, o zabezpečovacích inštitútoch typu ručenie a banková záruka, o niektorých lehotách splatnosti peňažných záväzkov či o zmluve o uzavretí budúcej zmluvy). Praktický význam tohto výpočtu spočíva v tom, že advokát alebo zmluvná strana pripravujúca obchodnú zmluvu musí vždy overiť, či konkrétne odchylné dojednanie nezasahuje do niektorého z vymenovaných kogentných ustanovení – ak áno, takéto dojednanie by bolo absolútne neplatné pre rozpor so zákonom. Odsek 2 dopĺňa túto kogentnosť o dve ďalšie kategórie: základné ustanovenia jednotlivých zmluvných typov (teda tie, ktoré definujú podstatné náležitosti zmluvy a bez ktorých by zmluva nevznikla ako pomenovaný typ) a ustanovenia predpisujúce povinnú písomnú formu právneho úkonu, od ktorých sa nemožno odchýliť bez ohľadu na to, či sú výslovne uvedené vo výpočte v odseku 1.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/11/2023](https://obcan.justice.sk/content/public/item/6e4f09f9-c428-45dd-b361-bcc73e65b1d6) — 22. 8. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-11-2023.md)
+  > „Všeobecná právna úprava právnych úkonov, uvedená v Občianskom zákonníku v ustanoveniach § 34 až § 51 je pre obchodné záväzkové vzťahy doplnená v Obchodnom zákonníka niektorými ustanoveniami o právnych úkonoch.“
+  >
+  > „Ide o ustanovenia § 266 až 268, ktoré sú v zmysle § 263 ods. 1 Obchodného zákonníka ustanoveniami kogentnými, od ktorých sa nemožno odchýliť a ktoré riešia otázku výkladu prejavu vôle konajúcich osôb, pričom sa za rozhodujúci pokladá ich úmysel.“
+  *Poznámka:* Najvyšší súd tu preberá záver svojho skoršieho rozhodnutia sp. zn. 5Cdo/164/2012.
+
 ### § 264
 
 **Doslovné znenie:**

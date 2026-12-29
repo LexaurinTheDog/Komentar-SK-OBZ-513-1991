@@ -407,6 +407,16 @@ Ustanovenie zavádza osobitný typ obchodnoprávnej zmluvy – zmluvu o predaji 
 
 Ustanovenie zakotvuje kľúčový princíp univerzálnej sukcesie do práv a záväzkov súvisiacich s predávaným podnikom – kupujúci nastupuje ako celok do právneho postavenia predávajúceho vo vzťahu k prevádzanému podniku, teda nadobúda nielen aktíva, ale aj pasíva (dlhy) s podnikom spojené, bez potreby osobitného prevodného úkonu ku každej jednotlivej pohľadávke či záväzku. Pri prechode pohľadávok sa subsidiárne uplatní všeobecný občianskoprávny režim postúpenia pohľadávok (najmä pokiaľ ide o účinnosť voči dlžníkovi až po jeho upovedomení). Kľúčovú výnimku z bežného pravidla prevzatia dlhu predstavuje odsek 3 – na prevzatie záväzku kupujúcim sa výnimočne nevyžaduje súhlas veriteľa (na rozdiel od štandardnej občianskoprávnej privatívnej novácie dlhu), čo zásadne uľahčuje realizáciu predaja podniku ako celku bez nutnosti vyžiadať si súhlas každého jednotlivého veriteľa; táto uľahčená úprava je vyvážená zákonným ručením predávajúceho za splnenie prevedených záväzkov kupujúcim, čím veriteľ nestráca istotu uspokojenia. Odsek 4 ukladá obom stranám informačnú povinnosť voči dotknutým tretím osobám – kupujúci musí bez zbytočného odkladu informovať veriteľov o prevzatí záväzkov, predávajúci naopak dlžníkov o prechode pohľadávok, čo zabezpečuje, aby tretie osoby vedeli, komu majú plniť, respektíve voči komu si môžu uplatňovať svoje nároky.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [3Sfk/26/2025](https://obcan.justice.sk/content/public/item/3b087f67-e5e1-4b86-a8bc-6be2718fa3c9) — 25. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-3Sfk-26-2025.md)
+  > „Preto v zmysle ustanovení zmluvy o predaji podniku, konkrétne v zmysle § 487 v spojení s § 477 ods. 1 a 2 Obchodného zákonníka, síce na kupujúceho prechádzajú všetky práva a záväzky, na ktoré sa predaj vzťahuje, avšak ide len o záväzkové vzťahy súkromnoprávnej povahy, ktorými daňové povinnosti nie sú.“
+  >
+  > „Ustanovenie § 477 ods. 1 Obchodného zákonníka jednoznačne nepredstavuje lex specialis vo vzťahu k ustanoveniu § 55 ods. 15 Daňového poriadku“
+- *NS SR* [5Obo/10/2020](https://www.nsud.sk/data/att/058/503263.83e8c2.pdf) — 22. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obo-10-2020.md)
+  > „Podľa ust. § 59 ods. 4 OBZ sa vo vzťahu k prechodu práv a povinností použijú primerane ustanovenia o zmluve o predaji podniku, čo z hľadiska ručenia predstavuje najmä ust. § 477 ods. 3 OBZ, podľa ktorého na prechod záväzku sa nevyžaduje súhlas veriteľa, predávajúci však ručí za splnenie prevedených záväzkov kupujúcim.“
+  *Poznámka:* Najvyšší súd rozhodoval ako odvolací súd.
+
 ### § 478
 
 **Doslovné znenie:**
