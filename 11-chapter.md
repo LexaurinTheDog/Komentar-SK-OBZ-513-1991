@@ -419,6 +419,11 @@ Začiatok a trvanie premlčacej doby
 
 Ustanovenie zakotvuje všeobecné (subsidiárne) pravidlo počiatku plynutia premlčacej doby, ktoré sa uplatní vždy, keď osobitné ustanovenia (§ 392 až § 396) nestanovujú pre konkrétny typ práva inak. Odsek 1 viaže začiatok plynutia premlčacej doby pri právach vymáhateľných na súde na okamih, keď sa dané právo objektívne mohlo prvýkrát uplatniť súdnou cestou (teda keď boli splnené všetky predpoklady jeho vymáhateľnosti, najmä splatnosť), nie na okamih, keď sa oprávnená strana o svojom práve subjektívne dozvedela. Odsek 2 aplikuje analogické pravidlo na práva uskutočniť právny úkon (v zmysle § 390) – premlčacia doba pri nich plynie odo dňa, keď sa daný právny úkon mohol prvýkrát urobiť. Táto objektivizovaná koncepcia počiatku premlčacej doby (odvíjajúca sa od objektívnej možnosti uplatnenia práva, nie od subjektívnej vedomosti oprávneného) je typická pre obchodné právo a posilňuje právnu istotu dlžníka, ktorý sa nemusí obávať donekonečna otvorenej premlčacej doby len preto, že sa veriteľ o svojom práve dozvedel neskoro (na rozdiel od niektorých osobitných prípadov v § 398, kde je rozhodujúca práve subjektívna vedomosť poškodeného).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/65/2019](https://www.nsud.sk/data/att/6a1/509206.94d1be.pdf) — 24. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-65-2019.md)
+  > „Pri práve na plnenie záväzku (prejednávaný spor), zákon ustanovuje inak, keďže podľa § 392 ods. 1 Obchodného zákonníka, plynie premlčacia doba odo dňa, keď sa mal záväzok splniť alebo sa malo začať s jeho plnením (doba splatnosti). Pri takýchto záväzkoch je preto možnosť uplatnenia práva na súde (actio nata) najskôr v čase splatnosti. Ustanovenie § 392 Obchodného zákonníka je osobitným ustanovením k § 391 Obchodného zákonníka, z ktorého dôvodu má táto úprava prednosť pred úpravou všeobecnou.“
+
 ### § 392
 
 **Doslovné znenie:**
@@ -960,6 +965,12 @@ Nároky z vád tovaru
 > (4) Popri nárokoch ustanovených v odseku 1 má kupujúci nárok na náhradu škody, ako aj na zmluvnú pokutu, ak je dojednaná.
 
 Ustanovenie upravuje systém nárokov kupujúceho pri podstatnom porušení zmluvy dodaním vadného tovaru, teda pri najzávažnejšej kategórii vadného plnenia posudzovanej podľa kritérií § 345 ods. 2 (predvídateľnosť podstatnej ujmy pre druhú stranu). Odsek 1 poskytuje kupujúcemu širokú škálu štyroch alternatívnych nárokov – dodanie náhradného alebo chýbajúceho tovaru a odstránenie právnych vád, opravu opraviteľných vád, primeranú zľavu z kúpnej ceny, alebo odstúpenie od zmluvy ako najprísnejší nástroj. Odsek 2 upravuje mechanizmus voľby medzi týmito nárokmi – kupujúci musí svoju voľbu oznámiť predávajúcemu už v samotnom oznámení vád alebo bezodkladne po ňom, pričom takto zvolený nárok následne nemôže bez súhlasu predávajúceho meniť (princíp viazanosti voľbou), s výnimkou situácie, keď sa dodatočne ukáže, že vady sú neopraviteľné alebo ich oprava by bola neprimerane nákladná (vtedy môže prejsť na požiadavku náhradného tovaru), a s ďalšou výnimkou pre prípad, že predávajúci v primeranej dodatočnej lehote vady neodstráni alebo vopred oznámi, že tak neurobí (vtedy môže kupujúci prejsť na odstúpenie alebo zľavu). Odsek 3 sankcionuje nečinnosť kupujúceho pri voľbe nároku tak, že ak voľbu v stanovenej lehote neoznámi, jeho postavenie sa automaticky „degraduje“ na režim platný pri nepodstatnom porušení zmluvy podľa § 437, čo je pre neho spravidla menej výhodné. Odsek 4 napokon potvrdzuje kumulatívnu (nie alternatívnu) povahu nároku na náhradu škody a prípadnej zmluvnej pokuty vo vzťahu ku všetkým vyššie uvedeným nárokom – tieto sankčné nástroje patria kupujúcemu popri, nie namiesto, zvoleného nároku z vád.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/3/2020](https://www.nsud.sk/data/att/2f9/512643.676419.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-3-2020.md)
+  > „Zákon rozlišuje z hľadiska právnych následkov medzi oznámením vád (§562 ods. 2 v spojení s § 428 ods. 2 a ods. 3 Obchodného zákonníka) a oznámením voľby medzi nárokmi z týchto vád (§ 564 v spojení s § 436 a § 437 Obchodného zákonníka). Opomenutie prvého má (zásadne) za následok (na námietku zhotoviteľa) nemožnosť domôcť sa nárokov zo zodpovednosti za vady diela súdnou cestou, neoznámenie voľby nároku z vád objednávateľom je spojené s odlišnými dôsledkami. V prípade vád, ktoré predstavujú porušenie zmluvy podstatným spôsobom, zostávajú objednávateľovi, ak neoznámi voľbu svojho nároku včas, nároky, ktoré by mu patrili pri nepodstatnom porušení zmluvy, teda právo požadovať odstránenie vád diela zhotoviteľom alebo zľava z ceny diela (§ 437 ods. 1 Obchodného zákonníka).“
+  *Poznámka:* Pasáž sa týka vád diela (§ 564 odkazuje na § 436 až 441); dovolací súd ju uvádza v úvodzovkách ako záver judikatúry Najvyššieho súdu Českej republiky, ktorý považuje za aplikovateľný na rozhodovaný spor.
 
 ### § 437
 

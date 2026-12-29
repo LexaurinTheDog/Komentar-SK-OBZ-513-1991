@@ -86,6 +86,13 @@ Zmluva o sprostredkovaní
 
 Ustanovenie definuje zmluvu o sprostredkovaní ako zmluvný typ, pri ktorom sa sprostredkovateľ zaväzuje vyvíjať činnosť smerujúcu k tomu, aby záujemca získal príležitosť uzavrieť určitú zmluvu s treťou osobou – teda sprostredkovateľ sám zmluvu s treťou osobou neuzatvára, ani k tomu nie je oprávnený, jeho úlohou je len aktívne pôsobiť (vyhľadávať, sprostredkúvať kontakt, viesť rokovania) tak, aby k takejto príležitosti reálne došlo. Za túto činnosť patrí sprostredkovateľovi od záujemcu odplata označovaná ako provízia, ktorej výška a splatnosť sú predmetom podrobnejšej úpravy v nasledujúcich ustanoveniach. Tento zmluvný typ je typický pre rôzne oblasti obchodnej praxe (sprostredkovanie predaja nehnuteľností, obchodných príležitostí, poistných či finančných produktov a podobne) a od príbuznej mandátnej zmluvy sa odlišuje práve tým, že sprostredkovateľ nekoná v mene záujemcu, len vytvára podmienky pre uzavretie zmluvy medzi záujemcom a treťou osobou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Sžfk/58/2020](https://www.nssud.sk/rozhodovacia-cinnost/) — 29. 3. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Sžfk-58-2020.md)
+  > „Zmluva o sprostredkovaní predstavuje samostatný typ obchodnej zmluvy, ktorý je upravený v ustanoveniach § 642 až § 651 Obchodného zákonníka. Zmluvnými stranami sú sprostredkovateľ a záujemca. Jej podstatou je, že sprostredkovateľ bude vykonávať určitú činnosť smerujúcu k tomu, aby mal záujemca príležitosť uzatvoriť určitú zmluvu, napr. kúpnu, alebo nájomnú s treťou osobou. Sprostredkovateľovi patrí za vyvíjanie tejto činnosti odmena.“
+- *NS SR* [3Ndob/66/2024](https://obcan.justice.sk/content/public/item/d6432d03-b56e-4acb-8e24-4c7d02d8a1de) — 23. 10. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Ndob-66-2024.md)
+  > „Bez ohľadu na pomenovanie zmluvy bude vždy právne relevantný jej obsah, a teda aj pri nepomenovanej zmluve nemožno vylúčiť použitie ustanovení o predmetných zmluvných typoch, ktoré zakladajú, či už sprostredkovateľovi alebo obchodnému zástupcovi povinnosť vykonávať určitú činnosť. V tomto prípade žalovaná nebola povinná vykonávať pre žalobkyňu činnosť spočívajúcu v sprostredkovaní, ale zmluva jej len založila príležitosť tak urobiť.“
+
 ### § 643
 
 **Doslovné znenie:**

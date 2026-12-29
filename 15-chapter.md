@@ -160,6 +160,13 @@ Ustanovenie upravuje osobitný korporátny mechanizmus rozhodovania o podaní n�
 
 Ustanovenie zabezpečuje jednotný zodpovednostný režim pre porušenie akýchkoľvek povinností ustanovených Obchodným zákonníkom, nielen povinností vyplývajúcich zo záväzkových (zmluvných) vzťahov upravených v tretej časti zákona. Odkazom na § 373 a nasledujúce, ktoré tvoria všeobecnú úpravu náhrady škody v obchodnoprávnych vzťahoch (vrátane objektívnej zodpovednosti, liberačných dôvodov, rozsahu náhrady škody a predvídateľnosti škody), sa táto úprava primerane vzťahuje aj na porušenie povinností vyplývajúcich napríklad z ustanovení o obchodných spoločnostiach či družstve, teda z tzv. korporátnej časti zákona, kde by inak chýbala vlastná osobitná úprava zodpovednosti za škodu. Ide tak o legislatívnu skratku, ktorá zjednodušuje systematiku zákona a zabraňuje duplicitnej úprave zodpovednostných pravidiel na viacerých miestach – všade, kde zákon ukladá povinnosť a osobitne neupravuje dôsledky jej porušenia, sa uplatní všeobecný zodpovednostný režim záväzkovej časti zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/20/2024](https://obcan.justice.sk/content/public/item/3fd65b0c-3705-4d73-9840-d827d5bc6496) — 22. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-20-2024.md)
+  > „Na zodpovednosť člena štatutárneho orgánu za porušenie povinnosti vo vzťahu k spoločnosti sa použije subsidiárne právna úprava zodpovednosti za škodu podľa § 373 OBZ v spojení s § 757 OBZ. Vždy je ale nevyhnutné, aby člen orgánu porušil svoju povinnosť. Zodpovedá sa za porušenie povinnosti, nie za samotný škodlivý výsledok a ani za to, že sa určitý výsledok nedostavil, hoci člen orgánu konal v súlade so svojimi povinnosťami.“
+- *NS SR* [5Obdo/23/2023](https://obcan.justice.sk/content/public/item/6305d628-1abb-499d-a1a1-1ba7e793ddcf) — 24. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obdo-23-2023.md)
+  > „Z dôvodu primeranej aplikácie mandátnej zmluvy sa pri porušení povinností pri výkone funkcie aplikuje právna úprava náhrady škody podľa § 373 OBZ v dôsledku uplatnenia právnych následkov mimozmluvnej zodpovednosti podľa § 757 OBZ v spojení s úpravou premlčania (§§ 387 - 408).“
+
 ### § 758
 
 **Doslovné znenie:**

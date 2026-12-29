@@ -142,6 +142,14 @@ Nasledujúcimi ustanoveniami sa otvára Oddiel 3 Dielu IV Obchodného zákonník
 
 Ustanovenie taxatívne (s výhradou písmena k, ktoré pôsobí ako zvyšková kompetenčná klauzula) vymedzuje pôsobnosť valného zhromaždenia ako najvyššieho orgánu spoločnosti s ručením obmedzeným. Zahŕňa jednak schvaľovanie zásadných majetkových a organizačných rozhodnutí (schválenie účtovnej závierky a rozdelenia zisku, zmeny základného imania, zmena právnej formy, predaj podniku), jednak personálne rozhodnutia týkajúce sa obsadenia a odmeňovania štatutárneho orgánu a dozornej rady, a napokon aj rozhodnutia so sankčným charakterom (vylúčenie spoločníka). Písmeno k) funguje ako generálna klauzula, ktorá umožňuje spoločenskej zmluve alebo stanovám rozšíriť pôsobnosť valného zhromaždenia aj na ďalšie otázky, čo odráža dispozitívnu povahu vnútornej organizácie spoločnosti s ručením obmedzeným v porovnaní s akciovou spoločnosťou. Odsek 2 rieši rozhodovanie o vymenovaní a odvolaní prokuristu, ktoré subsidiárne patrí valnému zhromaždeniu, pokiaľ spoločenská zmluva neurčí inak (napríklad zverením tejto právomoci konateľom). Odsek 3 zakotvuje tzv. právo prieťahu (Evokationsrecht) – valné zhromaždenie si môže vyhradiť rozhodovanie vecí, ktoré by inak patrili do pôsobnosti iných orgánov, čím sa potvrdzuje jeho postavenie ako hierarchicky najvyššieho orgánu spoločnosti, ktorý môže zasahovať aj do obchodného vedenia, hoci to primárne patrí konateľom.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/20/2024](https://obcan.justice.sk/content/public/item/3fd65b0c-3705-4d73-9840-d827d5bc6496) — 22. 12. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-20-2024.md)
+  > „Dovolací súd vo všeobecnosti ďalej uvádza, že v zmysle kogentnej zákonnej úpravy obsiahnutej v § 125 ods. 1 písm. f) ObZ, valné zhromaždenie má právo určiť výšku odmeny, čas a spôsob vyplácania odmien pre konateľov. Konateľom patrí pôsobnosť v ostatných veciach, ktoré zo zákona nepatria do pôsobnosti valného zhromaždenia, prípadne dozornej rady spoločnosti. Nie je vylúčené, že za spoločnosť môžu konať aj iné osoby, a to na základe zastúpenia zmluvného, resp. zákonného.“
+- *NS SR* [3Obo/19/2016](https://obcan.justice.sk/content/public/item/a207652e-adc1-452a-8414-a6c8945fae6d) — 26. 10. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obo-19-2016.md)
+  > „Prijatím uznesení valného zhromaždenia, ktorými bol žalovaným 1/ a 2/, ako spoločníkom, udelený súhlas s prevodom ich obchodných podielov, došlo k prijatiu rozhodnutia o zmene spoločenskej zmluvy v súlade s ustanovením § 125 ods. 1 písm. d/ Obchodného zákonníka v spojení s § 141 ods. 3 Obchodného zákonníka.“
+  *Poznámka:* Najvyšší súd rozhodoval ako odvolací súd podľa § 125 ods. 1 písm. d/ v znení účinnom ku dňu 18. 11. 2002.
+
 ### § 126
 
 **Doslovné znenie:**
@@ -304,6 +312,13 @@ Ustanovenie upravuje rozhodovanie o obchodnom vedení spoločnosti v prípade vi
 > (2) Konatelia predkladajú valnému zhromaždeniu na schválenie riadnu individuálnu účtovnú závierku a mimoriadnu individuálnu účtovnú závierku a návrh na rozdelenie zisku alebo úhradu strát v súlade so spoločenskou zmluvou a stanovami. Ak osobitný zákon ukladá spoločnosti povinnosť vyhotoviť výročnú správu, konatelia predkladajú valnému zhromaždeniu na prerokovanie spolu s riadnou alebo mimoriadnou individuálnou účtovnou závierkou výročnú správu.
 
 Ustanovenie vymedzuje základné povinnosti konateľov súvisiace s vedením evidencie a informovaním spoločníkov a s predkladaním účtovnej dokumentácie valnému zhromaždeniu. Odsek 1 ukladá konateľom povinnosť zabezpečiť riadne vedenie predpísanej evidencie a účtovníctva (v súlade s osobitnými predpismi, najmä zákonom o účtovníctve), viesť zoznam spoločníkov podľa § 118 a informovať spoločníkov o záležitostiach spoločnosti, čo konkretizuje ich všeobecnú povinnosť starostlivosti podľa § 135a vo vzťahu k evidenčnej a informačnej agende. Odsek 2 upravuje povinnosť predkladať valnému zhromaždeniu na schválenie riadnu a mimoriadnu individuálnu účtovnú závierku a návrh na rozdelenie zisku alebo úhradu strát, prípadne aj výročnú správu, ak ju spoločnosť musí vyhotoviť podľa osobitného predpisu (typicky pri prekročení stanovených veľkostných kritérií). Táto povinnosť je predpokladom riadneho výkonu pôsobnosti valného zhromaždenia podľa § 125 ods. 1 písm. b), keďže bez predloženia relevantných podkladov by spoločníci nemohli kvalifikovane rozhodnúť o schválení závierky ani o rozdelení zisku.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžfk/23/2019](https://obcan.justice.sk/content/public/item/42fbfde1-1ae9-4316-8917-6802fc8b84e0) — 27. 7. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžfk-23-2019.md)
+  > „Hore uvedená povinnosť štatutárneho orgánu obchodnej spoločnosti zabezpečiť riadne vedenie účtovníctva so sebou najmä nesie povinnosť dodržiavať základné princípy, poprípade zásady vedenia účtovníctva obsiahnuté v § 8 zákona č. 431/2002 Z.z. o účtovníctve v znení neskorších predpisov“
+- *NS SR* [1Sžf/22/2016](https://obcan.justice.sk/content/public/item/7ea57a39-c48a-4aef-9c61-5cd6ad5a3972) — 24. 1. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžf-22-2016.md)
+  > „V súvislosti s uvedeným záväzkom obozretnosti podnikania musí Najvyšší súd upozorniť žalobcu na povinnosť štatutárneho orgánu, ktorý je vlastný jeho právnej forme, v zmysle § 135 ods. 1 Obchodného zákonníka okrem iného zabezpečiť riadne vedenie účtovníctva postupom podľa požiadaviek a v medziach zásad zakotvených v zákone č. 431/2002 Z.z. o účtovníctve … Najvyšší súd vo svojej ustálenej judikatúre nazerá na účtovníctvo ako na významný evidenčný zdroj informácií nielen spoločníkov (akcionárov) ale aj štatutárnych a dozorných orgánov o účtovných prípadoch“
 
 ### § 135a
 
