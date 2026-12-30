@@ -146,6 +146,11 @@ Ustanovenie upravuje predzmluvnú povinnosť mlčanlivosti o dôverných inform�
 
 Ustanovenie upravuje formálne požiadavky na platnosť obchodnoprávnej zmluvy. Odsek 1 vychádza zo zásady bezformálnosti právnych úkonov ako všeobecného pravidla – zmluva je platná aj v ústnej alebo konkludentnej forme, pokiaľ zákon pre daný typ zmluvy výslovne nevyžaduje písomnú formu (čo je prípad napríklad zmluvy o uzavretí budúcej zmluvy podľa § 289 ods. 2 alebo zmluvy o predaji podniku); druhou alternatívou vzniku požiadavky písomnej formy je prejavenie vôle čo i len jednej zo strán počas rokovaní, že si písomnú formu praje – takýto prejav vôle vytvára záväznú podmienku platnosti, aj keby inak zákon písomnú formu nevyžadoval. Odsek 2 upravuje tzv. klauzulu o písomnej forme zmien (no oral modification clause) – ak si strany v písomnej zmluve dohodli, že ju možno meniť či rušiť len písomne, táto dohoda ich viaže a akákoľvek neskoršia ústna alebo konkludentná zmena je neúčinná. Praktický význam tohto ustanovenia je značný, keďže poskytuje stranám nástroj na zvýšenie právnej istoty a dôkaznej bezpečnosti obchodných vzťahov, pričom zabraňuje sporom o tom, či k neformálnej zmene zmluvy skutočne došlo; slovenská aj česká judikatúra sa však v minulosti zaoberala otázkou, do akej miery možno aj takúto doložku prekonať konkludentným správaním strán, ktoré jednoznačne smeruje k zmene záväzku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/14/2023](https://obcan.justice.sk/content/public/item/c3695168-6b23-41dd-b9d2-f423119e9dbd) — 25. 4. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obdo-14-2023.md)
+  > „Pre dosiahnutie záverov predkladaných dovolateľom je potom potrebné aplikovať všeobecnú úpravu obsiahnutú v § 272 ods. 2 OBZ vzťahujúcu sa na obchodné záväzkové vzťahy. Aplikácia uvedeného zákonného ustanovenia súdu ukladá skúmať obsah zmluvy uzatvorenej medzi zmluvnými stranami a v závislosti od toho, či si zmluvné strany v zmluve dohodli povinnosť zmeniť alebo zrušiť zmluvu len písomne, prijať záver, či bolo možné zmluvu zmeniť alebo zrušiť len písomne. Aplikácia § 272 ods. 2 OBZ tak súdom aj v prípade písomne uzatvorenej zmluvy umožňuje prijať záver, že takúto zmluvu je možné zmeniť alebo zrušiť, aj na základe ústnej dohody zmluvných strán, ak sa zmluvné strany v zmluve výslovne nedohodli inak“
+
 ### § 273
 
 **Doslovné znenie:**
@@ -679,6 +684,11 @@ Spôsob plnenia
 
 Ustanovenie zakotvuje splnenie ako najbežnejší a najprirodzenejší spôsob zániku záväzku a upravuje jeho variácie z hľadiska včasnosti a bezvadnosti plnenia. Odsek 1 formuluje ideálny prípad – riadne a včasné splnenie, ktoré bez ďalšieho vedie k zániku záväzku. Odsek 2 rieši prípad omeškaného (neskorého) plnenia dlžníka – aj takéto plnenie v zásade vedie k zániku záväzku, avšak iba za predpokladu, že záväzok medzičasom nezanikol iným spôsobom, konkrétne odstúpením veriteľa od zmluvy (ktoré by malo prednosť, ak k nemu došlo skôr, než dlžník oneskorene plnil) – táto úprava koreluje s pravidlami o odstúpení od zmluvy pre omeškanie podľa § 345 a nasl. Odsek 3 upravuje osobitný mechanizmus premeny obsahu záväzku pri vadnom plnení – ak dlžník poskytne plnenie s vadami a veriteľ buď nemá právo odstúpiť od zmluvy (napríklad ide o nepodstatné porušenie a neuplynula dodatočná lehota), alebo toto právo síce má, ale nevyužije ho, pôvodný obsah záväzku sa transformuje na nároky veriteľa vyplývajúce z vád plnenia (napríklad právo na zľavu, opravu, výmenu tovaru) a záväzok zaniká až uspokojením týchto (transformovaných) nárokov, nie samotným (vadným) odovzdaním plnenia. Odsek 4 zdôrazňuje, že oneskorenie ani vadnosť plnenia a ich riešenie podľa odsekov 2 a 3 sa nedotýkajú prípadných samostatných nárokov veriteľa na náhradu škody spôsobenej omeškaním či vadným plnením, ani nárokov na zmluvnú pokutu, ak bola pre takéto porušenie povinnosti dohodnutá – tieto sankčné a kompenzačné nároky existujú popri (a nezávisle od) mechanizmu zániku samotného hlavného záväzku.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2ObdoV/1/2024](https://obcan.justice.sk/content/public/item/2b63616a-f9aa-4b4e-93a2-2d4aca5e6ff1) — 25. 6. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2ObdoV-1-2024.md)
+  > „I. Komisionárska zmluva zakladá právny vzťah medzi komisionárom a komitentom, ktorý má povahu tzv. nepriameho zastúpenia. Komisionár ako nepriamy zástupca komitenta, koná na účet komitenta, ale vo vlastnom mene, preto z jeho konania voči tretím osobám nevznikajú priamo žiadne práva a povinnosti zastúpenému. II. Aby mohol komisionár vymáhať pohľadávku komitenta, musí mu ju tento zákonom predpísaným spôsobom postúpiť. Vo vzťahu k dlžníkovi potom komisionár vystupuje ako vlastník pohľadávky. Plnenie dlžníka komisionárovi má účinky splnenia záväzku dlžníka len u pohľadávky, ktorá patrí komisionárovi, lebo plnenie tretej osoby komisionárovi nemá voči komitentovi žiadne účinky.“
+
 ### § 325
 
 **Doslovné znenie:**
@@ -972,6 +982,14 @@ Ustanovenie upravuje inštitút predčasného (anticipovaného) odstúpenia od z
 > (3) Ak z obsahu zmluvy vyplýva, že veriteľ nemá záujem na splnení záväzku po dobe určenej pre jeho plnenie, nastanú účinky odstúpenia od zmluvy začiatkom omeškania dlžníka, ak veriteľ neoznámi pred touto dobou, že trvá na plnení záväzku.
 
 Ustanovenie upravuje procesnú (formálnu) stránku a časové účinky odstúpenia od zmluvy. Odsek 1 zakotvuje, že odstúpenie od zmluvy je jednostranným, adresovaným právnym úkonom, ktorého účinky (zánik zmluvy) nastávajú doručením prejavu vôle oprávnenej strany druhej strane (teória dôjdenia, nie odoslania) – po doručení sa účinky odstúpenia stávajú definitívnymi a nemožno ich jednostranne odvolať alebo zmeniť bez súhlasu druhej strany, čo poskytuje obom stranám právnu istotu o osude zmluvy. Odsek 2 chráni stranu, ktorá svoju povinnosť dodatočne splnila predtým, než sa dozvedela o zamýšľanom odstúpení – ak sa oprávnená strana dozvie (bola jej doručená správa), že povinnosť, ktorej porušenie malo byť dôvodom odstúpenia, už bola splnená, stráca právo od zmluvy odstúpiť, keďže dôvod na odstúpenie zanikol skôr, než sa oprávnená strana svojho práva reálne dovolala. Odsek 3 rieši osobitnú, tzv. fixnú povahu záväzku – ak z obsahu zmluvy vyplýva, že veriteľ stráca záujem na plnení po uplynutí dohodnutej doby (typicky pri záväzkoch, kde je oneskorené plnenie prakticky bezcenné, napríklad dodanie tovaru na konkrétnu jednorazovú udalosť), účinky odstúpenia nastávajú automaticky, už samotným začiatkom omeškania dlžníka, bez potreby ďalšieho samostatného prejavu vôle o odstúpení – výnimkou je situácia, keď veriteľ pred uplynutím tejto doby oznámi, že napriek fixnej povahe záväzku na plnení trvá, čím sa automatický zánik zmluvy vylučuje a veriteľ si zachováva možnosť neskoršieho plnenia dlžníkom.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obdo/31/2023](https://obcan.justice.sk/content/public/item/b02311f9-4ea0-4e34-888c-54b13de656aa) — 30. 7. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-31-2023.md)
+  > „Preto k argumentácii žalovaného smerujúcej k tomu, že daná zmluva o preprave predstavovala tzv. fixnú zmluvu, u ktorej účinky odstúpenia nastávajú priamo zo zákona (§ 349 ods. 3 OBZ), dovolací súd už len ako doplnenie komplexnosti úvah súdov nižšej inštancie a obiter dicta uvádza, že za fixné sa považujú vo všeobecnosti zmluvy, z obsahu ktorých vyplýva, že veriteľ nemá záujem na splnení záväzku po dobe stanovenej pre splnenie.“
+  >
+  > „Pre kvalifikáciu zmluvy ako fixnej nestačí iba zdôraznenie záujmu veriteľa, tu žalovaného, na včasnom plnení záväzku.“
+  *Poznámka:* Dovolací súd to uviedol ako obiter dictum.
 
 ### § 350
 

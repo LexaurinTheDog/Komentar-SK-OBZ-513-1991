@@ -8,6 +8,13 @@
 
 Ustanovenie preberá pre akciovú spoločnosť konštrukciu súdneho vyslovenia neplatnosti uznesenia valného zhromaždenia, ktorá je primárne upravená pri spoločnosti s ručením obmedzeným v § 131, a robí z nej všeobecný procesný rámec pre napádanie uznesení najvyššieho orgánu akciovej spoločnosti. Odkazom na § 131 sa preberá tak okruh aktívne legitimovaných osôb a lehota na podanie návrhu, ako aj hmotnoprávne dôvody neplatnosti spočívajúce v rozpore uznesenia so zákonom, spoločenskou zmluvou alebo stanovami, pričom súd môže návrhu vyhovieť len vtedy, ak porušenie mohlo mať závažné právne následky a ak sa navrhovateľ nemôže domôcť nápravy inak. Druhá veta zavádza osobitnú, pre akciovú spoločnosť typickú procesnú prekážku – akcionár, ktorý sa valného zhromaždenia osobne alebo v zastúpení zúčastnil, môže návrh na vyslovenie neplatnosti podať iba vtedy, ak už na samotnom valnom zhromaždení uplatnil svoj nesúhlas formou protestu zaznamenaného do zápisnice. Tento predpoklad slúži ochrane právnej istoty spoločnosti a ostatných akcionárov pred účelovým, dodatočným napádaním uznesení zo strany akcionárov, ktorí sa hlasovania priamo zúčastnili a nevzniesli proti nemu žiadnu námietku, a súčasne motivuje akcionárov, aby svoje výhrady uplatňovali bezprostredne v priebehu rokovania, kde ešte môžu byť predmetom vysvetlenia či úpravy návrhu uznesenia. Požiadavka protestu sa netýka akcionárov, ktorí sa valného zhromaždenia nezúčastnili vôbec, prípadne im hlasovanie nebolo umožnené v rozpore so zákonom, keďže tí nemali reálnu možnosť protest uplatniť.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/39/2023](https://obcan.justice.sk/content/public/item/1e8bd0ce-a9b5-499d-8743-8e86a9f80ab6) — 30. 9. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-39-2023.md)
+  > „Z uvedeného záveru potom vyplýva, že pre úspešné podanie žaloby o neplatnosť uznesení prijatých na tomto MVZ sa v zmysle § 183 Obchodného zákonníka vyžaduje protest akcionára do zápisnice z MVZ, čo sa však nestalo. Nie je možné preto konštatovať, že by súdy nižšej inštancie nesprávne aplikovali a interpretovali § 131 a § 183 Obchodného zákonníka“
+- *NS SR* [1Obdo/75/2021](https://obcan.justice.sk/content/public/item/465026b5-1168-4c0c-860d-ec0763c5c637) — 27. 9. 2022, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Obdo-75-2021.md)
+  > „Dovolací súd sa stotožnil s odvolacím súdom, ktorý uviedol, že pokiaľ zo zákonnej úpravy § 131 v spojení s § 183 Obchodného zákonníka vyplývajú zákonodarcom stanovené obmedzenia pri uplatňovaní práv na určenie neplatnosti rozhodnutí valného zhromaždenia a tieto sa vo vyvolanom súdnom spore rešpektujú, nemožno prijať záver o formalistickom prístupe pri aplikovaní a výklade týchto právnych noriem.“
+
 ### § 183a
 
 **Doslovné znenie:**

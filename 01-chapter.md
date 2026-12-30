@@ -51,6 +51,14 @@ Paragraf 2 obsahuje legálnu definíciu podnikania, ktorá je jedným zo základ
 
 Toto ustanovenie chráni istotu obchodného styku a tretie osoby, ktoré vstupujú do právnych vzťahov s osobou vykonávajúcou podnikateľskú činnosť. Aj keď určitá osoba nemá oprávnenie na podnikanie, prípadne jej bolo podnikanie zakázané, jej právne úkony voči tretím osobám zostávajú platné, čo znamená, že zmluvy uzavreté takouto osobou nie sú neplatné len z dôvodu absencie verejnoprávneho oprávnenia. Ide o rozdelenie súkromnoprávnych a verejnoprávnych dôsledkov neoprávneného podnikania, pretože verejnoprávne sankcie, napríklad podľa živnostenského zákona alebo priestupkového práva, ostávajú nedotknuté a uplatňujú sa samostatne. Odsek 2 zároveň zakotvuje osobitnú zodpovednosť za škodu spôsobenú výkonom neoprávnenej podnikateľskej činnosti, pričom zodpovedná je nielen samotná neoprávnená osoba, ale aj osoby konajúce v jej mene a na jej účet, čo má odradzujúci účinok a súčasne chráni poškodených, ktorí sa môžu domáhať náhrady škody bez ohľadu na to, či konajúca osoba mala formálne oprávnenie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3To/9/2018](https://www.nsud.sk/data/att/d3d/520655.333ead.pdf) — 18. 9. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3To-9-2018.md)
+  > „Uzavretím Zmluvy o NFP sa totiž deklaroval stav, že obžalovaný je žiadateľom, ktorý splnil všetky podmienky pre vznik nároku na nenávratný finančný príspevok, pričom a to je určujúce, že samotný žiadateľ sa nemôže „vyviňovať“ z následného nedostatku zisteného kontrolnou činnosťou v oblasti živnostenského oprávnenia, pretože bol plnohodnotným podnikateľom podľa § 2 ods. 2 písm. b) Obchodného zákonníka … pričom odvolací súd v tomto smere poukazuje na ustanovenie § 3 ods. 1 Obchodného zákonníka, podľa ktorého platnosť právneho úkonu nie je dotknutá tým, že určitá osoba nemá oprávnenie na podnikanie, t. j. Zmluva o NFP je platná a účastníci zmluvy ňou boli viazaní a boli povinní ju dodržiavať … a osoba, ktorá bez oprávnenia na podnikanie vykonáva túto činnosť a osoby, ktoré túto činnosť vykonávajú v jej mene a na jej účet totiž podľa § 3 ods. 2 Obchodného zákonníka zodpovedajú za škodu, ktorú tým spôsobili.“
+  >
+  > „Z uvedeného explicitne vyplýva zodpovednosť (sankcia) uplatňovaná aj podľa právnych noriem verejného práva vrátane trestného práva.“
+  *Poznámka:* Najvyšší súd tu rozhodoval ako odvolací súd v trestnej veci.
+
 ### § 3a
 
 **Doslovné znenie:**
@@ -79,6 +87,13 @@ Toto ustanovenie rozširuje pôsobnosť Obchodného zákonníka aj na osoby, kto
 
 Paragraf 5 otvára Diel II venovaný podniku a obchodnému imaniu a obsahuje kľúčovú legálnu definíciu podniku, ktorá je pre obchodné právo tradičným a osobitým pojmom odlišným od podnikateľa ako subjektu práva. Podnik je definovaný funkčne, ako organizovaný súbor hmotných zložiek, napríklad nehnuteľností a zásob, osobných zložiek, teda zamestnancov a ich know-how, a nehmotných zložiek, ako sú práva duševného vlastníctva alebo obchodné tajomstvo, ktoré spolu tvoria funkčný celok slúžiaci podnikateľskej činnosti. Podnik teda nie je právnickou osobou ani samostatným subjektom práva, ale predmetom právnych vzťahov, ktorý môže byť ako celok prevádzaný zmluvou, vkladaný do spoločnosti, prenajímaný alebo záložne zaťažovaný. Druhá veta zdôrazňuje širší okruh majetkových hodnôt patriacich k podniku, ktoré zahŕňajú nielen veci v užšom zmysle, ale aj pohľadávky a iné majetkové hodnoty, pokiaľ objektívne slúžia alebo majú slúžiť prevádzke podniku, čo má význam najmä pri vymedzení rozsahu prevodu podniku podľa neskorších ustanovení zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sfk/8/2024](https://obcan.justice.sk/content/public/item/92687c1b-c0fd-47de-9aa2-64eff7f9d110) — 31. 3. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sfk-8-2024.md)
+  > „Kasačný súd nevidel dôvod odkloniť sa od názoru správneho súdu, že zásadná právna otázka týkajúca sa možnosti prevoditeľnosti oprávnení verejnoprávnej povahy pri predaji podniku, … je otázkou noriem obchodného práva, ktoré ustanovujú, ktoré zložky podniku je možné subsumovať pod ust. § 5 Obchodného zákonníka, pričom na sťažovateľa ako kupujúceho tak prechádzajú len práva majetkové, a nie oprávnenia verejnoprávnej povahy, či iné oprávnenie alebo povolenie udelené predávajúcemu na podnikateľskú činnosť, rovnako na kupujúceho neprechádzajú daňové povinnosti, záväzky voči štátnemu rozpočtu, povinnosť platiť clo, pokuty uložené orgánmi verejnej správy a iné záväzky verejnoprávnej povahy.“
+- *NS SR* [4Obdo/70/2020](https://www.nsud.sk/data/att/139/503294.85a957.pdf) — 27. 4. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-70-2020.md)
+  > „Najvyšší súd sa v uvedenom rozhodnutí priklonil k záveru najvyššieho súdu vyslovenému v rozsudku z 27. októbra 2015, sp. zn. 1Sžso/37/2014, že pojem „ak súvisia s prevádzkovaním podniku počas konkurzu“ je potrebné vykladať v zmysle definície podniku uvedenej v ustanovení § 5 Obchodného zákonníka s tým, že ak správca neuskutočnil relevantné úkony smerujúce k ukončeniu podnikateľskej činnosti úpadcu, dochádza k prevádzkovaniu podniku počas konkurzu.“
+
 ### § 6
 
 **Doslovné znenie:**
@@ -92,6 +107,13 @@ Paragraf 5 otvára Diel II venovaný podniku a obchodnému imaniu a obsahuje kľ
 > (4) Vlastné imanie tvoria vlastné zdroje financovania obchodného majetku podnikateľa podľa osobitného predpisu.
 
 Toto ustanovenie zavádza sústavu základných majetkových pojmov, ktoré sa následne používajú v celom zákonníku, najmä pri úprave obchodných spoločností, ich základného imania a účtovníctva. Obchodný majetok podľa odseku 1 predstavuje aktíva podnikateľa, teda súhrn vecí, pohľadávok a iných peniazmi oceniteľných hodnôt slúžiacich podnikaniu, zatiaľ čo obchodné imanie podľa odseku 2 je širší pojem zahŕňajúci popri aktívach aj záväzky vzniknuté v súvislosti s podnikaním, teda pasívnu stránku majetkovej bilancie. Čisté obchodné imanie definované v odseku 3 zodpovedá ekonomickému pojmu vlastného kapitálu v účtovnom zmysle, keďže sa vypočíta ako rozdiel medzi obchodným majetkom a záväzkami, a má zásadný význam napríklad pri posudzovaní úpadku, pri určovaní hodnoty obchodného podielu alebo pri rozdeľovaní zisku. Odsek 4 odkazuje na osobitný predpis, ktorým je zákon o účtovníctve, pri definovaní vlastného imania ako vlastných zdrojov financovania majetku, čím zákon prepája obchodnoprávnu a účtovnú terminológiu a zabezpečuje ich vzájomnú konzistenciu pri aplikácii oboch predpisov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/307/2019](https://www.nsud.sk/data/att/182/509286.bf65e1.pdf) — 30. 9. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-307-2019.md)
+  > „Dovolací súd uvádza, že pod pojmom „čisté obchodné imanie“ v zmysle § 6 ods. 3 Obchodného zákonníka sa rozumie obchodný majetok po odpočítaní záväzkov vzniknutých podnikateľovi v súvislosti s podnikaním. Vyjadruje teda aktíva podnikateľského subjektu zmenšené o jeho pasíva (záväzky). Naproti tomu „výnosy z podnikania“ sú peňažnou čiastkou, ktorú podnik získal zo všetkých svojich činností za určité účtovné obdobie bez ohľadu na to, či v tom období došlo k ich úhrade.“
+- *NS SR* [5Tdo/81/2012](https://www.nsud.sk/data/att/eb1/653020.df628c.pdf) — 13. 12. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Tdo-81-2012.md)
+  > „Okrem jednotlivých subjektov spoločnosti je potrebné dôsledne odlišovať aj obchodný majetok spoločnosti, základné imanie, vklad spoločníka a obchodný podiel. Obchodným majetkom je v zmysle § 6 ods. 1 Obchodného zákonníka súhrn majetkových hodnôt (vecí, pohľadávok a iných práv a peniazmi oceniteľných iných hodnôt), ktoré patria spoločnosti a slúžia alebo sú určené na jej podnikanie, resp. na iný účel, na ktorý bola založená. Základné imanie spoločnosti je podľa § 58 ods. 1 Obchodného zákonníka peňažné vyjadrenie súhrnu peňažných i nepeňažných vkladov všetkých spoločníkov do spoločnosti. Hodnota majetku spoločnosti pritom môže byť rozdielna ako hodnota základného imania.“
 
 ### § 7
 
@@ -282,6 +304,14 @@ Toto ustanovenie ešte viac rozširuje zásadu ochrany dobrej viery tretích os�
 > (4) Tovar porušujúci právo k obchodnému tajomstvu je tovar, ktorého návrh, vlastnosti, fungovanie, výrobný proces alebo uvedenie na trh má podstatné výhody z obchodného tajomstva, ktoré bolo porušené.
 
 Paragrafom 17 začína Diel V venovaný obchodnému tajomstvu, ktoré zákon radí medzi práva patriace k podniku popri obchodnom mene. Legálna definícia v odseku 1 vyžaduje kumulatívne splnenie štyroch znakov, obchodné, výrobné alebo technické skutočnosti súvisiace s podnikom, ich skutočnú alebo aspoň potenciálnu hospodársku hodnotu, ich bežnú nedostupnosť v príslušných obchodných kruhoch a napokon subjektívnu vôľu majiteľa udržať ich v tajnosti spolu s objektívnymi opatreniami smerujúcimi k tomuto utajeniu, ako sú zmluvy o mlčanlivosti, obmedzenie prístupu k dokumentácii alebo technické zabezpečenie. Táto definícia je zosúladená s právom Európskej únie upravujúcim ochranu know-how a obchodných informácií pred neoprávneným získaním, využitím a sprístupnením. Odseky 2 a 3 definujú kľúčové subjekty vzťahov okolo obchodného tajomstva, majiteľa ako osobu oprávnene nakladajúcu s tajomstvom v súvislosti s vlastným podnikaním a rušiteľa ako osobu, ktorá tajomstvo porušuje alebo ohrozuje, pričom tieto pojmy sa následne používajú v celej sústave právnych prostriedkov ochrany upravených v Diele III Hlavy V zákona. Odsek 4 zavádza pojem tovaru porušujúceho právo k obchodnému tajomstvu, teda tovaru, ktorý svoje podstatné vlastnosti alebo výrobný proces odvodzuje z porušeného tajomstva, čo je relevantné najmä pri uplatňovaní zdržovacích a odstraňovacích nárokov namierených proti takémuto tovaru.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Sžo/41/2013](https://www.nsud.sk/data/att/69d/620461.fe6ac0.pdf) — 27. 1. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sžo-41-2013.md)
+  > „Najvyšší súd v tejto súvislosti zdôrazňuje, že dojednanie zmluvných strán o tom, že určité náležitosti zmluvy tvoria predmet obchodného tajomstva, nepostačuje na to, aby sa tieto skutočnosti stali obchodným tajomstvom, pokiaľ nenapĺňajú pojmové znaky vymedzené ustanovením § 17 Obchodného zákonníka. Rovnako zo žiadnych ustanovení zmluvy nevyplýva, že by zmluvné strany jasne označili informácie za dôverné v zmysle ust. § 271 Obchodného zákonníka.“
+- *NS SR* [5Sži/7/2012](https://www.nsud.sk/data/att/580/663942.781209.pdf) — 28. 2. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Sži-7-2012.md)
+  > „V zmysle citovaného zákonného ustanovenia ide teda o päť taxatívne vymenovaných charakteristík, ktoré musí daná informácia spĺňať, aby mohla byť považovaná za obchodné tajomstvo.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia, ktoré hovorilo o vôli „podnikateľa“; platné znenie používa pojem „majiteľ obchodného tajomstva“.
 
 ### § 18
 

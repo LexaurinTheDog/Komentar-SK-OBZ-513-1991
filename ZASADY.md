@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [513/1991 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/1991/513/)
 
-Vyťažených bolo 55 judikatúrnych téz z 50 miestnych rozhodnutí.
+Vyťažených bolo 81 judikatúrnych téz z 72 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -19,12 +19,45 @@ Vyťažených bolo 55 judikatúrnych téz z 50 miestnych rozhodnutí.
 - *NS SR* [2Cdo/101/2018](judikatura/NS-SR-2Cdo-101-2018.md) ([plný text](https://www.nsud.sk/data/att/ecb/524723.319eac.pdf)) — 23. 5. 2019, rozsudok, citovaná pasáž
   > „Negáciou samostatnosti nie je plnenie prevzatých záväzkov, prípadne viazanosť pokynmi klienta a pod. Sústavnosť podnikania nemožno vykladať reštriktívne, napríklad tak, že by malo ísť o nepretržitú podnikateľská činnosť. Kritérium sústavnosti spĺňa aj sezónna činnosť, prípadne činnosť, ktorú podnikateľ na určitý čas preruší a znovu v nej pokračuje. Dôležité je, aby úmyslom podnikateľa bolo vykonávať túto činnosť opakovane. Požiadavka sústavnosti vylučuje z podnikateľskej činnosti takú činnosť, ktorá sa vykonáva náhodne, výnimočne, prípadne príležitostne (viď komentár ASPI k § 2 Obchodného zákonníka).“
 
+### [§ 3](01-chapter.md)
+
+- *NS SR* [3To/9/2018](judikatura/NS-SR-3To-9-2018.md) ([plný text](https://www.nsud.sk/data/att/d3d/520655.333ead.pdf)) — 18. 9. 2019, rozsudok, citovaná pasáž
+  > „Uzavretím Zmluvy o NFP sa totiž deklaroval stav, že obžalovaný je žiadateľom, ktorý splnil všetky podmienky pre vznik nároku na nenávratný finančný príspevok, pričom a to je určujúce, že samotný žiadateľ sa nemôže „vyviňovať“ z následného nedostatku zisteného kontrolnou činnosťou v oblasti živnostenského oprávnenia, pretože bol plnohodnotným podnikateľom podľa § 2 ods. 2 písm. b) Obchodného zákonníka … pričom odvolací súd v tomto smere poukazuje na ustanovenie § 3 ods. 1 Obchodného zákonníka, podľa ktorého platnosť právneho úkonu nie je dotknutá tým, že určitá osoba nemá oprávnenie na podnikanie, t. j. Zmluva o NFP je platná a účastníci zmluvy ňou boli viazaní a boli povinní ju dodržiavať … a osoba, ktorá bez oprávnenia na podnikanie vykonáva túto činnosť a osoby, ktoré túto činnosť vykonávajú v jej mene a na jej účet totiž podľa § 3 ods. 2 Obchodného zákonníka zodpovedajú za škodu, ktorú tým spôsobili.“
+  >
+  > „Z uvedeného explicitne vyplýva zodpovednosť (sankcia) uplatňovaná aj podľa právnych noriem verejného práva vrátane trestného práva.“
+
+### [§ 5](01-chapter.md)
+
+- *NSS SR* [2Sfk/8/2024](judikatura/NSS-SR-2Sfk-8-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/92687c1b-c0fd-47de-9aa2-64eff7f9d110)) — 31. 3. 2025, rozsudok, citovaná pasáž
+  > „Kasačný súd nevidel dôvod odkloniť sa od názoru správneho súdu, že zásadná právna otázka týkajúca sa možnosti prevoditeľnosti oprávnení verejnoprávnej povahy pri predaji podniku, … je otázkou noriem obchodného práva, ktoré ustanovujú, ktoré zložky podniku je možné subsumovať pod ust. § 5 Obchodného zákonníka, pričom na sťažovateľa ako kupujúceho tak prechádzajú len práva majetkové, a nie oprávnenia verejnoprávnej povahy, či iné oprávnenie alebo povolenie udelené predávajúcemu na podnikateľskú činnosť, rovnako na kupujúceho neprechádzajú daňové povinnosti, záväzky voči štátnemu rozpočtu, povinnosť platiť clo, pokuty uložené orgánmi verejnej správy a iné záväzky verejnoprávnej povahy.“
+- *NS SR* [4Obdo/70/2020](judikatura/NS-SR-4Obdo-70-2020.md) ([plný text](https://www.nsud.sk/data/att/139/503294.85a957.pdf)) — 27. 4. 2021, uznesenie, citovaná pasáž
+  > „Najvyšší súd sa v uvedenom rozhodnutí priklonil k záveru najvyššieho súdu vyslovenému v rozsudku z 27. októbra 2015, sp. zn. 1Sžso/37/2014, že pojem „ak súvisia s prevádzkovaním podniku počas konkurzu“ je potrebné vykladať v zmysle definície podniku uvedenej v ustanovení § 5 Obchodného zákonníka s tým, že ak správca neuskutočnil relevantné úkony smerujúce k ukončeniu podnikateľskej činnosti úpadcu, dochádza k prevádzkovaniu podniku počas konkurzu.“
+
+### [§ 6](01-chapter.md)
+
+- *NS SR* [2Cdo/307/2019](judikatura/NS-SR-2Cdo-307-2019.md) ([plný text](https://www.nsud.sk/data/att/182/509286.bf65e1.pdf)) — 30. 9. 2020, uznesenie, citovaná pasáž
+  > „Dovolací súd uvádza, že pod pojmom „čisté obchodné imanie“ v zmysle § 6 ods. 3 Obchodného zákonníka sa rozumie obchodný majetok po odpočítaní záväzkov vzniknutých podnikateľovi v súvislosti s podnikaním. Vyjadruje teda aktíva podnikateľského subjektu zmenšené o jeho pasíva (záväzky). Naproti tomu „výnosy z podnikania“ sú peňažnou čiastkou, ktorú podnik získal zo všetkých svojich činností za určité účtovné obdobie bez ohľadu na to, či v tom období došlo k ich úhrade.“
+- *NS SR* [5Tdo/81/2012](judikatura/NS-SR-5Tdo-81-2012.md) ([plný text](https://www.nsud.sk/data/att/eb1/653020.df628c.pdf)) — 13. 12. 2016, rozsudok, citovaná pasáž
+  > „Okrem jednotlivých subjektov spoločnosti je potrebné dôsledne odlišovať aj obchodný majetok spoločnosti, základné imanie, vklad spoločníka a obchodný podiel. Obchodným majetkom je v zmysle § 6 ods. 1 Obchodného zákonníka súhrn majetkových hodnôt (vecí, pohľadávok a iných práv a peniazmi oceniteľných iných hodnôt), ktoré patria spoločnosti a slúžia alebo sú určené na jej podnikanie, resp. na iný účel, na ktorý bola založená. Základné imanie spoločnosti je podľa § 58 ods. 1 Obchodného zákonníka peňažné vyjadrenie súhrnu peňažných i nepeňažných vkladov všetkých spoločníkov do spoločnosti. Hodnota majetku spoločnosti pritom môže byť rozdielna ako hodnota základného imania.“
+
 ### [§ 15](01-chapter.md)
 
 - *NS SR* [3Obdo/57/2019](judikatura/NS-SR-3Obdo-57-2019.md) ([plný text](https://www.nsud.sk/data/att/2a8/643262.26125c.pdf)) — 27. 11. 2019, rozsudok, citovaná pasáž
   > „Dovolací súd preto uzatvára, že členovia dozornej rady nemajú zákonné oprávnenie uskutočňovať právne úkony s tretími osobami v mene akciovej spoločnosti. Oprávnenie členom dozornej rady zaväzovať vlastnými úkonmi akciovú spoločnosť nevyplýva ani zo znenia ustanovenia § 15 ods. 1 Obchodného zákonníka upravujúceho zákonné zastúpenie podnikateľa, keďže členov dozornej rady nemožno považovať za osoby, ktoré by boli pri prevádzkovaní podniku poverené určitou činnosťou.“
 - *NS SR* [3Obdo/65/2020](judikatura/NS-SR-3Obdo-65-2020.md) ([plný text](https://www.nsud.sk/data/att/546/507414.134813.pdf)) — 25. 11. 2020, uznesenie, citovaná pasáž
   > „Zákon v určitých prípadoch umožňuje, aby bol dohodnutý aj spôsob, ako budú členovia štatutárneho orgánu navonok vystupovať a svojím konaním zaväzovať právnickú osobu napríklad vymedzením počtu členov, potrebných na urobenie určitého právneho úkonu (napríklad tak, že musia konať vždy aspoň dvaja členovia štatutárneho orgánu). Ak tieto podmienky splnené nie sú a koná člen štatutárneho orgánu samostatne, ešte nemusí ísť o neplatný právny úkon, ak oprávnenie konajúceho člena orgánu konať v mene spoločnosti vyplýva z iných právnych noriem (napr. podľa § 15 alebo 16 Obchodného zákonníka)“
+
+### [§ 17](01-chapter.md)
+
+- *NS SR* [5Sžo/41/2013](judikatura/NS-SR-5Sžo-41-2013.md) ([plný text](https://www.nsud.sk/data/att/69d/620461.fe6ac0.pdf)) — 27. 1. 2015, rozsudok, citovaná pasáž
+  > „Najvyšší súd v tejto súvislosti zdôrazňuje, že dojednanie zmluvných strán o tom, že určité náležitosti zmluvy tvoria predmet obchodného tajomstva, nepostačuje na to, aby sa tieto skutočnosti stali obchodným tajomstvom, pokiaľ nenapĺňajú pojmové znaky vymedzené ustanovením § 17 Obchodného zákonníka. Rovnako zo žiadnych ustanovení zmluvy nevyplýva, že by zmluvné strany jasne označili informácie za dôverné v zmysle ust. § 271 Obchodného zákonníka.“
+- *NS SR* [5Sži/7/2012](judikatura/NS-SR-5Sži-7-2012.md) ([plný text](https://www.nsud.sk/data/att/580/663942.781209.pdf)) — 28. 2. 2013, rozsudok, citovaná pasáž
+  > „V zmysle citovaného zákonného ustanovenia ide teda o päť taxatívne vymenovaných charakteristík, ktoré musí daná informácia spĺňať, aby mohla byť považovaná za obchodné tajomstvo.“
+
+### [§ 56](02-chapter.md)
+
+- *NSS SR* [5Sfk/2/2022](judikatura/NSS-SR-5Sfk-2-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/b0874b55-4809-4bc8-b451-b5ff65af2eb8)) — 26. 4. 2022, uznesenie, citovaná pasáž
+  > „V právnom poriadku Slovenskej republiky sú obchodné spoločnosti, akou je aj sťažovateľka, samostatnými (od konateľov a spoločníkov oddelenými) subjektami práva, ktoré majú spôsobilosť mať práva a povinnosti ako aj spôsobilosť vykonávať právne úkony“
 
 ### [§ 68](02-chapter.md)
 
@@ -52,19 +85,19 @@ Vyťažených bolo 55 judikatúrnych téz z 50 miestnych rozhodnutí.
 - *NS SR* [3Obo/19/2016](judikatura/NS-SR-3Obo-19-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/a207652e-adc1-452a-8414-a6c8945fae6d)) — 26. 10. 2016, rozsudok, citovaná pasáž
   > „Prijatím uznesení valného zhromaždenia, ktorými bol žalovaným 1/ a 2/, ako spoločníkom, udelený súhlas s prevodom ich obchodných podielov, došlo k prijatiu rozhodnutia o zmene spoločenskej zmluvy v súlade s ustanovením § 125 ods. 1 písm. d/ Obchodného zákonníka v spojení s § 141 ods. 3 Obchodného zákonníka.“
 
-### [§ 131](04-chapter.md)
-
-- *NS SR* [4Obdo/39/2023](judikatura/NS-SR-4Obdo-39-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/1e8bd0ce-a9b5-499d-8743-8e86a9f80ab6)) — 30. 9. 2025, uznesenie, citovaná pasáž
-  > „Dovolací súd v súvislosti s touto otázkou poukazuje na rozsudok Najvyššieho súdu SR sp. zn. 4Obdo/22/98 publikovaný v časopise ZSP pod č. 55/2000, pričom na tento rozsudok odkazoval Najvyšší súd SR aj v uznesení sp. zn. 1Obdo/28/2017 ako aj 5Obdo/2/2017, podľa ktorých: „Domáhať sa vyslovenia neplatnosti uznesenia valného zhromaždenia obchodnej spoločnosti súdom môžu iba osoby uvedené v ustanovení § 131 ods. 1 Obchodného zákonníka a to iba v lehote a z dôvodov v ňom uvedených“. To znamená, že trojmesačná lehota je lehotou zákonnou, ktorú nie je možné meniť a preto len v tejto lehote je možné domáhať sa určenia neplatnosti rozhodnutí valného zhromaždenia.“
-- *NS SR* [7Cdo/256/2022](judikatura/NS-SR-7Cdo-256-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/a5ca8dd5-37be-4144-b6a6-7a7325d5414b)) — 12. 6. 2024, uznesenie, citovaná pasáž
-  > „Dovolací súd poukazuje na rozsudok najvyššieho súdu Slovenskej republiky zo dňa 18. novembra 2009 sp. zn. 2Sžo/11/2009, s. 5, posledný odsek podľa ktorého : „Najvyšší súd Slovenskej republiky zhodne s názorom krajského súdu udáva, že zákon č. 181/1995 Z. z. o pozemkových spoločenstvách v platnom znení neupravuje bližšie spôsob zvolávania valného zhromaždenia, neustanovuje ani lehotu, v akej sa má zvolať a neupravuje ani ďalšie procesné postupy okolo vnútro - spoločenského života takýchto spoločenstiev. Taktiež považuje za správny názor žalovaného ako i krajského súdu, že v danom prípade nie je možné nijakým spôsobom použiť analógiu k Obchodnému zákonníku“. Vzhľadom na uvedené analogická aplikácia 3- mesačnej prekluzívnej lehoty podľa § 131 ods. 1 Obchodného zákonníka nie je prípustná.“
-
 ### [§ 135](04-chapter.md)
 
 - *NS SR* [1Sžfk/23/2019](judikatura/NS-SR-1Sžfk-23-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/42fbfde1-1ae9-4316-8917-6802fc8b84e0)) — 27. 7. 2020, rozsudok, citovaná pasáž
   > „Hore uvedená povinnosť štatutárneho orgánu obchodnej spoločnosti zabezpečiť riadne vedenie účtovníctva so sebou najmä nesie povinnosť dodržiavať základné princípy, poprípade zásady vedenia účtovníctva obsiahnuté v § 8 zákona č. 431/2002 Z.z. o účtovníctve v znení neskorších predpisov“
 - *NS SR* [1Sžf/22/2016](judikatura/NS-SR-1Sžf-22-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/7ea57a39-c48a-4aef-9c61-5cd6ad5a3972)) — 24. 1. 2017, rozsudok, citovaná pasáž
   > „V súvislosti s uvedeným záväzkom obozretnosti podnikania musí Najvyšší súd upozorniť žalobcu na povinnosť štatutárneho orgánu, ktorý je vlastný jeho právnej forme, v zmysle § 135 ods. 1 Obchodného zákonníka okrem iného zabezpečiť riadne vedenie účtovníctva postupom podľa požiadaviek a v medziach zásad zakotvených v zákone č. 431/2002 Z.z. o účtovníctve … Najvyšší súd vo svojej ustálenej judikatúre nazerá na účtovníctvo ako na významný evidenčný zdroj informácií nielen spoločníkov (akcionárov) ale aj štatutárnych a dozorných orgánov o účtovných prípadoch“
+
+### [§ 183](06-chapter.md)
+
+- *NS SR* [4Obdo/39/2023](judikatura/NS-SR-4Obdo-39-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/1e8bd0ce-a9b5-499d-8743-8e86a9f80ab6)) — 30. 9. 2025, uznesenie, citovaná pasáž
+  > „Z uvedeného záveru potom vyplýva, že pre úspešné podanie žaloby o neplatnosť uznesení prijatých na tomto MVZ sa v zmysle § 183 Obchodného zákonníka vyžaduje protest akcionára do zápisnice z MVZ, čo sa však nestalo. Nie je možné preto konštatovať, že by súdy nižšej inštancie nesprávne aplikovali a interpretovali § 131 a § 183 Obchodného zákonníka“
+- *NS SR* [1Obdo/75/2021](judikatura/NS-SR-1Obdo-75-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/465026b5-1168-4c0c-860d-ec0763c5c637)) — 27. 9. 2022, rozsudok, citovaná pasáž
+  > „Dovolací súd sa stotožnil s odvolacím súdom, ktorý uviedol, že pokiaľ zo zákonnej úpravy § 131 v spojení s § 183 Obchodného zákonníka vyplývajú zákonodarcom stanovené obmedzenia pri uplatňovaní práv na určenie neplatnosti rozhodnutí valného zhromaždenia a tieto sa vo vyvolanom súdnom spore rešpektujú, nemožno prijať záver o formalistickom prístupe pri aplikovaní a výklade týchto právnych noriem.“
 
 ### [§ 194](06-chapter.md)
 
@@ -87,6 +120,11 @@ Vyťažených bolo 55 judikatúrnych téz z 50 miestnych rozhodnutí.
   >
   > „Ide o ustanovenia § 266 až 268, ktoré sú v zmysle § 263 ods. 1 Obchodného zákonníka ustanoveniami kogentnými, od ktorých sa nemožno odchýliť a ktoré riešia otázku výkladu prejavu vôle konajúcich osôb, pričom sa za rozhodujúci pokladá ich úmysel.“
 
+### [§ 272](10-chapter.md)
+
+- *NS SR* [5Obdo/14/2023](judikatura/NS-SR-5Obdo-14-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/c3695168-6b23-41dd-b9d2-f423119e9dbd)) — 25. 4. 2024, rozsudok, citovaná pasáž
+  > „Pre dosiahnutie záverov predkladaných dovolateľom je potom potrebné aplikovať všeobecnú úpravu obsiahnutú v § 272 ods. 2 OBZ vzťahujúcu sa na obchodné záväzkové vzťahy. Aplikácia uvedeného zákonného ustanovenia súdu ukladá skúmať obsah zmluvy uzatvorenej medzi zmluvnými stranami a v závislosti od toho, či si zmluvné strany v zmluve dohodli povinnosť zmeniť alebo zrušiť zmluvu len písomne, prijať záver, či bolo možné zmluvu zmeniť alebo zrušiť len písomne. Aplikácia § 272 ods. 2 OBZ tak súdom aj v prípade písomne uzatvorenej zmluvy umožňuje prijať záver, že takúto zmluvu je možné zmeniť alebo zrušiť, aj na základe ústnej dohody zmluvných strán, ak sa zmluvné strany v zmluve výslovne nedohodli inak“
+
 ### [§ 301](10-chapter.md)
 
 - *NS SR* [5Obdo/14/2023](judikatura/NS-SR-5Obdo-14-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/c3695168-6b23-41dd-b9d2-f423119e9dbd)) — 25. 4. 2024, rozsudok, citovaná pasáž
@@ -96,19 +134,26 @@ Vyťažených bolo 55 judikatúrnych téz z 50 miestnych rozhodnutí.
 - *NS SR* [3Obdo/2/2025](judikatura/NS-SR-3Obdo-2-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/a9603f09-906b-4cec-af13-cdc5bd905edc)) — 25. 3. 2026, uznesenie, citovaná pasáž
   > „Pokiaľ žalovaná v konaní netvrdila okolnosti nasvedčujúce neprimeranosti zmluvnej pokuty a súdom nižšej inštancie nenavrhovala zníženie neprimerane vysokej zmluvnej pokuty, súdy nižšej inštancie sa otázkou aplikácie § 301 OBZ nemohli zaoberať.“
 
-### [§ 303](10-chapter.md)
+### [§ 324](10-chapter.md)
 
-- *NS SR* [2Obdo/16/2022](judikatura/NS-SR-2Obdo-16-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/dd8f4bd6-ef5e-4dd0-9e85-102bbe28c863)) — 14. 6. 2023, rozsudok, citovaná pasáž
-  > „Je zrejmé, že úmyslom zákonodarcu bolo zjednodušiť právny inštitút ručenia, resp. jeho vznik v rámci obchodných vzťahov a obchodnej praxi a nevyžadovať na jeho vznik explicitný súhlas veriteľa, ktorý je deklarovaný v zmluvnej forme tak, ako je tomu v zmysle Občianskeho zákonníka. … Dovolací súd konštatuje, že napriek tomu, že Obchodný zákonník dohodu účastníkov pri právnom inštitúte ručenia výslovne nespomína, z dôvodu právnej istoty je potrebné pri vzniku ručenia vychádzať z prezumovanej akceptácie veriteľa s ručením, čím nemožno zakladať tento právny inštitút výlučne na základe jednostranného právneho úkonu ručiteľa.“
-- *NS SR* [2Cdo/334/2021](judikatura/NS-SR-2Cdo-334-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/9d9fd47c-16cc-419a-80fc-4845a94dbbed)) — 29. 11. 2023, uznesenie, citovaná pasáž
-  > „dovolací súd uvádza, že ustanovenia týkajúce sa zmenkového ručenia vyplývajúce z § 30 a nasl. zákona č. 191/1950 Zb. a ručenia vyplývajúceho z § 303 Obchodného zákonníka nie sú vo vzťahu lex specialis derogat legi generalis. Ide o samostatné právne inštitúty, ktoré je možné dohodnúť na zabezpečenie pohľadávky popri sebe. Samotný zákon č. 191/1950 Zb. neobsahuje ustanovenia, ktoré by vylučovali popri ručení avalistu dohodnúť aj inú formu ručenia, napr. podľa Obchodného zákonníka, ako to bolo v danom prípade.“
+- *NS SR* [2ObdoV/1/2024](judikatura/NS-SR-2ObdoV-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/2b63616a-f9aa-4b4e-93a2-2d4aca5e6ff1)) — 25. 6. 2025, rozsudok, citovaná pasáž
+  > „I. Komisionárska zmluva zakladá právny vzťah medzi komisionárom a komitentom, ktorý má povahu tzv. nepriameho zastúpenia. Komisionár ako nepriamy zástupca komitenta, koná na účet komitenta, ale vo vlastnom mene, preto z jeho konania voči tretím osobám nevznikajú priamo žiadne práva a povinnosti zastúpenému. II. Aby mohol komisionár vymáhať pohľadávku komitenta, musí mu ju tento zákonom predpísaným spôsobom postúpiť. Vo vzťahu k dlžníkovi potom komisionár vystupuje ako vlastník pohľadávky. Plnenie dlžníka komisionárovi má účinky splnenia záväzku dlžníka len u pohľadávky, ktorá patrí komisionárovi, lebo plnenie tretej osoby komisionárovi nemá voči komitentovi žiadne účinky.“
 
-### [§ 306](10-chapter.md)
+### [§ 349](10-chapter.md)
 
-- *NS SR* [5Obdo/15/2014](judikatura/NS-SR-5Obdo-15-2014.md) ([plný text](https://www.nsud.sk/data/att/017/613741.f51825.pdf)) — 19. 8. 2015, rozsudok, citovaná pasáž
-  > „Odvolací súd taktiež vo výroku svojho rozhodnutia nesprávne vyslovil záväzok dlžníka a ručiteľa ako spoločný a nerozdielny. Takémuto výroku nezodpovedá úprava ručenia ani v Občianskom zákonníku a ani v Obchodnom zákonníku.“
-- *NSS SR* [2Sfk/14/2021](judikatura/NSS-SR-2Sfk-14-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/f8158a51-ec8a-493f-9d4c-2cbc00843b87)) — 27. 7. 2023, rozsudok, citovaná pasáž
-  > „Po preskúmaní kasačných námietok kasačný súd konštatuje, že nie je možné právne zmiešavať inštitúty súkromného práva s postavením ručiteľa v colných konaniach a konaniach týkajúcich sa zabezpečenia dane pri dovoze tovaru. … Skutočnosť, že § 548 ods. 2 Občianskeho zákonníka a § 306 ods. 2 Obchodného zákonníka priznávajú ručiteľovi určité práva voči veriteľovi v súkromnoprávnych vzťahoch, neznamená, že tieto ustanovenia je možné použiť aj pri určovaní účastníctva v konaniach podľa § 48b ods. 4 zákona o DPH.“
+- *NS SR* [5Obdo/31/2023](judikatura/NS-SR-5Obdo-31-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/b02311f9-4ea0-4e34-888c-54b13de656aa)) — 30. 7. 2024, uznesenie, citovaná pasáž
+  > „Preto k argumentácii žalovaného smerujúcej k tomu, že daná zmluva o preprave predstavovala tzv. fixnú zmluvu, u ktorej účinky odstúpenia nastávajú priamo zo zákona (§ 349 ods. 3 OBZ), dovolací súd už len ako doplnenie komplexnosti úvah súdov nižšej inštancie a obiter dicta uvádza, že za fixné sa považujú vo všeobecnosti zmluvy, z obsahu ktorých vyplýva, že veriteľ nemá záujem na splnení záväzku po dobe stanovenej pre splnenie.“
+  >
+  > „Pre kvalifikáciu zmluvy ako fixnej nestačí iba zdôraznenie záujmu veriteľa, tu žalovaného, na včasnom plnení záväzku.“
+
+### [§ 358](11-chapter.md)
+
+- *NS SR* [4MCdo/14/2011](judikatura/NS-SR-4MCdo-14-2011.md) ([plný text](https://obcan.justice.sk/content/public/item/e051b5b5-8085-4a19-9358-5b8b2ecca01c)) — 28. 5. 2012, rozsudok, citovaná pasáž
+  > „V prejednávanej veci išlo o záväzkový vzťah medzi podnikateľmi (§ 261 ods. 1 zák. č. 513/1991 Zb., ďalej len „Obchodný zákonník“), preto treba vychádzať z právnej úpravy započítania pohľadávok, obsiahnutej v ustanoveniach § 580, § 581 Občianskeho zákonníka a § 358 až § 364 Obchodného zákonníka.“
+- *NS SR* [2Oboer/24/2017](judikatura/NS-SR-2Oboer-24-2017.md) ([plný text](https://www.nsud.sk/data/att/0ad/521410.da45ad.pdf)) — 27. 8. 2019, uznesenie, citovaná pasáž
+  > „A pri tomto právnom posúdení mali konajúce súdy zhodný a správny právny záver taký, že k započítaniu pohľadávky môže dôjsť aj v exekučnom konaní“
+  >
+  > „Osobitne dovolací súd dodáva, že Najvyšší súd SR v uznesení sp. zn. 5MObdo/5/2012 uviedol, že … ani ustanovenie § 580 Občianskeho zákonníka a tak isto ani ustanovenie § 358 až § 364 Obchodného zákonníka neobmedzujú započítanie len na pohľadávky, ktoré sú súdom právoplatne priznané.“
 
 ### [§ 365](11-chapter.md)
 
@@ -117,6 +162,19 @@ Vyťažených bolo 55 judikatúrnych téz z 50 miestnych rozhodnutí.
   >
   > „Z dikcie citovaného zákonného ustanovenia vyplýva, že ak dôvodom omeškania dlžníka je porušenie záväzku zo strany veriteľa tým, že neprevezme riadne ponúknuté plnenie alebo neposkytne dohodnuté potrebné spolupôsobenie, nie je dlžník v omeškaní. Nedostatok spolupôsobenia veriteľa spôsobí jeho omeškania vtedy, ak bol povinný takéto spolupôsobenie poskytnúť.“
 
+### [§ 379](11-chapter.md)
+
+- *NS SR* [4Obdo/96/2020](judikatura/NS-SR-4Obdo-96-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/5838d962-5731-4b47-b46a-5d8bb583e840)) — 29. 4. 2022, uznesenie, citovaná pasáž
+  > „Uvedené však neznamená, že by mal škodca automaticky predpokladať všetky možné následky porušenia povinnosti, ktoré môžu u poškodeného nastať, ale musí ísť o následky, ktoré je možné bežne predpokladať. Predvídateľnosť iných ako bežne predpokladaných následkov porušenia povinnosti je možné akceptovať len v prípade, ak bolo preukázané, že škodca o takýchto možných následkoch vedel, pričom bremeno tvrdenia a dôkazné bremeno v tomto prípade zaťažuje poškodeného.“
+  >
+  > „V súlade so znením § 379 Obchodného zákonníka je potrebné posudzovať predvídateľnosť škody k momentu vzniku záväzkového vzťahu“
+  >
+  > „Odvolací súd preto nesprávne právne posúdil moment, ku ktorému je potrebné posudzovať predvídateľnosť škody, keď za tento moment považoval samotnú protiprávnu udalosť.“
+- *NS SR* [2Obdo/39/2019](judikatura/NS-SR-2Obdo-39-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/514cdf5e-0f4f-41dd-b7ad-1bf363ee0afc)) — 24. 9. 2020, uznesenie, citovaná pasáž
+  > „Obchodný zákonník je koncipovaný tak, že sa nahrádza všetka škoda, t. j. skutočná škoda aj ušlý zisk“
+  >
+  > „Poškodený má právo voľby, môže buď požadovať skutočne ušlý zisk a ten aj preukázať, alebo v zmysle § 381 Obchodného zákonníka môže požadovať abstraktný ušlý zisk. Pri preukázaní ušlého zisku je rozhodujúce zistenie príčinnej súvislosti medzi porušením povinnosti a ušlým ziskom.“
+
 ### [§ 387](11-chapter.md)
 
 - *NS SR* [5Obo/10/2020](judikatura/NS-SR-5Obo-10-2020.md) ([plný text](https://www.nsud.sk/data/att/058/503263.83e8c2.pdf)) — 22. 4. 2021, rozsudok, citovaná pasáž
@@ -124,20 +182,51 @@ Vyťažených bolo 55 judikatúrnych téz z 50 miestnych rozhodnutí.
   >
   > „pričom ide o samostatnú osobitnú právnu úpravu, vzťahujúcu sa na obchodné záväzkové vzťahy, medzi ktoré patrí aj zákonné ručenie podľa ust. § 59 ods. 4 OBZ, ktoré vzniklo za účinnosti citovaného kódexu obchodného práva (od 1. januára 1992).“
 
+### [§ 388](11-chapter.md)
+
+- *NS SR* [5Obo/10/2020](judikatura/NS-SR-5Obo-10-2020.md) ([plný text](https://www.nsud.sk/data/att/058/503263.83e8c2.pdf)) — 22. 4. 2021, rozsudok, citovaná pasáž
+  > „Odvolací súd sa stotožňuje s názorom, že aj keď zákonnou úpravou umožnená námietka premlčania (tu v ust. § 388 ods. 1 OBZ) zásadne dobrým mravom neodporuje, môžu nastať v konkrétnom prípade výnimočne a celkom mimoriadne situácie, že samotné uplatnenie - vznesenie tejto námietky by bolo prejavom zneužitia práva. Potom dokazovanie v súdnom konaní má smerovať k preukazovaniu, či ide o také výnimočné okolnosti.“
+  >
+  > „Vznesenie námietky premlčania vo svojej podstate predstavuje výkon práva uskutočnený na základe, resp. v medziach zákona. V súkromnom práve platí pre výkon subjektívnych práv zásada všeobecného zákazu zneužitia práva, pre oblasť obchodných vzťahov premietnutá do ust. § 265 OBZ.“
+
 ### [§ 391](11-chapter.md)
 
 - *NS SR* [2Obdo/65/2019](judikatura/NS-SR-2Obdo-65-2019.md) ([plný text](https://www.nsud.sk/data/att/6a1/509206.94d1be.pdf)) — 24. 9. 2020, rozsudok, citovaná pasáž
   > „Pri práve na plnenie záväzku (prejednávaný spor), zákon ustanovuje inak, keďže podľa § 392 ods. 1 Obchodného zákonníka, plynie premlčacia doba odo dňa, keď sa mal záväzok splniť alebo sa malo začať s jeho plnením (doba splatnosti). Pri takýchto záväzkoch je preto možnosť uplatnenia práva na súde (actio nata) najskôr v čase splatnosti. Ustanovenie § 392 Obchodného zákonníka je osobitným ustanovením k § 391 Obchodného zákonníka, z ktorého dôvodu má táto úprava prednosť pred úpravou všeobecnou.“
 
-### [§ 436](11-chapter.md)
+### [§ 397](11-chapter.md)
+
+- *NS SR* [2Obdo/75/2020](judikatura/NS-SR-2Obdo-75-2020.md) ([plný text](https://www.nsud.sk/data/att/800/506036.f5f427.pdf)) — 28. 12. 2020, uznesenie, citovaná pasáž
+  > „Tak ako skonštatoval odvolací súd, uznanie dlhu nemá za následok zánik pôvodného záväzku a jeho nahradenie novým záväzkom z dôvodu uznania, ako to prezentovali žalobkyne.“
+  >
+  > „Uznaním záväzku v zmysle § 407 Obchodného zákonníka sa dosiahlo len to, že pre splnenie dlhu bola poskytnutá veriteľom ďalšia lehota na plnenie. Ak splatnosť úveru bola určená dňom 30.11.2010 a k podaniu žaloby na Okresnom súde Bratislava I došlo 25.11.2014, nedošlo v zmysle § 397 Obchodného zákonníka k premlčaniu záväzku úpadcu plniť. Premlčacia doba by uplynula až dňom 30.11.2014.“
+
+### [§ 407](11-chapter.md)
+
+- *NS SR* [1Obdo/1/2024](judikatura/NS-SR-1Obdo-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/b754eb47-7ba7-4b8a-aa0d-5f79ef32ab07)) — 26. 3. 2025, uznesenie, citovaná pasáž
+  > „Zároveň len čiastočné plnenie záväzku dlžníkom nestačí na to, aby nastali účinky predpokladané ustanovením § 407 ods. 3 OBZ, ale je potrebné, aby poskytnutie čiastočného plnenia bolo uskutočnené takým spôsobom, že z konkrétnych okolností prípadu možno vyvodiť, že dlžník čiastočným plnením uznal aj zvyšnú časť záväzku.“
+
+### [§ 437](11-chapter.md)
 
 - *NS SR* [3Obdo/3/2020](judikatura/NS-SR-3Obdo-3-2020.md) ([plný text](https://www.nsud.sk/data/att/2f9/512643.676419.pdf)) — 27. 5. 2020, rozsudok, citovaná pasáž
-  > „Zákon rozlišuje z hľadiska právnych následkov medzi oznámením vád (§562 ods. 2 v spojení s § 428 ods. 2 a ods. 3 Obchodného zákonníka) a oznámením voľby medzi nárokmi z týchto vád (§ 564 v spojení s § 436 a § 437 Obchodného zákonníka). Opomenutie prvého má (zásadne) za následok (na námietku zhotoviteľa) nemožnosť domôcť sa nárokov zo zodpovednosti za vady diela súdnou cestou, neoznámenie voľby nároku z vád objednávateľom je spojené s odlišnými dôsledkami. V prípade vád, ktoré predstavujú porušenie zmluvy podstatným spôsobom, zostávajú objednávateľovi, ak neoznámi voľbu svojho nároku včas, nároky, ktoré by mu patrili pri nepodstatnom porušení zmluvy, teda právo požadovať odstránenie vád diela zhotoviteľom alebo zľava z ceny diela (§ 437 ods. 1 Obchodného zákonníka).“
+  > „Uvedenému záveru zodpovedá aj znenie ustanovenia § 437 ods. 3 v spojení s § 564 Obchodného zákonníka … v zmysle ktorého nemôže objednávateľ pred uplynutím dodatočnej primeranej lehoty uplatniť iné nároky z vád diela (t. j. požadovať zľavu z ceny diela alebo od zmluvy odstúpiť) okrem nároku na náhradu škody a nároku na zmluvnú pokutu, ibaže zhotoviteľ oznámil objednávateľovi, že svoju povinnosť nesplní v dodatočnej primeranej lehote. Po uplynutí primeranej dodatočnej lehoty na odstránenie vád diela opravou a rovnako tak po oznámení zhotoviteľa, že vady diela neodstráni v primeranej dodatočnej lehote, je objednávateľ oprávnený požadovať zľavu z ceny diela, prípadne môže od zmluvy odstúpiť. Tento ‚druhotný' objednávateľom zvolený nárok z vád diela potom následne nemôže objednávateľ zmeniť bez súhlasu zhotoviteľa (k tomu viď § 437 ods. 5 Obchodného zákonníka).“
+
+### [§ 443](12-chapter.md)
+
+- *NS SR* [8Sžfk/51/2019](judikatura/NS-SR-8Sžfk-51-2019.md) ([plný text](https://www.nsud.sk/data/att/9b5/638826.614a7e.pdf)) — 18. 6. 2020, rozsudok, citovaná pasáž
+  > „Kasačný súd v súvislosti s preukázaním daňového plnenia poukazuje na ust. § 443 ods. 1 Obchodného zákonníka, podľa ktorého kupujúci nadobúda vlastnícke právo k tovaru, len čo je mu dodaný tovar odovzdaný. Uvedené ustanovenie nie je v rozpore s ust. § 8 ods. 1 a 19 ods. 1 zákona o DPH, keďže prevzatím tovaru od svojho dodávateľa, žalobca nadobúda právo nakladať s ním ako jeho vlastník a zároveň dochádza týmto okamihom k daňovej povinnosti.“
+- *NS SR* [1Sžf/72/2015](judikatura/NS-SR-1Sžf-72-2015.md) ([plný text](https://www.nsud.sk/data/att/899/576815.b692bb.pdf)) — 11. 4. 2017, rozsudok, citovaná pasáž
+  > „Preto nemohol Najvyšší súd akceptovať námietku žalobcu, že ekonomické vlastníctvo vyplývalo žalobcovi z ustanovenia § 443 Obchodného zákonníka, nakoľko oprávnenie nakladať so zásielkou svedčilo naďalej iba dodávateľovi tovaru a nie žalobcovi.“
 
 ### [§ 446](12-chapter.md)
 
 - *NS SR* [1VObdo/2/2020](judikatura/NS-SR-1VObdo-2-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/5742a6c1-6550-470c-ae6d-eaa5b0e2986f)) — 27. 4. 2021, uznesenie, citovaná pasáž
   > „Dobrá viera nadobúdateľa má právny význam len vtedy, ak to uvádza zákon (k tomu viď rozhodnutia citované v bode 49. odôvodnenia vyššie, rovnako aj rozsudok najvyššieho súdu z 20. marca 2008, sp. zn. 5Cdo/45/2007). Uvedené znamená, že v súvislosti s nadobudnutím vlastníckeho práva je dobrá viera nadobúdateľa významná v prípade vydržania podľa § 134 Občianskeho zákonníka, v prípade nadobudnutia veci z dedičstva od dediča, ktorému bolo dedičstvo potvrdené podľa § 486 Občianskeho zákonníka, v prípade nadobudnutia vlastníckeho práva od predávajúceho podľa § 446 Obchodného zákonníka (len v prípade hnuteľných vecí), v prípade dobromyseľného nadobudnutia veci v konkurze podľa § 93 ods. 3 ZKR, v prípade nadobudnutia cenného papiera podľa § 19 ods. 3 zákona o cenných papieroch a v prípade nadobudnutia veci v exekúcii podľa § 61 Exekučného poriadku v znení účinnom do 31. marca 2017, resp. v prípade vydraženia nehnuteľnosti v exekúcii, ak do začatia dražby nebolo preukázané právo inej osoby nepripúšťajúce dražbu podľa § 140 ods. 2 písm. l/ v spojení s § 150 ods. 2 Exekučného poriadku v znení účinnom od 1. apríla 2017.“
+
+### [§ 476](12-chapter.md)
+
+- *NS SR* [2Obdo/8/2025](judikatura/NS-SR-2Obdo-8-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/b94b948b-c2cb-455b-88f1-26f4d2767ae6)) — 26. 2. 2026, uznesenie, citovaná pasáž
+  > „Najvyšší súd opätovne … uvádza, že právna úprava zmluvy o predaji podniku obsahuje viac kogentných ustanovení ako iné zmluvné typy, pretože predaj má právny dopad nielen na samotné zmluvné strany, ale aj na tretie osoby vzhľadom na to, že dochádza k prechodu záväzkov bez súhlasu veriteľov.“
 
 ### [§ 477](12-chapter.md)
 
@@ -147,6 +236,22 @@ Vyťažených bolo 55 judikatúrnych téz z 50 miestnych rozhodnutí.
   > „Ustanovenie § 477 ods. 1 Obchodného zákonníka jednoznačne nepredstavuje lex specialis vo vzťahu k ustanoveniu § 55 ods. 15 Daňového poriadku“
 - *NS SR* [5Obo/10/2020](judikatura/NS-SR-5Obo-10-2020.md) ([plný text](https://www.nsud.sk/data/att/058/503263.83e8c2.pdf)) — 22. 4. 2021, rozsudok, citovaná pasáž
   > „Podľa ust. § 59 ods. 4 OBZ sa vo vzťahu k prechodu práv a povinností použijú primerane ustanovenia o zmluve o predaji podniku, čo z hľadiska ručenia predstavuje najmä ust. § 477 ods. 3 OBZ, podľa ktorého na prechod záväzku sa nevyžaduje súhlas veriteľa, predávajúci však ručí za splnenie prevedených záväzkov kupujúcim.“
+
+### [§ 538](12-chapter.md)
+
+- *NSS SR* [2Sžfk/61/2019](judikatura/NSS-SR-2Sžfk-61-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/7f379693-0780-4397-a45b-936d48b376eb)) — 14. 12. 2021, rozsudok, citovaná pasáž
+  > „Kasačný súd má za to, že ustanovenie § 538 Obchodného zákonníka umožňuje zhotoviteľovi (žalobcovi) poveriť vykonaním diela inú osobu, ale táto osoba (subdodávateľ) má byť osobou odlišnou od objednávateľa.“
+  >
+  > „Podľa kasačného súdu je tak v rozpore s princípmi zmluvy o dielo aby časť diela vykonal objednávateľ sám pre seba.“
+- *NS SR* [3Sžf/136/2013](judikatura/NS-SR-3Sžf-136-2013.md) ([plný text](https://obcan.justice.sk/content/public/item/f63a4dfc-8a6d-4927-b763-6e7bb98546e2)) — 12. 3. 2014, rozsudok, citovaná pasáž
+  > „Vo všeobecnosti možno taktiež konštatovať, že zmluvná sloboda uplatňovaná v obchodnoprávnych vzťahoch, napr. premietnutá do žalobcom poukazovaných práv a povinností vyplývajúcich z ust. § 538 Obchodného zákonníka pri uzatváraní zmluvy o dielo, nie je liberačným dôvodom na prípadné porušenie administratívnych povinností zmluvnej strany majúcich vplyv a dôsledky v oblasti daňových povinností druhej zmluvnej strany, v tomto prípade žalobcu. Skutočnosť, že žalobcov dodávateľ dohodnutej služby na základe zmluvy o dielo nebol povinný vykonať dielo sám a mohol poveriť jeho vykonaním inú osobu, neznamená, že pod zodpovednosť mu vyplývajúcu z ust. § 538 vety druhej Obchodného zákonníka, t.j. pod zodpovednosť za vykonanie diela, akoby ho vykonal sám, možno subsumovať zodpovednosť žalobcu ako objednávateľa diela za vierohodnosť a materiálny obsah ním vedenej daňovej evidencie potrebnej na preukázanie prijatia zdaniteľného plnenia, prípadne jeho oprávnenia na vrátenie nadmerného odpočtu DPH.“
+
+### [§ 562](13-chapter.md)
+
+- *NS SR* [4Obdo/2/2024](judikatura/NS-SR-4Obdo-2-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/4c5a17b1-3da8-4a56-8f95-fd97fbce4d40)) — 20. 2. 2025, uznesenie, citovaná pasáž
+  > „Čo by mohlo byť predmetom výhrad, … je uvedenie § 562 Obchodného zákonníka (upravujúceho i z časového hľadiska povinnosť objednávateľa dielo prezrieť a kedy nemožno priznať nároky z vád diela) v odôvodnení rozhodnutia odvolacieho súdu, nakoľko v predmetnej veci nešlo o zmluvu o dielo, ale o kúpnu zmluvu (§ 562 Obchodného zákonníka je obdobným ustanovením ako § 427 ods. 1 a § 428 Obch. zákonníka upravujúceho i z časového hľadiska povinnosť kupujúceho prezrieť tovar a kedy nemožno priznať nárok z vád tovaru).“
+  >
+  > „Uvedené ustanovenie (§ 562 Obchodného zákonníka) upravuje postup pri vadách, síce obdobne ako je to pri vadách tovaru, ale uvedené ustanovenie sa týka vád diela.“
 
 ### [§ 642](14-chapter.md)
 
@@ -231,6 +336,13 @@ Vyťažených bolo 55 judikatúrnych téz z 50 miestnych rozhodnutí.
   >
   > „Právna úprava uznania záväzku takýto právny účinok s uznaním záväzku nespája.“
 
+### [§ 131](04-chapter.md)
+
+- *NS SR* [4Obdo/39/2023](judikatura/NS-SR-4Obdo-39-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/1e8bd0ce-a9b5-499d-8743-8e86a9f80ab6)) — 30. 9. 2025, uznesenie, citovaná pasáž
+  > „Dovolací súd v súvislosti s touto otázkou poukazuje na rozsudok Najvyššieho súdu SR sp. zn. 4Obdo/22/98 publikovaný v časopise ZSP pod č. 55/2000, pričom na tento rozsudok odkazoval Najvyšší súd SR aj v uznesení sp. zn. 1Obdo/28/2017 ako aj 5Obdo/2/2017, podľa ktorých: „Domáhať sa vyslovenia neplatnosti uznesenia valného zhromaždenia obchodnej spoločnosti súdom môžu iba osoby uvedené v ustanovení § 131 ods. 1 Obchodného zákonníka a to iba v lehote a z dôvodov v ňom uvedených“. To znamená, že trojmesačná lehota je lehotou zákonnou, ktorú nie je možné meniť a preto len v tejto lehote je možné domáhať sa určenia neplatnosti rozhodnutí valného zhromaždenia.“
+- *NS SR* [7Cdo/256/2022](judikatura/NS-SR-7Cdo-256-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/a5ca8dd5-37be-4144-b6a6-7a7325d5414b)) — 12. 6. 2024, uznesenie, citovaná pasáž
+  > „Dovolací súd poukazuje na rozsudok najvyššieho súdu Slovenskej republiky zo dňa 18. novembra 2009 sp. zn. 2Sžo/11/2009, s. 5, posledný odsek podľa ktorého : „Najvyšší súd Slovenskej republiky zhodne s názorom krajského súdu udáva, že zákon č. 181/1995 Z. z. o pozemkových spoločenstvách v platnom znení neupravuje bližšie spôsob zvolávania valného zhromaždenia, neustanovuje ani lehotu, v akej sa má zvolať a neupravuje ani ďalšie procesné postupy okolo vnútro - spoločenského života takýchto spoločenstiev. Taktiež považuje za správny názor žalovaného ako i krajského súdu, že v danom prípade nie je možné nijakým spôsobom použiť analógiu k Obchodnému zákonníku“. Vzhľadom na uvedené analogická aplikácia 3- mesačnej prekluzívnej lehoty podľa § 131 ods. 1 Obchodného zákonníka nie je prípustná.“
+
 ### [§ 13](01-chapter.md)
 
 - *NS SR* [5Obdo/57/2019](judikatura/NS-SR-5Obdo-57-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/8b22924c-022c-4309-bdab-19f37d8466db)) — 22. 10. 2019, uznesenie, citovaná pasáž
@@ -250,14 +362,28 @@ Vyťažených bolo 55 judikatúrnych téz z 50 miestnych rozhodnutí.
 - *NS SR* [1Obo/2/2012](judikatura/NS-SR-1Obo-2-2012.md) ([plný text](https://obcan.justice.sk/content/public/item/c49c2e86-f4ae-464d-a748-33739b4a7a29)) — 22. 5. 2013, rozsudok, citovaná pasáž
   > „Krajský súd tak nemal preukázané kumulatívne splnenie všetkých troch podmienok definovaných v ust. § 44 ods. 1 Obchodného zákonníka, ktorých súčasné splnenie je predpokladom pre to, aby určité konanie v hospodárskej súťaži … spĺňalo znaky generálnej klauzuly nekalej súťaže podľa ust. § 44 ods. 1 Obchodného zákonníka.“
 
-### [§ 407](11-chapter.md)
-
-- *NS SR* [1Obdo/1/2024](judikatura/NS-SR-1Obdo-1-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/b754eb47-7ba7-4b8a-aa0d-5f79ef32ab07)) — 26. 3. 2025, uznesenie, citovaná pasáž
-  > „Zároveň len čiastočné plnenie záväzku dlžníkom nestačí na to, aby nastali účinky predpokladané ustanovením § 407 ods. 3 OBZ, ale je potrebné, aby poskytnutie čiastočného plnenia bolo uskutočnené takým spôsobom, že z konkrétnych okolností prípadu možno vyvodiť, že dlžník čiastočným plnením uznal aj zvyšnú časť záväzku.“
-
 ### [§ 133](04-chapter.md)
 
 - *NS SR* [2Obdo/44/2020](judikatura/NS-SR-2Obdo-44-2020.md) ([plný text](https://www.nsud.sk/data/att/03e/638707.826303.pdf)) — 26. 11. 2020, uznesenie, citovaná pasáž
   > „Dovolací súd vzhľadom na uvedené konštatuje, že spoločné konanie za spoločnosť prokuristom a konateľom spoločnosti, nie je podľa Obchodného zákonníka prípustné a nie je ho možné vyvodzovať ani v spojení s § 2 ods. 1 písm. e/, písm. g/ zákona o obchodnom registri. Zápis skutočnosti, podľa ktorej prokurista za spoločnosť koná spoločne s aspoň jedným konateľom spoločnosti, by znamenal, že prokurista je v rovnakom postavení, ako konateľ spoločnosti, resp. štatutárnym orgánom spoločnosti, ktorým podľa § 133 ods. 1 Obchodného zákonníka, nie je.“
 - *NS SR* [3Obdo/65/2020](judikatura/NS-SR-3Obdo-65-2020.md) ([plný text](https://www.nsud.sk/data/att/546/507414.134813.pdf)) — 25. 11. 2020, uznesenie, citovaná pasáž
   > „V tejto súvislosti dovolací súd poukazuje aj znenie ustanovenia § 135a ods. 1 Obchodného zákonníka a na povinnosť konateľov vykonávať svoju pôsobnosť s odbornou starostlivosťou a v súlade so záujmami spoločnosti, do ktorej možno okrem iného zahrnúť aj povinnosť každého z konateľov konať v mene spoločnosti ustanoveným spôsobom s vedomosťou, že ak niektorý z konateľov nebude pri výkone svojej funkcie rešpektovať ustanovený spôsob konania štatutárneho orgánu (t. j. v situácii, keď sa vyžaduje spoločné konanie dvoch konateľov, bude konať jeden konateľ samostatne), nebude možné jeho konanie považovať za konanie v mene spoločnosti s poukazom na znenie ustanovenia § 133 Obchodného zákonníka“
+
+### [§ 436](11-chapter.md)
+
+- *NS SR* [3Obdo/3/2020](judikatura/NS-SR-3Obdo-3-2020.md) ([plný text](https://www.nsud.sk/data/att/2f9/512643.676419.pdf)) — 27. 5. 2020, rozsudok, citovaná pasáž
+  > „Zákon rozlišuje z hľadiska právnych následkov medzi oznámením vád (§562 ods. 2 v spojení s § 428 ods. 2 a ods. 3 Obchodného zákonníka) a oznámením voľby medzi nárokmi z týchto vád (§ 564 v spojení s § 436 a § 437 Obchodného zákonníka). Opomenutie prvého má (zásadne) za následok (na námietku zhotoviteľa) nemožnosť domôcť sa nárokov zo zodpovednosti za vady diela súdnou cestou, neoznámenie voľby nároku z vád objednávateľom je spojené s odlišnými dôsledkami. V prípade vád, ktoré predstavujú porušenie zmluvy podstatným spôsobom, zostávajú objednávateľovi, ak neoznámi voľbu svojho nároku včas, nároky, ktoré by mu patrili pri nepodstatnom porušení zmluvy, teda právo požadovať odstránenie vád diela zhotoviteľom alebo zľava z ceny diela (§ 437 ods. 1 Obchodného zákonníka).“
+
+### [§ 306](10-chapter.md)
+
+- *NS SR* [5Obdo/15/2014](judikatura/NS-SR-5Obdo-15-2014.md) ([plný text](https://www.nsud.sk/data/att/017/613741.f51825.pdf)) — 19. 8. 2015, rozsudok, citovaná pasáž
+  > „Odvolací súd taktiež vo výroku svojho rozhodnutia nesprávne vyslovil záväzok dlžníka a ručiteľa ako spoločný a nerozdielny. Takémuto výroku nezodpovedá úprava ručenia ani v Občianskom zákonníku a ani v Obchodnom zákonníku.“
+- *NSS SR* [2Sfk/14/2021](judikatura/NSS-SR-2Sfk-14-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/f8158a51-ec8a-493f-9d4c-2cbc00843b87)) — 27. 7. 2023, rozsudok, citovaná pasáž
+  > „Po preskúmaní kasačných námietok kasačný súd konštatuje, že nie je možné právne zmiešavať inštitúty súkromného práva s postavením ručiteľa v colných konaniach a konaniach týkajúcich sa zabezpečenia dane pri dovoze tovaru. … Skutočnosť, že § 548 ods. 2 Občianskeho zákonníka a § 306 ods. 2 Obchodného zákonníka priznávajú ručiteľovi určité práva voči veriteľovi v súkromnoprávnych vzťahoch, neznamená, že tieto ustanovenia je možné použiť aj pri určovaní účastníctva v konaniach podľa § 48b ods. 4 zákona o DPH.“
+
+### [§ 303](10-chapter.md)
+
+- *NS SR* [2Obdo/16/2022](judikatura/NS-SR-2Obdo-16-2022.md) ([plný text](https://obcan.justice.sk/content/public/item/dd8f4bd6-ef5e-4dd0-9e85-102bbe28c863)) — 14. 6. 2023, rozsudok, citovaná pasáž
+  > „Je zrejmé, že úmyslom zákonodarcu bolo zjednodušiť právny inštitút ručenia, resp. jeho vznik v rámci obchodných vzťahov a obchodnej praxi a nevyžadovať na jeho vznik explicitný súhlas veriteľa, ktorý je deklarovaný v zmluvnej forme tak, ako je tomu v zmysle Občianskeho zákonníka. … Dovolací súd konštatuje, že napriek tomu, že Obchodný zákonník dohodu účastníkov pri právnom inštitúte ručenia výslovne nespomína, z dôvodu právnej istoty je potrebné pri vzniku ručenia vychádzať z prezumovanej akceptácie veriteľa s ručením, čím nemožno zakladať tento právny inštitút výlučne na základe jednostranného právneho úkonu ručiteľa.“
+- *NS SR* [2Cdo/334/2021](judikatura/NS-SR-2Cdo-334-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/9d9fd47c-16cc-419a-80fc-4845a94dbbed)) — 29. 11. 2023, uznesenie, citovaná pasáž
+  > „dovolací súd uvádza, že ustanovenia týkajúce sa zmenkového ručenia vyplývajúce z § 30 a nasl. zákona č. 191/1950 Zb. a ručenia vyplývajúceho z § 303 Obchodného zákonníka nie sú vo vzťahu lex specialis derogat legi generalis. Ide o samostatné právne inštitúty, ktoré je možné dohodnúť na zabezpečenie pohľadávky popri sebe. Samotný zákon č. 191/1950 Zb. neobsahuje ustanovenia, ktoré by vylučovali popri ručení avalistu dohodnúť aj inú formu ručenia, napr. podľa Obchodného zákonníka, ako to bolo v danom prípade.“

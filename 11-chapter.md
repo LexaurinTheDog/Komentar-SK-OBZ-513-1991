@@ -8,6 +8,15 @@
 
 Ustanovenie otvára úpravu jednostranného započítania (kompenzácie) v obchodných záväzkových vzťahoch a vymedzuje základnú podmienku spôsobilosti pohľadávky na započítanie – musí ísť o pohľadávku vymáhateľnú, teda takú, ktorú možno úspešne uplatniť na súde (má byť existujúca, splatná a nepremlčaná v momente, keď sa stáva spôsobilou na kompenzáciu). Druhá veta prináša dôležitú výnimku z tejto zásady v prospech veriteľa, ktorý chce kompenzovať: ak sa pohľadávka stala spôsobilou na započítanie ešte predtým, ako uplynula premlčacia doba, samotné následné premlčanie už nebráni jej použitiu na započítanie. Ide o obdobu civilnoprávnej úpravy (§ 581 Občianskeho zákonníka), ktorá chráni legitímne očakávanie strany, že si mohla svoje vzájomné pohľadávky kedykoľvek po vzniku kompenzačnej situácie „vyrovnať“ jednostranným úkonom, aj keby s uplatnením otáľala až za hranicu premlčacej doby. V praxi to znamená, že dlžník, ktorému veriteľ dodatočne (napríklad po rokoch) doručí jednostranné oznámenie o započítaní, sa nemôže brániť námietkou premlčania, pokiaľ pohľadávka bola spôsobilá na kompenzáciu už skôr, než premlčacia doba uplynula.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4MCdo/14/2011](https://obcan.justice.sk/content/public/item/e051b5b5-8085-4a19-9358-5b8b2ecca01c) — 28. 5. 2012, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4MCdo-14-2011.md)
+  > „V prejednávanej veci išlo o záväzkový vzťah medzi podnikateľmi (§ 261 ods. 1 zák. č. 513/1991 Zb., ďalej len „Obchodný zákonník“), preto treba vychádzať z právnej úpravy započítania pohľadávok, obsiahnutej v ustanoveniach § 580, § 581 Občianskeho zákonníka a § 358 až § 364 Obchodného zákonníka.“
+- *NS SR* [2Oboer/24/2017](https://www.nsud.sk/data/att/0ad/521410.da45ad.pdf) — 27. 8. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Oboer-24-2017.md)
+  > „A pri tomto právnom posúdení mali konajúce súdy zhodný a správny právny záver taký, že k započítaniu pohľadávky môže dôjsť aj v exekučnom konaní“
+  >
+  > „Osobitne dovolací súd dodáva, že Najvyšší súd SR v uznesení sp. zn. 5MObdo/5/2012 uviedol, že … ani ustanovenie § 580 Občianskeho zákonníka a tak isto ani ustanovenie § 358 až § 364 Obchodného zákonníka neobmedzujú započítanie len na pohľadávky, ktoré sú súdom právoplatne priznané.“
+
 ### § 359
 
 **Doslovné znenie:**
@@ -288,6 +297,19 @@ Ustanovenie určuje základnú formu náhrady škody v obchodnom práve – prio
 
 Ustanovenie vymedzuje rozsah nahrádzanej škody v obchodnom práve prostredníctvom dvoch kľúčových princípov. Prvá veta potvrdzuje, že sa nahrádza jednak skutočná škoda (damnum emergens, teda zmenšenie majetku poškodenej strany), jednak ušlý zisk (lucrum cessans, teda zisk, ktorý by poškodená strana za normálneho behu vecí dosiahla), pokiaľ zákon neustanovuje pre konkrétny prípad inak (napríklad osobitné obmedzenia pri niektorých zmluvných typoch). Druhá veta zavádza kľúčový limitačný princíp predvídateľnosti škody, ktorý je typickým znakom kontinentálnych aj medzinárodných úprav obchodnoprávnej zodpovednosti (inšpirovaný okrem iného Viedenským dohovorom) – nenahrádza sa tá časť škody, ktorú povinná strana v čase vzniku záväzku nepredvídala ani nemohla predvídať ako možný dôsledok porušenia svojej povinnosti, pričom kritériom je tak subjektívna vedomosť (čo povinná strana skutočne poznala), ako aj objektivizovaná miera predvídateľnosti (čo mala poznať pri vynaložení obvyklej odbornej starostlivosti). Praktický význam tohto ustanovenia je zásadný – limituje výšku škody, ktorú možno voči škodcovi úspešne vymáhať, na rozsah rozumne predvídateľných následkov porušenia povinnosti posudzovaných k okamihu vzniku záväzku (nie k okamihu porušenia), čo chráni podnikateľov pred neobmedzenou zodpovednosťou za extrémne alebo neočakávané následné škody.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/96/2020](https://obcan.justice.sk/content/public/item/5838d962-5731-4b47-b46a-5d8bb583e840) — 29. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-96-2020.md)
+  > „Uvedené však neznamená, že by mal škodca automaticky predpokladať všetky možné následky porušenia povinnosti, ktoré môžu u poškodeného nastať, ale musí ísť o následky, ktoré je možné bežne predpokladať. Predvídateľnosť iných ako bežne predpokladaných následkov porušenia povinnosti je možné akceptovať len v prípade, ak bolo preukázané, že škodca o takýchto možných následkoch vedel, pričom bremeno tvrdenia a dôkazné bremeno v tomto prípade zaťažuje poškodeného.“
+  >
+  > „V súlade so znením § 379 Obchodného zákonníka je potrebné posudzovať predvídateľnosť škody k momentu vzniku záväzkového vzťahu“
+  >
+  > „Odvolací súd preto nesprávne právne posúdil moment, ku ktorému je potrebné posudzovať predvídateľnosť škody, keď za tento moment považoval samotnú protiprávnu udalosť.“
+- *NS SR* [2Obdo/39/2019](https://obcan.justice.sk/content/public/item/514cdf5e-0f4f-41dd-b7ad-1bf363ee0afc) — 24. 9. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-39-2019.md)
+  > „Obchodný zákonník je koncipovaný tak, že sa nahrádza všetka škoda, t. j. skutočná škoda aj ušlý zisk“
+  >
+  > „Poškodený má právo voľby, môže buď požadovať skutočne ušlý zisk a ten aj preukázať, alebo v zmysle § 381 Obchodného zákonníka môže požadovať abstraktný ušlý zisk. Pri preukázaní ušlého zisku je rozhodujúce zistenie príčinnej súvislosti medzi porušením povinnosti a ušlým ziskom.“
+
 ### § 380
 
 **Doslovné znenie:**
@@ -390,6 +412,14 @@ Oddiel 2
 
 Ustanovenie definuje koncepčnú povahu obchodnoprávneho premlčania, ktorá zodpovedá tzv. slabšej (procesnej) teórii premlčania spoločnej s občianskym právom – premlčané právo naďalej existuje ako tzv. naturálna obligácia, nezaniká, len ho nemožno vynútiť súdnou cestou, a to len vtedy, ak povinná strana v konaní výslovne vznesie námietku premlčania. Odsek 1 tak zdôrazňuje, že premlčanie nepôsobí automaticky (ex offo), súd naň neprihliada z vlastnej iniciatívy, ale výlučne na základe procesnej námietky dlžníka, čo znamená, že dlžník, ktorý napriek uplynutiu premlčacej doby dobrovoľne plní, plní platne (porovnaj aj § 389). Odsek 2 zavádza dôležité výnimky z účinkov premlčania pre obranné a kompenzačné použitie premlčaného práva – aj po uplynutí premlčacej doby možno premlčané právo uplatniť ako obranu (napríklad námietku) alebo na jednostranné započítanie, pokiaľ sa obe práva vzťahujú na tú istú zmluvu (alebo súvisiace zmluvy vzniknuté z jedného rokovania) alebo pokiaľ dané právo mohlo byť kedykoľvek pred uplynutím premlčacej doby použité na kompenzáciu voči nároku uplatnenému druhou stranou. Táto úprava chráni stranu, ktorá v čase, keď jej právo ešte nebolo premlčané, nemala dôvod ho aktívne uplatňovať (napríklad preto, že druhá strana svoj nárok vtedy ešte neuplatnila), pred stratou možnosti obrany len z dôvodu plynutia času.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Obo/10/2020](https://www.nsud.sk/data/att/058/503263.83e8c2.pdf) — 22. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obo-10-2020.md)
+  > „Odvolací súd sa stotožňuje s názorom, že aj keď zákonnou úpravou umožnená námietka premlčania (tu v ust. § 388 ods. 1 OBZ) zásadne dobrým mravom neodporuje, môžu nastať v konkrétnom prípade výnimočne a celkom mimoriadne situácie, že samotné uplatnenie - vznesenie tejto námietky by bolo prejavom zneužitia práva. Potom dokazovanie v súdnom konaní má smerovať k preukazovaniu, či ide o také výnimočné okolnosti.“
+  >
+  > „Vznesenie námietky premlčania vo svojej podstate predstavuje výkon práva uskutočnený na základe, resp. v medziach zákona. V súkromnom práve platí pre výkon subjektívnych práv zásada všeobecného zákazu zneužitia práva, pre oblasť obchodných vzťahov premietnutá do ust. § 265 OBZ.“
+  *Poznámka:* Najvyšší súd tu rozhodoval ako odvolací súd.
+
 ### § 389
 
 **Doslovné znenie:**
@@ -479,6 +509,13 @@ Ustanovenie nadväzuje na logiku § 395 a rieši počiatok plynutia premlčacej 
 > Ak zákon neustanovuje pre jednotlivé práva inak, je premlčacia doba štyri roky.
 
 Ustanovenie stanovuje všeobecnú (základnú) dĺžku premlčacej doby v obchodnom práve na štyri roky, ktorá platí subsidiárne pre všetky práva, pre ktoré zákon neustanovuje osobitnú (kratšiu alebo dlhšiu) dĺžku. Ide o výrazne odlišnú koncepciu oproti Občianskemu zákonníku, ktorý pre svoju všeobecnú premlčaciu dobu stanovuje tri roky – dlhšia štvorročná lehota v obchodnom práve reflektuje zložitejšiu a spravidla dlhodobejšiu povahu obchodných vzťahov, potrebu dostatočného času na vyriešenie sporov mimosúdnou cestou a väčšiu administratívnu náročnosť dokazovania v obchodnoprávnych sporoch. Táto štvorročná lehota sa v praxi uplatní vždy, keď osobitné ustanovenia (napríklad § 397 v spojení s § 398 a § 399, alebo osobitné ustanovenia jednotlivých zmluvných typov v druhej časti tretej hlavy zákona) nestanovujú inú dĺžku, pričom podlieha aj absolútnemu desaťročnému, respektíve pri obchodnom tajomstve šesťročnému obmedzeniu podľa § 408.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/75/2020](https://www.nsud.sk/data/att/800/506036.f5f427.pdf) — 28. 12. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-75-2020.md)
+  > „Tak ako skonštatoval odvolací súd, uznanie dlhu nemá za následok zánik pôvodného záväzku a jeho nahradenie novým záväzkom z dôvodu uznania, ako to prezentovali žalobkyne.“
+  >
+  > „Uznaním záväzku v zmysle § 407 Obchodného zákonníka sa dosiahlo len to, že pre splnenie dlhu bola poskytnutá veriteľom ďalšia lehota na plnenie. Ak splatnosť úveru bola určená dňom 30.11.2010 a k podaniu žaloby na Okresnom súde Bratislava I došlo 25.11.2014, nedošlo v zmysle § 397 Obchodného zákonníka k premlčaniu záväzku úpadcu plniť. Premlčacia doba by uplynula až dňom 30.11.2014.“
 
 ### § 398
 
@@ -987,6 +1024,12 @@ Ustanovenie upravuje systém nárokov kupujúceho pri podstatnom porušení zmlu
 > (5) Ak predávajúci neodstráni vady tovaru v lehote vyplývajúcej z odseku 3 alebo 4, môže kupujúci uplatniť nárok na zľavu z kúpnej ceny alebo od zmluvy odstúpiť, ak upozorní predávajúceho na úmysel odstúpiť od zmluvy pri určení lehoty podľa odseku 3 alebo v primeranej lehote pred odstúpením od zmluvy. Zvolený nárok nemôže kupujúci bez súhlasu predávajúceho meniť.
 
 Ustanovenie upravuje zrkadlový, avšak podstatne miernejší systém nárokov kupujúceho pri nepodstatnom porušení zmluvy vadným dodaním tovaru, ktorý oproti § 436 nezahŕňa možnosť okamžitého odstúpenia od zmluvy ako rovnocennej voľby. Odsek 1 obmedzuje priamu voľbu kupujúceho na dve možnosti – dodanie chýbajúceho tovaru a odstránenie vád, alebo zľavu z kúpnej ceny. Odsek 2 stanovuje predvolený (základný) režim, kým kupujúci neuplatní zľavu ani neodstúpi podľa odseku 5 – predávajúci je povinný dodať chýbajúci tovar a odstrániť právne vady vždy, kým pri ostatných (vecných) vadách má právo voľby medzi opravou a náhradným dodaním, obmedzené len limitom neprimeraných nákladov pre kupujúceho. Odsek 3 zavádza dôležitú procesnú poistku pre predávajúceho – ak si kupujúci zvolí odstránenie vád, musí predávajúcemu poskytnúť primeranú dodatočnú lehotu, počas ktorej nemôže (s výnimkou náhrady škody a zmluvnej pokuty) prejsť na iné nároky, ibaže by predávajúci sám vopred oznámil, že v tejto lehote nesplní. Odsek 4 poskytuje predávajúcemu vlastnú iniciatívu určiť si lehotu na odstránenie vád, ak kupujúci sám lehotu neurčil ani neuplatnil zľavu, pričom mlčanie kupujúceho po takomto oznámení má účinok konkludentného akceptovania tejto lehoty. Odsek 5 uzatvára systém tým, že pri márnom uplynutí takto určenej lehoty môže kupujúci prejsť na zľavu alebo výnimočne až na odstúpenie od zmluvy, avšak len za predpokladu, že predávajúceho na úmysel odstúpiť vopred upozornil (buď už pri určení lehoty, alebo v primeranom predstihu pred samotným odstúpením) – táto výstražná (varovacia) povinnosť dáva predávajúcemu poslednú príležitosť splniť si povinnosť skôr, než príde o zmluvu ako celok, a zvolený nárok kupujúci opäť nemôže bez súhlasu predávajúceho jednostranne meniť.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Obdo/3/2020](https://www.nsud.sk/data/att/2f9/512643.676419.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-3-2020.md)
+  > „Uvedenému záveru zodpovedá aj znenie ustanovenia § 437 ods. 3 v spojení s § 564 Obchodného zákonníka … v zmysle ktorého nemôže objednávateľ pred uplynutím dodatočnej primeranej lehoty uplatniť iné nároky z vád diela (t. j. požadovať zľavu z ceny diela alebo od zmluvy odstúpiť) okrem nároku na náhradu škody a nároku na zmluvnú pokutu, ibaže zhotoviteľ oznámil objednávateľovi, že svoju povinnosť nesplní v dodatočnej primeranej lehote. Po uplynutí primeranej dodatočnej lehoty na odstránenie vád diela opravou a rovnako tak po oznámení zhotoviteľa, že vady diela neodstráni v primeranej dodatočnej lehote, je objednávateľ oprávnený požadovať zľavu z ceny diela, prípadne môže od zmluvy odstúpiť. Tento ‚druhotný' objednávateľom zvolený nárok z vád diela potom následne nemôže objednávateľ zmeniť bez súhlasu zhotoviteľa (k tomu viď § 437 ods. 5 Obchodného zákonníka).“
+  *Poznámka:* Rozhodnutie aplikuje § 437 primerane na nároky z vád diela (§ 564).
 
 ### § 438
 

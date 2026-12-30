@@ -68,6 +68,13 @@ Nadobudnutie vlastníckeho práva
 
 Ustanovenie zakotvuje základné (dispozitívne) pravidlo prechodu vlastníckeho práva k tovaru pri kúpnej zmluve uzavretej podľa Obchodného zákonníka, ktoré sa zásadne líši od tradičného občianskoprávneho konsenzuálneho princípu – vlastníctvo neprechádza už samotným uzavretím zmluvy, ale až reálnym odovzdaním tovaru kupujúcemu (tradičný, tzv. traditio princíp). Ide o kogentne dispozitívnu úpravu, ktorú môžu strany zmluvne modifikovať (pozri nasledujúce § 444 a § 445), inak sa uplatní automaticky. Odsek 2 rieši osobitnú situáciu prepravovaného tovaru, keď fyzické odovzdanie kupujúcemu ešte nenastalo, ale kupujúci už získal oprávnenie nakladať so zásielkou (typicky odovzdaním dispozičných dokladov – napríklad nákladného listu, skladištného listu alebo iného dokladu umožňujúceho disponovať s tovarom počas prepravy) – v takom prípade vlastnícke právo prechádza už týmto okamihom, skôr než dôjde k fyzickému prevzatiu tovaru na mieste určenia. Táto úprava má značný praktický význam v medzinárodnom obchode, kde sa vlastníctvo k tovaru počas prepravy prevádza práve prostredníctvom prevodu dispozičných dokladov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžfk/51/2019](https://www.nsud.sk/data/att/9b5/638826.614a7e.pdf) — 18. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžfk-51-2019.md)
+  > „Kasačný súd v súvislosti s preukázaním daňového plnenia poukazuje na ust. § 443 ods. 1 Obchodného zákonníka, podľa ktorého kupujúci nadobúda vlastnícke právo k tovaru, len čo je mu dodaný tovar odovzdaný. Uvedené ustanovenie nie je v rozpore s ust. § 8 ods. 1 a 19 ods. 1 zákona o DPH, keďže prevzatím tovaru od svojho dodávateľa, žalobca nadobúda právo nakladať s ním ako jeho vlastník a zároveň dochádza týmto okamihom k daňovej povinnosti.“
+- *NS SR* [1Sžf/72/2015](https://www.nsud.sk/data/att/899/576815.b692bb.pdf) — 11. 4. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžf-72-2015.md)
+  > „Preto nemohol Najvyšší súd akceptovať námietku žalobcu, že ekonomické vlastníctvo vyplývalo žalobcovi z ustanovenia § 443 Obchodného zákonníka, nakoľko oprávnenie nakladať so zásielkou svedčilo naďalej iba dodávateľovi tovaru a nie žalobcovi.“
+
 ### § 444
 
 **Doslovné znenie:**
@@ -392,6 +399,11 @@ Zmluva o predaji podniku
 > (2) Zmluva vyžaduje písomnú formu a osvedčené podpisy predávajúceho a kupujúceho.
 
 Ustanovenie zavádza osobitný typ obchodnoprávnej zmluvy – zmluvu o predaji podniku, ktorá slúži na prevod podniku ako celku, teda ako súboru hmotných, nehmotných a osobných zložiek podnikania (definovaného v § 5), a nie ako predaj jednotlivých izolovaných vecí. Podstatný rozdiel oproti bežnej kúpnej zmluve spočíva v komplexnosti predmetu prevodu (nielen vlastnícke právo k hnuteľným a nehnuteľným veciam, ale aj iné práva a majetkové hodnoty slúžiace prevádzke, napríklad pohľadávky, licencie, obchodné meno) a v recipročnom záväzku kupujúceho nielen zaplatiť kúpnu cenu, ale aj prevziať záväzky predávajúceho súvisiace s podnikom – ide teda o univerzálnu sukcesiu do podnikateľského substrátu vrátane jeho pasív, čo výrazne odlišuje tento zmluvný typ od klasickej kúpy. Odsek 2 stanovuje prísnejšie formálne požiadavky než pri bežnej kúpnej zmluve – povinnú písomnú formu s úradne osvedčenými podpismi oboch strán, čo reflektuje závažnosť a komplexnosť právnych dôsledkov prevodu celého podniku, vrátane ochrany veriteľov a tretích osôb, ktorých sa prevod záväzkov a pohľadávok dotýka.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/8/2025](https://obcan.justice.sk/content/public/item/b94b948b-c2cb-455b-88f1-26f4d2767ae6) — 26. 2. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-8-2025.md)
+  > „Najvyšší súd opätovne … uvádza, že právna úprava zmluvy o predaji podniku obsahuje viac kogentných ustanovení ako iné zmluvné typy, pretože predaj má právny dopad nielen na samotné zmluvné strany, ale aj na tretie osoby vzhľadom na to, že dochádza k prechodu záväzkov bez súhlasu veriteľov.“
 
 ### § 477
 
@@ -1089,6 +1101,15 @@ Ustanovenie pripúšťa dispozitívnu možnosť substitúcie pri vykonávaní di
 Oddiel 3
 
 Veci určené na vykonanie diela
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [2Sžfk/61/2019](https://obcan.justice.sk/content/public/item/7f379693-0780-4397-a45b-936d48b376eb) — 14. 12. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-2Sžfk-61-2019.md)
+  > „Kasačný súd má za to, že ustanovenie § 538 Obchodného zákonníka umožňuje zhotoviteľovi (žalobcovi) poveriť vykonaním diela inú osobu, ale táto osoba (subdodávateľ) má byť osobou odlišnou od objednávateľa.“
+  >
+  > „Podľa kasačného súdu je tak v rozpore s princípmi zmluvy o dielo aby časť diela vykonal objednávateľ sám pre seba.“
+- *NS SR* [3Sžf/136/2013](https://obcan.justice.sk/content/public/item/f63a4dfc-8a6d-4927-b763-6e7bb98546e2) — 12. 3. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Sžf-136-2013.md)
+  > „Vo všeobecnosti možno taktiež konštatovať, že zmluvná sloboda uplatňovaná v obchodnoprávnych vzťahoch, napr. premietnutá do žalobcom poukazovaných práv a povinností vyplývajúcich z ust. § 538 Obchodného zákonníka pri uzatváraní zmluvy o dielo, nie je liberačným dôvodom na prípadné porušenie administratívnych povinností zmluvnej strany majúcich vplyv a dôsledky v oblasti daňových povinností druhej zmluvnej strany, v tomto prípade žalobcu. Skutočnosť, že žalobcov dodávateľ dohodnutej služby na základe zmluvy o dielo nebol povinný vykonať dielo sám a mohol poveriť jeho vykonaním inú osobu, neznamená, že pod zodpovednosť mu vyplývajúcu z ust. § 538 vety druhej Obchodného zákonníka, t.j. pod zodpovednosť za vykonanie diela, akoby ho vykonal sám, možno subsumovať zodpovednosť žalobcu ako objednávateľa diela za vierohodnosť a materiálny obsah ním vedenej daňovej evidencie potrebnej na preukázanie prijatia zdaniteľného plnenia, prípadne jeho oprávnenia na vrátenie nadmerného odpočtu DPH.“
 
 ### § 539
 

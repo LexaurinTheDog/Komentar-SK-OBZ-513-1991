@@ -252,6 +252,13 @@ Ustanovenie nadväzuje na logiku § 551 a vylučuje zodpovednosť zhotoviteľa z
 
 Ustanovenie ukladá objednávateľovi prehliadkovú povinnosť a naväzujúcu oznamovaciu povinnosť vo vzťahu k vadám diela, ktorých nesplnenie sankcionuje stratou súdnej vymáhateľnosti nárokov z vád (nie stratou samotného práva, ale jeho žalovateľnosti – ide teda o naturálnu obligáciu, ktorú súd chráni len na námietku strany). Objednávateľ je povinný predmet diela čo najskôr po odovzdaní prezrieť alebo zariadiť jeho prehliadku, a následne musí vady oznámiť v troch alternatívnych lehotách podľa okamihu, kedy sa o nich reálne alebo objektívne (pri odbornej starostlivosti) mohol dozvedieť: bez zbytočného odkladu po skutočnom zistení, bez zbytočného odkladu po tom, čo ich mal zistiť pri prehliadke, a napokon v absolútnej objektívnej lehote pre neskôr zistiteľné (skryté) vady – dva roky vo všeobecnosti, päť rokov pri stavbách, pričom pri vadách krytých zárukou nahrádza túto objektívnu lehotu dojednaná záručná doba. Odsek 3 odkazuje na primerané použitie § 428 ods. 2 a 3 (z úpravy kúpnej zmluvy), ktoré upravujú okolnosti vylučujúce alebo modifikujúce dôsledky oneskoreného oznámenia (napríklad ak predávajúci o vade vedel), čím sa zjednocuje aj tento aspekt vadového režimu diela s kúpnou zmluvou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/2/2024](https://obcan.justice.sk/content/public/item/4c5a17b1-3da8-4a56-8f95-fd97fbce4d40) — 20. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-2-2024.md)
+  > „Čo by mohlo byť predmetom výhrad, … je uvedenie § 562 Obchodného zákonníka (upravujúceho i z časového hľadiska povinnosť objednávateľa dielo prezrieť a kedy nemožno priznať nároky z vád diela) v odôvodnení rozhodnutia odvolacieho súdu, nakoľko v predmetnej veci nešlo o zmluvu o dielo, ale o kúpnu zmluvu (§ 562 Obchodného zákonníka je obdobným ustanovením ako § 427 ods. 1 a § 428 Obch. zákonníka upravujúceho i z časového hľadiska povinnosť kupujúceho prezrieť tovar a kedy nemožno priznať nárok z vád tovaru).“
+  >
+  > „Uvedené ustanovenie (§ 562 Obchodného zákonníka) upravuje postup pri vadách, síce obdobne ako je to pri vadách tovaru, ale uvedené ustanovenie sa týka vád diela.“
+
 ### § 563
 
 **Doslovné znenie:**
