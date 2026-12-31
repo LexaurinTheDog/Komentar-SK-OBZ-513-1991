@@ -19,6 +19,13 @@
 >
 > „Odvolací súd preto nesprávne právne posúdil moment, ku ktorému je potrebné posudzovať predvídateľnosť škody, keď za tento moment považoval samotnú protiprávnu udalosť.“
 
+**K § 398:**
+
+> „Pre posúdenie začiatku plynutia subjektívnej premlčacej doby je preto potrebné ustáliť moment, kedy sa poškodený dozvedel alebo mohol dozvedieť o škode a o tom, kto je povinný na jej náhradu.“
+>
+> „Pre moment začatia plynutia subjektívnej premlčacej doby podľa § 398 Obchodného zákonníka je potrebný vznik samotnej škody a vedomosť alebo možnosť vedomosti poškodeného o škode.“
+
 ## Citované v komentári
 
 - § 379 — [11-chapter.md](../11-chapter.md)
+- § 398 — [11-chapter.md](../11-chapter.md)

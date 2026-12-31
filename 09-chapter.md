@@ -484,6 +484,19 @@ Ustanovenie ukladá povinnosť dokumentovať priebeh a výsledky členskej schô
 
 Ustanovenie zakotvuje súdny prieskum uznesení členskej schôdze ako poistku zákonnosti a súladu so stanovami, obdobne ako je tento inštitút upravený pri valnom zhromaždení obchodných spoločností. Aktívne legitimovaným na podanie návrhu je člen družstva, ktorý sa musí zásadne najprv procesne aktivizovať v rámci vnútrodružstevných mechanizmov – buď zaprotokolovaním svojej námietky priamo na schôdzi, ktorá napádané uznesenie prijala, alebo, ak sa schôdze nezúčastnil či z iného dôvodu námietku priamo nezaprotokoloval, jej dodatočným oznámením predstavenstvu v jednomesačnej lehote od konania schôdze; táto podmienka predchádzajúceho uplatnenia námietky bráni tomu, aby súdny prieskum slúžil na obchádzanie vnútornej diskusie a hľadania konsenzu priamo v orgánoch družstva. Samotný návrh na súd musí byť podaný v ďalšej, nadväzujúcej jednomesačnej lehote počítanej od zaprotokolovania, respektíve oznámenia námietky, čo predstavuje pomerne krátku prekluzívnu lehotu smerujúcu k rýchlemu vyjasneniu právnej platnosti prijatých rozhodnutí a k právnej istote družstva a tretích osôb, ktoré sa na tieto uznesenia spoliehajú.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Obdo/65/2023](https://obcan.justice.sk/content/public/item/d26b861d-47e4-4fcd-89b4-b2714616f87c) — 26. 2. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obdo-65-2023.md)
+  > „Dovolací súd poukazuje na zdôvodnenie rozhodnutia odvolacieho súdu v spojení s rozhodnutím súdu prvej inštancie a zdôrazňuje, že prijaté uznesenie členskej schôdze družstva nie je právnym úkonom, preto nie je možné naň aplikovať ustanovenia Obchodného zákonníka a Občianskeho zákonníka o neplatnosti (absolútnej) neplatnosti právneho úkonu.“
+  >
+  > „Ustanovenie § 242 Obchodného zákonníka neupravuje absolútnu ani relatívnu neplatnosť právnych úkonov, keďže uznesenie členskej schôdze družstva nie je právnym úkonom. Žaloba podľa § 242 Obchodného zákonníka je jediným právnym prostriedkom, ktorým sa možno dovolať neplatnosti uznesenia členskej schôdze družstva“
+- *NS SR* [3Obdo/2/2020](https://www.nsud.sk/data/att/b41/514583.1d31bb.pdf) — 30. 3. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-2-2020.md)
+  > „Z ustanovenia § 242 a ani z ustanovenia § 260 upravujúceho primerané použitie ustanovení § 56 až § 75a Obchodného zákonníka obsahujúcich všeobecnú úpravu obchodných spoločností na družstvo nevyplýva, že rozsudok vydaný v spore o určenie neplatnosti uznesenia členskej schôdze družstva by zaväzoval aj ďalšie subjekty (napr. ostatných členov družstva), ako je tomu v prípade spoločnosti s ručením obmedzeným (ustanovenie § 131 ods. 5 Obchodného zákonníka) a v prípade akciovej spoločnosti (ustanovenie § 183 v spojení s § 131 ods. 5 Obchodného zákonníka).“
+  >
+  > „Preto dovolací súd konštatuje, že medzi družstvom a členmi družstva, ktorí žalobu podľa § 242 Obchodného zákonníka nepodali, sa nejedná o nerozlučné spoločenstvo, ako to predpokladá ustanovenie § 77 v spojení s § 84 C.s.p.“
+- *NS SR* [3Obdo/20/2017](https://www.nsud.sk/data/att/6e3/649741.e68e1e.pdf) — 30. 5. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-20-2017.md)
+  > „Dovolací súd považuje v tejto súvislosti za potrebné uviesť, že žalobou podľa § 242 Obchodného zákonníka nemožno napádať iba prijímanie uznesení členskej schôdze ako procesný postup, ako to mylne uvádza žalobca v dovolaní, ale aj či je obsah týchto uznesení, ktorý môže byť premietnutý do jednotlivých právnych úkonov (napr. zmena stanov družstva), v súlade s právnymi predpismi alebo stanovami družstva.“
+
 ### § 243
 
 **Doslovné znenie:**

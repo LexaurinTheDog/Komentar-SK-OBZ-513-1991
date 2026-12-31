@@ -15,6 +15,11 @@
 
 > „Pri práve na plnenie záväzku (prejednávaný spor), zákon ustanovuje inak, keďže podľa § 392 ods. 1 Obchodného zákonníka, plynie premlčacia doba odo dňa, keď sa mal záväzok splniť alebo sa malo začať s jeho plnením (doba splatnosti). Pri takýchto záväzkoch je preto možnosť uplatnenia práva na súde (actio nata) najskôr v čase splatnosti. Ustanovenie § 392 Obchodného zákonníka je osobitným ustanovením k § 391 Obchodného zákonníka, z ktorého dôvodu má táto úprava prednosť pred úpravou všeobecnou.“
 
+**K § 392:**
+
+> „S poukazom na vyslovené právne závery, dovolací súd konštatuje, že dovolateľ opodstatnene vytýkal odvolaciemu súdu nesprávne právne posúdenie veci, pretože rozhodnutie odvolacieho súdu, záviselo od vyriešenia právnej otázky, aplikácie osobitného ustanovenia § 392 ods. 1 Obchodného zákonníka namiesto všeobecného ustanovenia Obchodného zákonníka zakotveného v § 391 ods. 1 v prípade, ak je predmetom nároku plnenie s určenou dobou splatnosti.“
+
 ## Citované v komentári
 
 - § 391 — [11-chapter.md](../11-chapter.md)
+- § 392 — [11-chapter.md](../11-chapter.md)

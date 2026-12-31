@@ -23,7 +23,12 @@
 
 *Poznámka:* Rozhodnutie aplikuje § 437 primerane na nároky z vád diela (§ 564).
 
+**K § 560:**
+
+> „Pri odstraňovaní vád diela zhotoviteľom je potrebné mať pritom na pamäti, že ak ani po odstránení vád na základe objednávateľom uplatneného nároku z vadného dodania diela toto dielo nezodpovedá výsledku určenému v zmluve, má dielo vady v zmysle ustanovenia § 560 ods. 1 Obchodného zákonníka, čo v konečnom dôsledku znamená, že zhotoviteľ si nesplnil svoju povinnosť a vady diela neodstránil.“
+
 ## Citované v komentári
 
 - § 436 — [11-chapter.md](../11-chapter.md)
 - § 437 — [11-chapter.md](../11-chapter.md)
+- § 560 — [13-chapter.md](../13-chapter.md)

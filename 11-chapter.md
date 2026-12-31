@@ -255,6 +255,11 @@ Ustanovenie zakotvuje základný, generálny predpoklad zodpovednosti za škodu 
 
 Ustanovenie podrobne definuje pojem okolností vylučujúcich zodpovednosť (tzv. vyššia moc, force majeure v obchodnoprávnom zmysle), ktoré predstavujú jediný liberačný dôvod podľa § 373. Odsek 1 stanovuje kumulatívne štyri znaky takejto prekážky: musí vzniknúť nezávisle od vôle povinnej strany, musí jej brániť v splnení povinnosti, nemožno rozumne predpokladať jej odvrátenie alebo prekonanie, a napokon ju povinná strana nemohla predvídať v čase vzniku záväzku – ide teda o objektívnu, nepredvídateľnú a neodvrátiteľnú prekážku, ktorá musí byť v priamej príčinnej súvislosti s nesplnením povinnosti. Odsek 2 vylučuje uplatnenie liberácie v dvoch typových prípadoch: ak prekážka vznikla až v čase, keď povinná strana bola už sama v omeškaní (nemôže sa teda dovolávať následnej prekážky na ospravedlnenie svojho už existujúceho omeškania), a ak prekážka vznikla z jej vlastných hospodárskych pomerov (napríklad platobná neschopnosť, nedostatok finančných prostriedkov sa nikdy nepovažuje za okolnosť vylučujúcu zodpovednosť, keďže ide o riziko, ktoré podnikateľ nesie sám). Odsek 3 napokon časovo obmedzuje účinky liberácie iba na dobu trvania samotnej prekážky – akonáhle prekážka pominie, povinná strana je opäť povinná plniť a jej prípadné ďalšie nesplnenie už nie je kryté pôvodnou liberáciou.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/63/2022](https://obcan.justice.sk/content/public/item/c4bf5f71-461f-4efd-9a3e-0f918aa79e2b) — 12. 7. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-63-2022.md)
+  > „Vzhľadom však na to, že ustanovenie § 374 Obchodného zákonníka má dispozitívnu povahu, takže strany si mohli v zmluve vymedziť okolnosti vylučujúce zodpovednosť, ale keď si ju nevymedzili, vôbec neprichádza do úvahy zbavenie sa svojej zodpovedností žalovanou bankou; nie je podľa názoru najvyššieho súdu možné účinné úplné vylúčenie jej zodpovednosti (§ 373 a § 757 Obchodného zákonníka).“
+
 ### § 375
 
 **Doslovné znenie:**
@@ -464,6 +469,13 @@ Ustanovenie zakotvuje všeobecné (subsidiárne) pravidlo počiatku plynutia pre
 
 Ustanovenie konkretizuje všeobecné pravidlo § 391 pre najčastejší prípad – právo na plnenie záväzku. Odsek 1 v prvej vete stanovuje ako rozhodný okamih pre začiatok plynutia premlčacej doby deň splatnosti záväzku (deň, keď sa mal záväzok splniť alebo keď sa malo začať s jeho plnením), čo zodpovedá všeobecnej logike objektívnej vymáhateľnosti práva; druhá veta rieši osobitný prípad tzv. trvacích (kontinuálnych) záväzkov spočívajúcich v nepretržitom konaní, zdržaní sa konania alebo strpení určitého stavu – pri nich sa nedá hovoriť o klasickej splatnosti, a preto premlčacia doba začína plynúť až od okamihu porušenia tejto trvacej povinnosti (teda od momentu, keď povinná strana prestala konať, začala konať zakázaným spôsobom, alebo prestala strpieť to, čo mala strpieť). Odsek 2 rieši situáciu čiastkových (splátkových) plnení – premlčacia doba plynie pre každú jednotlivú splátku samostatne odo dňa jej splatnosti, avšak ak nesplnenie jednej splátky vedie na základe zmluvného alebo zákonného mechanizmu (tzv. strata výhody splátok) k okamžitej splatnosti celého zvyšného záväzku, premlčacia doba pre celý zostávajúci záväzok plynie odo dňa, keď sa v dôsledku tohto nesplnenia stal splatným.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Obdo/65/2019](https://www.nsud.sk/data/att/6a1/509206.94d1be.pdf) — 24. 9. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-65-2019.md)
+  > „S poukazom na vyslovené právne závery, dovolací súd konštatuje, že dovolateľ opodstatnene vytýkal odvolaciemu súdu nesprávne právne posúdenie veci, pretože rozhodnutie odvolacieho súdu, záviselo od vyriešenia právnej otázky, aplikácie osobitného ustanovenia § 392 ods. 1 Obchodného zákonníka namiesto všeobecného ustanovenia Obchodného zákonníka zakotveného v § 391 ods. 1 v prípade, ak je predmetom nároku plnenie s určenou dobou splatnosti.“
+- *NS SR* [4Cdo/33/2024](https://obcan.justice.sk/content/public/item/70fdda28-da64-474a-9aab-9f89efe21107) — 29. 5. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-33-2024.md)
+  > „Pri posúdení otázky premlčania súdy správne aplikovali ustanovenia § 387 a nasl. Obchodného zákonníka, ktoré upravujú premlčaciu dobu pri obchodnoprávnych záväzkoch. Podľa § 392 ods. 2 Obchodného zákonníka začína premlčacia doba plynúť dňom nasledujúcim po zosplatnení dlhu.“
+
 ### § 393
 
 **Doslovné znenie:**
@@ -524,6 +536,17 @@ Ustanovenie stanovuje všeobecnú (základnú) dĺžku premlčacej doby v obchod
 > Pri práve na náhradu škody plynie premlčacia doba odo dňa, keď sa poškodený dozvedel alebo mohol dozvedieť o škode a o tom, kto je povinný na jej náhradu; končí sa však najneskôr uplynutím 10 rokov odo dňa, keď došlo k porušeniu povinnosti.
 
 Ustanovenie zavádza osobitný, subjektívno-objektívny mechanizmus počiatku a trvania premlčacej doby pri nároku na náhradu škody, ktorý sa výrazne líši od všeobecného pravidla § 393 ods. 1 (kde je rozhodujúci samotný okamih porušenia povinnosti). Premlčacia doba pri náhrade škody začína plynúť až odo dňa, keď sa poškodený subjektívne dozvedel alebo mohol dozvedieť o dvoch kumulatívnych skutočnostiach – o samotnej škode (jej existencii a rozsahu) a súčasne o osobe povinnej na jej náhradu; táto väzba na subjektívnu (aj keď objektivizovanú štandardom „mohol sa dozvedieť“) vedomosť poškodeného reflektuje skutočnosť, že škoda sa často prejaví alebo osoba zodpovedná sa identifikuje až s určitým časovým odstupom od samotného protiprávneho konania. Súčasne však zákon stanovuje absolútny objektívny limit (tzv. objektívnu premlčaciu dobu) – premlčacia doba sa skončí najneskôr uplynutím desiatich rokov odo dňa, keď došlo k samotnému porušeniu povinnosti, bez ohľadu na to, kedy sa poškodený o škode alebo o zodpovednej osobe dozvedel. Táto kombinácia subjektívnej a objektívnej lehoty vyvažuje záujem poškodeného na reálnej možnosti uplatniť si nárok až po zistení potrebných skutočností so záujmom právnej istoty škodcu, ktorý nemôže byť vystavený riziku žaloby donekonečna.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Obdo/96/2020](https://obcan.justice.sk/content/public/item/5838d962-5731-4b47-b46a-5d8bb583e840) — 29. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-96-2020.md)
+  > „Pre posúdenie začiatku plynutia subjektívnej premlčacej doby je preto potrebné ustáliť moment, kedy sa poškodený dozvedel alebo mohol dozvedieť o škode a o tom, kto je povinný na jej náhradu.“
+  >
+  > „Pre moment začatia plynutia subjektívnej premlčacej doby podľa § 398 Obchodného zákonníka je potrebný vznik samotnej škody a vedomosť alebo možnosť vedomosti poškodeného o škode.“
+- *NS SR* [5Obdo/51/2017](https://obcan.justice.sk/content/public/item/41e6e816-29bf-4930-88bc-5108637ad745) — 15. 5. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obdo-51-2017.md)
+  > „Začiatok plynutia premlčacej doby v prípade práva na vrátenie plnenia uskutočneného z neplatnej zmluvy je upravený v ust. § 394 ods. 2 ObZ a momentom určujúcim začiatok jej plynutia je uskutočnenie plnenia z takejto zmluvy; ide teda o objektívne určený začiatok plynutia premlčacej doby, ktorý sa odvíja od právnej skutočnosti, ktorej existencia je nezávislá od vedomia oprávnenej osoby o neplatnosti zmluvy.“
+  >
+  > „Keďže v danom prípade ide o nárok na vydanie bezdôvodného obohatenia z neplatného právneho úkonu, u ktorého sa začiatok plynutia premlčacej doby spravuje ustanovením § 394 ods. 2 ObZ, odvolací súd, ako aj súd prvej inštancie aplikáciou ust. § 398 ObZ upravujúceho plynutie premlčania práva na náhradu škody vec nesprávne právne posúdili“
 
 ### § 399
 

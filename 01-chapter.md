@@ -127,6 +127,16 @@ Toto ustanovenie zavádza sústavu základných majetkových pojmov, ktoré sa n
 
 Ustanovenie definuje dva súvisiace, ale odlišné pojmy, organizačnú zložku podniku a prevádzkáreň, ktoré majú význam pri územne alebo funkčne oddelenej časti podnikateľskej činnosti. Organizačná zložka podniku je vnútorný organizačný útvar, ktorý nemá vlastnú právnu subjektivitu, koná vždy v mene a na účet podnikateľa, no navonok vystupuje pod jeho obchodným menom doplneným o označenie, že ide práve o túto zložku, čo umožňuje tretím osobám rozpoznať, že konajú s pobočkou a nie so samostatným subjektom. Odsek 2 umožňuje, nie však prikazuje, dobrovoľný zápis organizačnej zložky do obchodného registra na návrh podnikateľa, čo má zvyčajne praktický význam pri organizačných zložkách zahraničných osôb, kde zápis zakladá samotné oprávnenie podnikať na území Slovenskej republiky podľa neskorších ustanovení. Prevádzkáreň podľa odseku 3 je užší, priestorovo vymedzený pojem, ktorý označuje konkrétny priestor, napríklad predajňu alebo prevádzku, kde sa podnikateľská činnosť fakticky vykonáva a ktorý musí byť viditeľne označený obchodným menom podnikateľa, prípadne doplneným o vlastný názov prevádzkárne.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/164/2022](https://obcan.justice.sk/content/public/item/adb74fed-20bb-4e05-b7fe-0446408d1864) — 13. 12. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-164-2022.md)
+  > „Na podporu tohto názoru treba uviesť, že pobočku zahraničnej banky nemožno stotožňovať s odštepným závodom, ako bol definovaný v ustanovení § 7 ods. 1 Obchodného zákonníka v znení účinnom do 30.9.2020“
+  >
+  > „Ustanovenie § 7 ods. 1 Obchodného zákonníka účinné do 30.9.2020 v rámci súhrnného pojmu „organizačná zložka podniku“ rozlišovalo medzi „odštepným závodom“ a „iným organizačným útvarom podniku podľa tohto zákona alebo osobitného zákona“. Len vo vzťahu k odštepnému závodu toto ustanovenie ukladalo povinnosť používať obchodné meno podnikateľa s dodatkom, že ide o odštepný závod.“
+  >
+  > „Pobočka zahraničnej banky však nie je odštepným závodom, ale iným organizačným útvarom (organizačnou zložkou) podľa zákona o bankách“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 7 ods. 1 účinného do 30. 9. 2020, ktoré rozlišovalo odštepný závod a iný organizačný útvar; súčasné znenie pojem odštepný závod nepoužíva a dodatok vyžaduje pri každej organizačnej zložke podniku.
+
 ### § 8
 
 **Doslovné znenie:**
