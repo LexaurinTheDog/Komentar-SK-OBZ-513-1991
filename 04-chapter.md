@@ -76,11 +76,15 @@ Ustanovenie vymedzuje spôsob výkonu práv spoločníkov týkajúcich sa riaden
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [3Obdo/21/2019](https://obcan.justice.sk/content/public/item/8033420f-fc41-4e47-92b0-c7ab9451f170) — 29. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-21-2019.md)
+- *NS SR* [3Obdo/21/2019](https://obcan.justice.sk/content/public/item/8033420f-fc41-4e47-92b0-c7ab9451f170) — 29. 5. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-21-2019.md)
   > „Z predmetného ustanovenia vyplýva pre spoločnosť iba povinnosť umožniť spoločníkovi vyhotoviť si kópie jednotlivých dokladov spoločnosti (ak má na to určené technické vybavenie) za náhradu vzniknutých nákladov. Preto odvolací súd (a aj súd prvej inštancie) nesprávne uložili žalovanému povinnosť vyhotoviť žalobkyni kópie jednotlivých ňou určených dokladov spoločnosti.“
   *Poznámka:* Výklad sa týka práva spoločníka nahliadať do dokladov spoločnosti podľa § 122 ods. 2.
 - *NS SR* [5Obdo/23/2023](https://obcan.justice.sk/content/public/item/6305d628-1abb-499d-a1a1-1ba7e793ddcf) — 24. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Obdo-23-2023.md)
   > „Dovolací súd k aplikovateľnej právnej úprave uvádza, že zákonom č. 500/2001 Z. z., ktorým sa mení a dopĺňa Obchodný zákonník v znení neskorších predpisov, sa úprava derivatívnej žaloby spoločníka stala účinnou od 1.1.2002.“
+
+**Ústavný prieskum oprávnenia spoločníka.** Ústavný súd akceptoval spôsob, akým dovolací súd z námietok k premlčaniu vyčlenil otázku, či spoločník mohol v trestnom konaní uplatniť nárok spoločnosti voči konateľovi. Pri posúdení včasnosti považoval za významný odkaz na konkrétny listinný dôkaz. Sťažnosť odmietol ako zjavne neopodstatnenú (body 16 až 18 a 27 až 30).
+
+*Ústavný súd SR, uznesenie zo dňa 16. 4. 2025, [II. ÚS 208/2025](https://www.ustavnysud.sk/docDownload/d4182a7c-7f30-44bb-a360-7d61d83036bb).*
 
 ### § 123
 
@@ -262,6 +266,10 @@ Ustanovenie upravuje súdnu kontrolu platnosti uznesení valného zhromaždenia,
   > „Dovolací súd poukazuje na rozsudok najvyššieho súdu Slovenskej republiky zo dňa 18. novembra 2009 sp. zn. 2Sžo/11/2009, s. 5, posledný odsek podľa ktorého : „Najvyšší súd Slovenskej republiky zhodne s názorom krajského súdu udáva, že zákon č. 181/1995 Z. z. o pozemkových spoločenstvách v platnom znení neupravuje bližšie spôsob zvolávania valného zhromaždenia, neustanovuje ani lehotu, v akej sa má zvolať a neupravuje ani ďalšie procesné postupy okolo vnútro - spoločenského života takýchto spoločenstiev. Taktiež považuje za správny názor žalovaného ako i krajského súdu, že v danom prípade nie je možné nijakým spôsobom použiť analógiu k Obchodnému zákonníku“. Vzhľadom na uvedené analogická aplikácia 3- mesačnej prekluzívnej lehoty podľa § 131 ods. 1 Obchodného zákonníka nie je prípustná.“
   *Poznámka:* Rozhodnutie sa týka pozemkového spoločenstva podľa zákona č. 181/1995 Z. z., nie obchodnej spoločnosti.
 
+**Konkrétny zásah do práv menšinových spoločníkov.** Okresný súd v bodoch 56 a 57 spojil zmenu pomeru účasti so zúžením hlasovacích práv aj práv na zisk a vyrovnací podiel. Menšinoví spoločníci s ňou nesúhlasili. Súd určil neplatnosť uznesenia valného zhromaždenia a krajský súd jeho rozsudok potvrdil.
+
+*Okresný súd Považská Bystrica, rozsudok zo dňa 20. 6. 2018, [8Cb/47/2017](https://obcan.justice.sk/content/public/item/6e905607-132d-43b7-92a8-96918d84383a), ECLI:SK:OSPB:2018:3717208816.5.*
+
 ### § 132
 
 **Doslovné znenie:**
@@ -293,7 +301,16 @@ Ustanovenie upravuje základné postavenie konateľov ako štatutárneho orgánu
 - *NS SR* [2Obdo/44/2020](https://www.nsud.sk/data/att/03e/638707.826303.pdf) — 26. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-44-2020.md)
   > „Dovolací súd vzhľadom na uvedené konštatuje, že spoločné konanie za spoločnosť prokuristom a konateľom spoločnosti, nie je podľa Obchodného zákonníka prípustné a nie je ho možné vyvodzovať ani v spojení s § 2 ods. 1 písm. e/, písm. g/ zákona o obchodnom registri. Zápis skutočnosti, podľa ktorej prokurista za spoločnosť koná spoločne s aspoň jedným konateľom spoločnosti, by znamenal, že prokurista je v rovnakom postavení, ako konateľ spoločnosti, resp. štatutárnym orgánom spoločnosti, ktorým podľa § 133 ods. 1 Obchodného zákonníka, nie je.“
 - *NS SR* [3Obdo/65/2020](https://www.nsud.sk/data/att/546/507414.134813.pdf) — 25. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-65-2020.md)
+  **Zrušené uznesenie.** Ústavný súd SR nálezom II. ÚS 350/2021 z 27. októbra 2022 (výrok 2) zrušil toto uznesenie a vec vrátil najvyššiemu súdu. Podľa bodu 35 mal súd pred odmietnutím odporu vyzvať spoločnosť na doplnenie podpisu druhého spoločne konajúceho konateľa podľa § 129 CSP.
   > „V tejto súvislosti dovolací súd poukazuje aj znenie ustanovenia § 135a ods. 1 Obchodného zákonníka a na povinnosť konateľov vykonávať svoju pôsobnosť s odbornou starostlivosťou a v súlade so záujmami spoločnosti, do ktorej možno okrem iného zahrnúť aj povinnosť každého z konateľov konať v mene spoločnosti ustanoveným spôsobom s vedomosťou, že ak niektorý z konateľov nebude pri výkone svojej funkcie rešpektovať ustanovený spôsob konania štatutárneho orgánu (t. j. v situácii, keď sa vyžaduje spoločné konanie dvoch konateľov, bude konať jeden konateľ samostatne), nebude možné jeho konanie považovať za konanie v mene spoločnosti s poukazom na znenie ustanovenia § 133 Obchodného zákonníka“
+
+**Spôsob konania a vnútorné obmedzenia.** Pri pôžičkách prijatých za spoločnosť okresný súd v bode 41 rozlíšil spôsob konania zapísaný v obchodnom registri a vnútorné obmedzenia oprávnení konateľa. Prípadné porušenie povinností konateľa voči spoločnosti podľa súdu samo osebe neodstránilo záväzky voči veriteľovi.
+
+*Okresný súd Prešov, rozsudok zo dňa 16. 10. 2018, [2Cbi/10/2017](https://obcan.justice.sk/content/public/item/39a0763b-1df3-4b4b-b238-e8b55669de1a), ECLI:SK:OSPO:2018:8117211578.5.*
+
+**V akej funkcii konateľ podal žalobu.** Pri priamom konaní konateľa v mene spoločnosti by podľa krajského súdu plnomocenstvo nebolo potrebné. Žalobu na obnovu konania však tá istá osoba podala ako advokát. Preto súd požadoval preukázanie oprávnenia na zastupovanie a predložením plnomocenstva považoval túto vadu za odstránenú (body 16 a 17).
+
+*Krajský súd v Košiciach, uznesenie zo dňa 26. 8. 2016, [4Cob/91/2016](https://obcan.justice.sk/content/public/item/ccd7ec15-9bb4-4a35-95b9-c65153ffe4a9), ECLI:SK:KSKE:2016:7116200245.1.*
 
 ### § 134
 
@@ -347,6 +364,10 @@ Ustanovenie upravuje štandard starostlivosti konateľov (business judgment rule
   >
   > „Takýto právny záver však nie je správny a to pre jeho rozpor aj s ustálenou súdnou praxou, v zmysle ktorej konateľ objektívne (bez ohľadu na zavinenie) zodpovedá za riadny výkon funkcie s odbornou starostlivosťou (judikát č. 35 uverejnený v Zbierke stanovísk Najvyššieho súdu a súdov SR č. 3/2022) s tým, že zodpovednosť konateľa za škodu je založená objektívne najmä v zmysle § 135a ods. 3 ObZ, podľa ktorého ustanovenia konateľ nezodpovedá za škodu ak preukáže, že postupoval pri výkone svojej pôsobnosti s odbornou starostlivosťou a v dobrej viere, že koná v záujme spoločnosti.“
   *Poznámka:* Prvá citácia je právna veta judikátu R 35/2022 (uznesenie NS SR sp. zn. 4Obdo/106/2020), na ktorú dovolací súd v odôvodnení poukázal.
+
+**Odborná starostlivosť pri splácaní úveru a predaji pozemkov.** Pri posudzovaní trestnej zodpovednosti konateľa Najvyšší súd skúmal, aké možnosti mala spoločnosť pred zosplatnením úveru. Podľa znaleckých zistení mala ku dňu splatnosti k dispozícii najmenej 931 000 eur. Konateľ vedel o riziku straty založených pozemkov, no mimoriadnu splátku 700 000 eur neuhradil. Súd prihliadol aj na následný nevýhodný predaj pozemkov a dohodu o opcii. Odmietol obhajobu založenú na údajnom pokyne spoločníka. Ani súhlas spoločníka, ktorý nebol konateľom, by podľa súdu konateľa nezbavil zodpovednosti za konanie poškodzujúce spoločnosť.
+
+*NS SR, uznesenie zo dňa 26. 7. 2017, [3To/3/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=145353), ECLI:SK:NSSR:2017:9516100169.3.*
 
 ### § 136
 
@@ -437,6 +458,14 @@ Nasledujúcim ustanovením sa otvára Oddiel 4 upravujúci zmenu spoločenskej z
 Ustanovenie upravuje pravidlá zmeny spoločenskej zmluvy ako základného zakladateľského dokumentu spoločnosti. Odsek 1 stanovuje prísne pravidlo jednomyseľnosti všetkých spoločníkov ako všeobecný štandard, od ktorého sa možno odchýliť len tam, kde zákon alebo spoločenská zmluva výslovne zveruje rozhodovanie o zmene do pôsobnosti valného zhromaždenia (typicky s kvalifikovanou dvojtretinovou väčšinou podľa § 127 ods. 4). Táto konštrukcia odráža osobný charakter spoločnosti s ručením obmedzeným, kde spoločenská zmluva predstavuje základ vzájomných práv a povinností spoločníkov dohodnutých pri jej založení, a preto si jej zmena v zásade vyžaduje súhlas všetkých, ktorých sa táto zmena dotýka. Odsek 2 posilňuje túto ochranu v prípade, že zmena rozširuje povinnosti alebo zužuje práva konkrétnych spoločníkov – v takom prípade sa vyžaduje súhlas všetkých dotknutých spoločníkov bez ohľadu na to, či inak platí väčšinové rozhodovanie, čo predstavuje osobitnú ochranu pred zásahom väčšiny do individuálnych práv jednotlivého spoločníka. Odsek 3 rieši tzv. faktickú zmenu spoločenskej zmluvy – ak sa prijme rozhodnutie, ktorého vecným dôsledkom je zmena obsahu spoločenskej zmluvy (hoci formálne nejde o rozhodnutie označené ako „zmena spoločenskej zmluvy“), posudzuje sa podľa rovnakých formálnych požiadaviek, ako by sa vyžadovali na priamu zmenu zmluvy. Zároveň ukladá konateľom povinnosť po každej zmene vyhotoviť úplné (aktuálne) znenie spoločenskej zmluvy, za ktorého správnosť zodpovedajú, čo má zabezpečiť prehľadnosť a právnu istotu ohľadom aktuálneho obsahu zakladateľského dokumentu.
 
 Nasledujúce ustanovenia upravujú zvýšenie a zníženie základného imania spoločnosti s ručením obmedzeným.
+
+**Hlasovanie o zúžení dohodnutých práv.** V bodoch 56 až 58 okresný súd posudzoval účinky zmeny na práva priznané spoločenskou zmluvou. Hlas väčšinového spoločníka v tomto prípade nemohol nahradiť súhlas oboch menšinových spoločníkov, ktorých práva sa zužovali.
+
+*Okresný súd Považská Bystrica, rozsudok zo dňa 20. 6. 2018, [8Cb/47/2017](https://obcan.justice.sk/content/public/item/6e905607-132d-43b7-92a8-96918d84383a), ECLI:SK:OSPB:2018:3717208816.5.*
+
+**Pomer hlasov a súhlas dotknutých spoločníkov.** Podľa krajského súdu by žalobcovia museli so zúžením svojich práv súhlasiť aj pri výrazne menšom počte hlasov. Výhrady k pôvodnému obsahu práv podľa spoločenskej zmluvy nespochybnili záver o chýbajúcom súhlase so zmenou (body 40 a 41).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 29. 5. 2019, [16Cob/134/2018](https://obcan.justice.sk/content/public/item/5e9f9cec-ec14-4603-941e-a86baf54e035), ECLI:SK:KSTN:2019:3717208816.1.*
 
 ### § 142
 
@@ -539,6 +568,10 @@ Ustanovenie upravuje súdne vylúčenie spoločníka ako sankčný nástroj voč
 Ustanovenie upravuje majetkové vysporiadanie spoločníka, ktorého účasť v spoločnosti zanikla zrušením súdom alebo vylúčením, prostredníctvom nároku na vyrovnací podiel. Odsek 1 odkazuje na § 61 ods. 2 a 3, ktoré upravujú všeobecné pravidlá výpočtu a splatnosti vyrovnacieho podielu, pričom rovnaké právo priznáva aj dedičovi alebo právnemu nástupcovi spoločníka v prípadoch, keď naň neprešiel samotný obchodný podiel (napríklad ak spoločenská zmluva neumožňuje dedenie obchodného podielu podľa § 116). Odsek 2 stanovuje dispozitívne pravidlo výpočtu vyrovnacieho podielu podľa pomeru splateného vkladu zanikajúceho spoločníka k súhrnu splatených vkladov všetkých spoločníkov, čo zodpovedá logike rozdeľovania zisku podľa § 123 ods. 1 a odráža zásadu, že majetkové nároky spoločníka sú primárne odvodené od rozsahu jeho skutočného (splateného) majetkového vkladu do spoločnosti.
 
 Nasledujúcimi ustanoveniami sa otvára Oddiel 5 upravujúci zrušenie a likvidáciu spoločnosti s ručením obmedzeným.
+
+**Vyrovnanie pri neprechode obchodného podielu.** Dôvodom, pre ktorý podiel neprešiel na dedičku, bola v tejto veci osobitná požiadavka zákona o advokácii. V bodoch 14 až 18 najvyšší súd spojil neprechod podielu s právom na vyplatenie vyrovnacieho podielu voči spoločnosti. Jeho výšku neurčil.
+
+*Najvyšší súd SR, uznesenie zo dňa 31. 1. 2019, [2CdoGp/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=132584), ECLI:SK:NSSR:2019:5316206001.1.*
 
 ### § 151
 
@@ -647,6 +680,14 @@ Ustanovenie upravuje pojem a základný obsah akcie ako cenného papiera steles�
 > (11) Ak stanovy podmienia prevoditeľnosť akcií na meno súhlasom spoločnosti, vyžaduje sa súhlas spoločnosti aj na zriadenie záložného práva k týmto akciám, inak záložné právo nevznikne; na udelenie a oznámenie súhlasu spoločnosti platí odsek 9 primerane. Ak podľa stanov sa na prevod akcií na meno vyžaduje splnenie inej podmienky, vyžaduje sa splnenie tejto podmienky aj na vznik záložného práva. Na prevod založených akcií na meno pri výkone záložného práva sa súhlas spoločnosti, prípadne splnenie inej podmienky, nevyžaduje.
 
 Ustanovenie podrobne upravuje formu akcie (na meno alebo na doručiteľa), jej prevod a evidenciu akcionárov, čo predstavuje jednu z najkomplexnejších úprav v rámci právnej úpravy akciovej spoločnosti. Odsek 1 pripúšťa vydanie akcie na meno alebo na doručiteľa s možnosťou stanoviť právo na vzájomnú výmenu, odsek 2 obmedzuje akciu na doručiteľa výlučne na zaknihovanú podobu (z dôvodu transparentnosti a boja proti anonymnému vlastníctvu spoločností, keďže listinná akcia na doručiteľa by umožňovala prevod bez akejkoľvek evidencie), zatiaľ čo akcia na meno môže byť listinná alebo zaknihovaná. Odsek 3 odkazuje na osobitný zákon (zákon o cenných papieroch) pre prevod zaknihovaných akcií, ktorý sa uskutočňuje prostredníctvom zápisu na účte majiteľa v evidencii cenných papierov. Odsek 4 upravuje tradičný spôsob prevodu listinnej akcie na meno rubopisom (indosamentom) a odovzdaním, s primeraným použitím zmenkovoprávnej úpravy rubopisu, čo odráža historickú podobnosť medzi akciou na meno a zmenkou ako listinami na rad. Odsek 5 pripúšťa spoluvlastníctvo akcie na meno viacerými osobami s možnosťou výkonu práv ktoroukoľvek z nich. Odseky 6 až 8 upravujú vedenie zoznamu akcionárov pri akciách na meno, ktorý je na rozdiel od zoznamu spoločníkov podľa § 118 neverejný, pričom práva spojené s akciou na meno môže voči spoločnosti vykonávať len osoba zapísaná v tomto zozname – ide teda o tzv. relatívnu (registráciou podmienenú) legitimáciu akcionára voči spoločnosti, ktorá sa neuplatní tam, kde zoznam akcionárov nahrádza evidencia zaknihovaných cenných papierov. Odsek 9 rieši obmedzenie (nie však úplné vylúčenie) prevoditeľnosti akcií na meno súhlasom spoločnosti, pričom kladie prísne požiadavky na transparentnosť tohto súhlasového mechanizmu (povinnosť určiť dôvody odmietnutia a lehotu na rozhodnutie, fikcia udelenia súhlasu pri nečinnosti, právo na odkúpenie akcie pri neudelení súhlasu) a súčasne vylučuje akékoľvek obmedzenie prevoditeľnosti akcií prijatých na regulovanom trhu, keďže by to odporovalo princípu voľnej obchodovateľnosti verejne obchodovaných cenných papierov. Odsek 10 stanovuje pravidlá určenia primeranej ceny akcie pri jej povinnom odkúpení, odvodenej buď od účtovnej hodnoty čistého obchodného imania, alebo od trhového kurzu pri obchodovaných akciách. Odsek 11 napokon rozširuje súhlasový mechanizmus prevoditeľnosti aj na zriadenie záložného práva k akciám na meno, obdobne ako to platí pre obchodný podiel podľa § 117a ods. 3.
+
+**Preukázanie práv na mimoriadnom valnom zhromaždení.** Pri posudzovaní trestnej zodpovednosti za následné vystupovanie v mene spoločnosti Najvyšší súd vychádzal z dobového odseku 6. Pri akciách na meno kládol dôraz na zápis v zozname akcionárov a výpis predložený pri prezentácii. Otázku, kto vtedy preukázal oprávnenie vykonávať práva voči spoločnosti, odlíšil od prebiehajúcich civilných sporov o vlastníctvo akcií.
+
+*NS SR, uznesenie zo dňa 9. 1. 2019, [3To/11/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133150), ECLI:SK:NSSR:2019:9512100097.3.*
+
+**Prevod voči spoločnosti a osud hromadnej akcie.** Obhajoba spochybnila stav pri hlasovaní aj poukazom na čas skartácie hromadnej akcie. Súd pri posúdení účinkov prevodu voči spoločnosti vychádzal z vtedajšieho odseku 7. Za podstatný pre výkon práv považoval stav zápisu v zozname akcionárov a vedomosť obžalovaného o ňom v čase stretnutia.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 2. 2015, [2T/23/2012](https://obcan.justice.sk/content/public/item/b2bbc902-45d9-4683-9e07-3ab46d83bdda), ECLI:SK:SSPK:2015:9512100097.2.*
 
 ### § 156a
 

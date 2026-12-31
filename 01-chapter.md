@@ -53,7 +53,7 @@ Toto ustanovenie chráni istotu obchodného styku a tretie osoby, ktoré vstupuj
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [3To/9/2018](https://www.nsud.sk/data/att/d3d/520655.333ead.pdf) — 18. 9. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3To-9-2018.md)
+- *NS SR* [3To/9/2018](https://www.nsud.sk/data/att/d3d/520655.333ead.pdf) — 18. 9. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3To-9-2018.md)
   > „Uzavretím Zmluvy o NFP sa totiž deklaroval stav, že obžalovaný je žiadateľom, ktorý splnil všetky podmienky pre vznik nároku na nenávratný finančný príspevok, pričom a to je určujúce, že samotný žiadateľ sa nemôže „vyviňovať“ z následného nedostatku zisteného kontrolnou činnosťou v oblasti živnostenského oprávnenia, pretože bol plnohodnotným podnikateľom podľa § 2 ods. 2 písm. b) Obchodného zákonníka … pričom odvolací súd v tomto smere poukazuje na ustanovenie § 3 ods. 1 Obchodného zákonníka, podľa ktorého platnosť právneho úkonu nie je dotknutá tým, že určitá osoba nemá oprávnenie na podnikanie, t. j. Zmluva o NFP je platná a účastníci zmluvy ňou boli viazaní a boli povinní ju dodržiavať … a osoba, ktorá bez oprávnenia na podnikanie vykonáva túto činnosť a osoby, ktoré túto činnosť vykonávajú v jej mene a na jej účet totiž podľa § 3 ods. 2 Obchodného zákonníka zodpovedajú za škodu, ktorú tým spôsobili.“
   >
   > „Z uvedeného explicitne vyplýva zodpovednosť (sankcia) uplatňovaná aj podľa právnych noriem verejného práva vrátane trestného práva.“
@@ -137,6 +137,10 @@ Ustanovenie definuje dva súvisiace, ale odlišné pojmy, organizačnú zložku 
   > „Pobočka zahraničnej banky však nie je odštepným závodom, ale iným organizačným útvarom (organizačnou zložkou) podľa zákona o bankách“
   *Poznámka:* Rozhodnutie vychádza zo znenia § 7 ods. 1 účinného do 30. 9. 2020, ktoré rozlišovalo odštepný závod a iný organizačný útvar; súčasné znenie pojem odštepný závod nepoužíva a dodatok vyžaduje pri každej organizačnej zložke podniku.
 
+**Kto bol poškodený.** Okresný súd pri posudzovaní súhlasu s trestným stíhaním odlíšil odštepný závod od spoločnosti, ktorá ho zriadila. Zápisu závodu do obchodného registra nepriznal účinok vzniku samostatnej právnickej osoby. Poškodenou preto bola spoločnosť.
+
+*Okresný súd Banská Bystrica, uznesenie zo dňa 23. 1. 2019, [4T/64/2018](https://obcan.justice.sk/content/public/item/96d3f08c-52ef-49ce-9929-0cbee28215e1), ECLI:SK:OSBB:2019:6118010824.2.*
+
 ### § 8
 
 **Doslovné znenie:**
@@ -144,6 +148,10 @@ Ustanovenie definuje dva súvisiace, ale odlišné pojmy, organizačnú zložku 
 > Obchodným menom sa rozumie názov, pod ktorým podnikateľ vykonáva právne úkony pri svojej podnikateľskej činnosti.
 
 Paragrafom 8 začína Diel III venovaný obchodnému menu, ktoré je jedným z nehmotných statkov patriacich k podniku a súčasne identifikačným prostriedkom podnikateľa v právnom styku. Legálna definícia je zámerne stručná a funkčná, obchodné meno je názov, pod ktorým podnikateľ vystupuje pri právnych úkonoch súvisiacich s jeho podnikaním, čo ho odlišuje jednak od občianskeho mena fyzickej osoby použitého mimo podnikateľského kontextu, jednak od ochrannej známky, ktorá chráni označenie tovarov a služieb, nie samotného podnikateľa. Obchodné meno plní súčasne identifikačnú, rozlišovaciu a v širšom zmysle aj propagačnú funkciu, keďže dobré meno spojené s určitým obchodným menom môže predstavovať samostatnú majetkovú hodnotu chránenú pred nekalosúťažným konaním, ako je parazitovanie na povesti podľa neskorších ustanovení zákona. Podrobnejšiu úpravu spôsobu tvorby, zápisu a ochrany obchodného mena prinášajú nasledujúce paragrafy tohto dielu.
+
+**Obchodné meno pri označovaní predajne.** Krajský súd v tomto spore zahrnul do používania obchodného mena aj označovanie predajní, výrobkov, reklamy a internetovej stránky. Pri posúdení požadovaného zákazu prihliadol aj na konkrétne odlišnosti medzi použitými označeniami a ochrannou známkou (body 24 až 28).
+
+*Krajský súd v Košiciach, rozsudok zo dňa 29. 12. 2016, [4Cob/144/2016](https://obcan.justice.sk/content/public/item/21480802-5ab7-41cc-8cea-909434b2c40c), ECLI:SK:KSKE:2016:7115208891.2.*
 
 ### § 9
 
@@ -158,6 +166,10 @@ Paragrafom 8 začína Diel III venovaný obchodnému menu, ktoré je jedným z n
 > (4) Podnikateľ je povinný uvádzať obchodné meno spolu s dodatkom označujúcim jeho súčasný právny stav, najmä s dodatkom „v likvidácii“, „v konkurze“ alebo „v reštrukturalizácii“.
 
 Toto ustanovenie konkretizuje všeobecnú definíciu z § 8 pre jednotlivé kategórie podnikateľov. U fyzickej osoby je základom obchodného mena jej občianske meno a priezvisko, ktoré však môže byť doplnené fantazijným alebo opisným dodatkom odlišujúcim danú osobu od inej fyzickej osoby s rovnakým menom alebo bližšie špecifikujúcim predmet podnikania, čo má praktický význam najmä u živnostníkov podnikajúcich pod rovnakým priezviskom v tom istom mieste. Obchodné meno obchodných spoločností a družstva je naproti tomu úplne voľne zvolené, musí však byť zapísané v obchodnom registri a povinne obsahovať dodatok označujúci právnu formu, napríklad spoločnosť s ručením obmedzeným alebo akciová spoločnosť, ktorý informuje tretie osoby o rozsahu ručenia a vnútornej štruktúre subjektu. Odsek 3 rieši špecifickú situáciu právnických osôb, ktoré sa do obchodného registra nezapisujú, u ktorých je obchodným menom názov použitý pri ich zriadení, napríklad podľa zriaďovacej listiny alebo osobitného zákona. Odsek 4 ukladá dôležitú informačnú povinnosť uvádzať pri obchodnom mene aktuálny právny stav podnikateľa, teda likvidáciu, konkurz alebo reštrukturalizáciu, čím chráni obchodných partnerov pred uzavieraním zmlúv s podnikateľom bez informácie o jeho zhoršenej majetkovej alebo právnej situácii.
+
+**Zákaz používania a zmena zapísaného mena.** Pri skúmaní žalobného návrhu okresný súd odlíšil požadovaný zákaz používania označenia zodpovedajúceho zapísanému menu od prípadnej povinnosti meno zmeniť. Možnosť zmeny uviedol len podmienečne v súvislosti s ochranou známky. Zmenu mena neuložil.
+
+*Okresný súd Košice I, rozsudok zo dňa 8. 2. 2016, [31CbPv/1/2015](https://obcan.justice.sk/content/public/item/185b9339-5503-4a1e-b63e-c059a848e7b0), ECLI:SK:OSKE1:2016:7115208891.1.*
 
 ### § 10
 
@@ -242,6 +254,10 @@ Paragrafom 13 začína Diel IV upravujúci konanie podnikateľa, teda otázku, k
 - *NS SR* [5Obdo/57/2019](https://obcan.justice.sk/content/public/item/8b22924c-022c-4309-bdab-19f37d8466db) — 22. 10. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Obdo-57-2019.md)
   > „Dovolací súd zastáva názor, že ustanovenie § 20 ods. 1 OZ predstavuje všeobecné vymedzenie subjektov, prostredníctvom ktorých robí právnická osoba právne úkony navonok, keďže právna úprava vychádza z toho, že právny úkon štatutárneho orgánu za právnickú osobu nie je konaním v zastúpení, ale priamym - osobným konaním právnickej osoby. Citované ustanovenie síce uvádza, že právne úkony právnickej osoby vo všetkých veciach robia štatutárne orgány, avšak táto konštrukcia je použitá práve pre vymedzenie univerzálneho oprávnenia konať v mene právnickej osoby a nepredstavuje preto obmedzenie, resp. vylúčenie zastúpenia právnickej osoby. Uvedené potvrdzuje aj systematické zaradenie tejto normy v rámci úpravy postavenia právnických osôb a tiež to, že § 13 ods. 1 ObZ predpokladá konanie právnickej osoby (podnikateľa) priamo štatutárnym orgánom, ale pripúšťa tiež konanie prostredníctvom zástupcu.“
 
+**Rozsah oprávnenia vedúceho.** Podľa okresného súdu funkcia vedúceho odštepného závodu zakladala oprávnenie na úkony týkajúce sa závodu. V prejednávanej veci z nej nevyvodil samostatné oprávnenie splnomocniť advokátku na zastupovanie poškodenej spoločnosti.
+
+*Okresný súd Banská Bystrica, uznesenie zo dňa 23. 1. 2019, [4T/64/2018](https://obcan.justice.sk/content/public/item/96d3f08c-52ef-49ce-9929-0cbee28215e1), ECLI:SK:OSBB:2019:6118010824.2.*
+
 ### § 13a
 
 **Doslovné znenie:**
@@ -291,7 +307,12 @@ Ustanovenie upravuje takzvané zákonné plnomocenstvo poverených zamestnancov 
 - *NS SR* [3Obdo/57/2019](https://www.nsud.sk/data/att/2a8/643262.26125c.pdf) — 27. 11. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-57-2019.md)
   > „Dovolací súd preto uzatvára, že členovia dozornej rady nemajú zákonné oprávnenie uskutočňovať právne úkony s tretími osobami v mene akciovej spoločnosti. Oprávnenie členom dozornej rady zaväzovať vlastnými úkonmi akciovú spoločnosť nevyplýva ani zo znenia ustanovenia § 15 ods. 1 Obchodného zákonníka upravujúceho zákonné zastúpenie podnikateľa, keďže členov dozornej rady nemožno považovať za osoby, ktoré by boli pri prevádzkovaní podniku poverené určitou činnosťou.“
 - *NS SR* [3Obdo/65/2020](https://www.nsud.sk/data/att/546/507414.134813.pdf) — 25. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-65-2020.md)
+  **Zrušené uznesenie.** Ústavný súd SR nálezom II. ÚS 350/2021 z 27. októbra 2022 (výrok 2) zrušil toto uznesenie a vec vrátil najvyššiemu súdu. Podľa bodu 35 mal súd pred odmietnutím odporu vyzvať spoločnosť na doplnenie podpisu druhého spoločne konajúceho konateľa podľa § 129 CSP.
   > „Zákon v určitých prípadoch umožňuje, aby bol dohodnutý aj spôsob, ako budú členovia štatutárneho orgánu navonok vystupovať a svojím konaním zaväzovať právnickú osobu napríklad vymedzením počtu členov, potrebných na urobenie určitého právneho úkonu (napríklad tak, že musia konať vždy aspoň dvaja členovia štatutárneho orgánu). Ak tieto podmienky splnené nie sú a koná člen štatutárneho orgánu samostatne, ešte nemusí ísť o neplatný právny úkon, ak oprávnenie konajúceho člena orgánu konať v mene spoločnosti vyplýva z iných právnych noriem (napr. podľa § 15 alebo 16 Obchodného zákonníka)“
+
+**Dojednanie zmluvy a podpis za podnikateľa.** Súd v bode 5 použil odsek 1 v spojení s § 20 Občianskeho zákonníka a prihliadol na plnomocenstvo osoby podpisujúcej zmluvu v mene dodávateľa. Oprávnenie tejto osoby odlíšil od účasti ďalšieho obchodného partnera na dojednávaní zmluvy.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 2. 7. 2021, [17Csp/231/2017](https://obcan.justice.sk/content/public/item/5bbb5ff8-df84-4ec8-b3db-31b5317c5776), ECLI:SK:OSDS:2021:2217218144.11.*
 
 ### § 16
 
@@ -547,8 +568,20 @@ Paragrafom 44, ktorý otvára Diel II venovaný priamo nekalej súťaži, sa zav
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [1Obo/2/2012](https://obcan.justice.sk/content/public/item/c49c2e86-f4ae-464d-a748-33739b4a7a29) — 22. 5. 2013, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Obo-2-2012.md)
+- *NS SR* [1Obo/2/2012](https://obcan.justice.sk/content/public/item/c49c2e86-f4ae-464d-a748-33739b4a7a29) — 22. 5. 2013, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Obo-2-2012.md)
   > „Krajský súd tak nemal preukázané kumulatívne splnenie všetkých troch podmienok definovaných v ust. § 44 ods. 1 Obchodného zákonníka, ktorých súčasné splnenie je predpokladom pre to, aby určité konanie v hospodárskej súťaži … spĺňalo znaky generálnej klauzuly nekalej súťaže podľa ust. § 44 ods. 1 Obchodného zákonníka.“
+
+**Odlišné okruhy zákazníkov.** Pri samostatnom posúdení nekalej súťaže okresný súd prihliadol na polohu predajní, skoršie podnikanie spoločníka žalovaného aj rozdiely vo vyhotovení a cene šperkov. Na základe týchto okolností nepovažoval tvrdené nekalosúťažné konanie za preukázané.
+
+*Okresný súd Košice I, rozsudok zo dňa 8. 2. 2016, [31CbPv/1/2015](https://obcan.justice.sk/content/public/item/185b9339-5503-4a1e-b63e-c059a848e7b0), ECLI:SK:OSKE1:2016:7115208891.1.*
+
+**Kumulatívne predpoklady pri podobných výrobkoch.** Po porovnaní poštových schránok a reklamných letákov okresný súd nepovažoval za preukázaný rozpor s dobrými mravmi súťaže ani spôsobilosť privodiť žalobcovi ujmu. Preto nevyhovel návrhu na ochranu pred nekalou súťažou.
+
+*Okresný súd Košice I, rozsudok zo dňa 23. 2. 2016, [27Cb/96/2005](https://obcan.justice.sk/content/public/item/8d8bdc53-332d-4e25-b22b-252be4fa3b72), ECLI:SK:OSKE1:2016:7205202147.39.*
+
+**Trvanie ochrany technického riešenia.** Pri požadovanom zákaze výroby schránok krajský súd prihliadol na čas, ktorý mal žalobca na upevnenie postavenia na trhu. Pre ďalšie obdobie už v posudzovanej výrobe nezistil rozpor s dobrými mravmi súťaže. Poukázal aj na riziko časovo neobmedzeného monopolu (bod 34).
+
+*Krajský súd v Košiciach, rozsudok zo dňa 29. 12. 2016, [4Cob/56/2016](https://obcan.justice.sk/content/public/item/2ddf9c6d-61da-4b04-a15a-d1cc7db8c56b), ECLI:SK:KSKE:2016:7205202147.6.*
 
 ### § 45
 
@@ -565,6 +598,14 @@ Paragrafom 44, ktorý otvára Diel II venovaný priamo nekalej súťaži, sa zav
 > c) charakteristických znakoch súťažiteľa reklamy, najmä jeho totožnosti, kvalifikovanosti, jeho chránenom priemyselnom práve, duševnom vlastníctve, ocenení alebo vyznamenaní.
 
 Prvá z osobitných skutkových podstát nekalej súťaže postihuje klamlivú reklamu, ktorá je definovaná veľmi široko, keďže sa vzťahuje na reklamu akéhokoľvek predmetu hospodárskej ponuky, od tovarov a služieb cez nehnuteľnosti až po obchodné meno, ochrannú známku alebo označenie pôvodu výrobkov. Podstatným znakom klamlivosti je spôsobilosť reklamy uviesť do omylu osoby, ktorým je určená, pričom nie je potrebné preukázať skutočné uvedenie do omylu, postačuje objektívna spôsobilosť takýto omyl vyvolať, spolu s ďalším znakom, ktorým je spôsobilosť ovplyvniť ekonomické správanie adresátov reklamy alebo poškodiť iného súťažiteľa či spotrebiteľa. Odsek 2 poskytuje demonštratívny výpočet okolností relevantných pri posudzovaní klamlivosti, ktoré sa sústreďujú do troch okruhov, informácie o samotnom tovare alebo službe vrátane ich vlastností a pôvodu, informácie o cene a podmienkach dodania, a napokon informácie charakterizujúce samotného súťažiteľa, ktorý reklamu zadáva, napríklad jeho kvalifikáciu alebo ocenenia. Tento paragraf má osobitný praktický význam v spojení so zákonom o reklame, s ktorým sa čiastočne prekrýva, avšak civilnoprávna ochrana podľa Obchodného zákonníka poskytuje súťažiteľom a v obmedzenej miere aj spotrebiteľom samostatné súkromnoprávne nároky nezávislé od verejnoprávneho postihu.
+
+**Podobnosť letákov a pravdivosť údajov.** Okresný súd odlíšil takmer zhodný text použitý oboma súťažiteľmi od tvrdeného klamania adresátov. Žalobca v tomto prípade nepreukázal, že informácie na letáku žalovaného nezodpovedali skutočnosti.
+
+*Okresný súd Košice I, rozsudok zo dňa 23. 2. 2016, [27Cb/96/2005](https://obcan.justice.sk/content/public/item/8d8bdc53-332d-4e25-b22b-252be4fa3b72), ECLI:SK:OSKE1:2016:7205202147.39.*
+
+**Čo malo adresáta uviesť do omylu.** Podľa krajského súdu žalobca neuviedol konkrétne okolnosti svedčiace o klamlivosti reklamy. Podobnosť textov letákov sama osebe nevysvetľovala, ako by reklamné údaje mohli uviesť adresátov do omylu a poškodiť žalobcu (body 40 až 42).
+
+*Krajský súd v Košiciach, rozsudok zo dňa 29. 12. 2016, [4Cob/56/2016](https://obcan.justice.sk/content/public/item/2ddf9c6d-61da-4b04-a15a-d1cc7db8c56b), ECLI:SK:KSKE:2016:7205202147.6.*
 
 ### § 46
 
@@ -597,6 +638,14 @@ Ustanovenie upravuje druhú osobitnú skutkovú podstatu nekalej súťaže, klam
 > (2) Vyvolanie nebezpečenstva zámeny okrem prípadov podľa odseku 1 je aj konanie podnikateľa, ktoré spočíva v takej voľbe jeho obchodného mena alebo používania takého označenia podniku, ktoré je objektívne spôsobilé vyvolať u adresátov jeho obchodnej dokumentácie nebezpečenstvo zámeny podnikateľa s verejným registrom alebo inou evidenciou vedenou na základe zákona.
 
 Táto skutková podstata chráni súťažiteľov pred konaniami, ktoré vedú k zámene ich podniku, obchodného mena, osobitných označení alebo výrobkov a výkonov s konkurenciou, čím parazitujú na už vybudovanej identite a rozlišovacej spôsobilosti iného súťažiteľa. Odsek 1 vymenúva tri typové skutkové podstaty, neoprávnené použitie už používaného obchodného mena alebo osobitného označenia podniku, použitie osobitných označení, ktoré sa v zákazníckych kruhoch spájajú s konkrétnym podnikom, napríklad typická úprava obalov alebo reklamných materiálov, a napodobenie cudzích výrobkov alebo ich obalov, pri ktorom zákon pripúšťa výnimku pre prvky funkčne, technicky alebo esteticky nevyhnutné, ak napodobňovateľ urobil všetky rozumne požadovateľné opatrenia na vylúčenie alebo aspoň podstatné obmedzenie zámeny. Spoločným menovateľom všetkých troch skutkových podstát je požiadavka, aby dané konanie bolo spôsobilé vyvolať nebezpečenstvo zámeny, pričom postačuje samotná spôsobilosť, nie je potrebný dôkaz o skutočnej zámene u konkrétneho zákazníka. Odsek 2 dopĺňa osobitný prípad zámeny, ktorý sa netýka vzťahu medzi dvoma súťažiteľmi navzájom, ale zámeny podnikateľa s orgánom verejnej moci alebo verejným registrom, čo nadväzuje na obdobný zákaz zameniteľnosti obchodného mena s verejnými registrami už upravený v § 10 ods. 1.
+
+**Rozdiely vo vonkajšej úprave.** Pri druhom variante poštovej schránky okresný súd hodnotil umiestnenie elektrického vrátnika a kódovacieho zámku aj tlačidiel pri menovkách. Vysvetlil, ako tieto prvky menili vzhľad výrobku. Pri hodnotení podobnosti prihliadol aj na obmedzenia vyplývajúce z účelu schránok.
+
+*Okresný súd Košice I, rozsudok zo dňa 23. 2. 2016, [27Cb/96/2005](https://obcan.justice.sk/content/public/item/8d8bdc53-332d-4e25-b22b-252be4fa3b72), ECLI:SK:OSKE1:2016:7205202147.39.*
+
+**Zápis dizajnu a nebezpečenstvo zámeny.** Krajský súd rozlíšil porovnanie zapísaných dizajnov od posúdenia konkrétnych výrobkov z hľadiska nekalej súťaže. Pri znakoch uvedených v žalobnom návrhu skúmal aj to, nakoľko spôsob vkladania a vyberania zásielok či uzamykanie vyplývali z funkcie schránky (body 35 až 39).
+
+*Krajský súd v Košiciach, rozsudok zo dňa 29. 12. 2016, [4Cob/56/2016](https://obcan.justice.sk/content/public/item/2ddf9c6d-61da-4b04-a15a-d1cc7db8c56b), ECLI:SK:KSKE:2016:7205202147.6.*
 
 ### § 48
 
@@ -679,6 +728,10 @@ Posledná osobitná skutková podstata nekalej súťaže reaguje na situácie, k
 > Osoby, ktorých práva boli nekalou súťažou porušené alebo ohrozené, môžu sa proti rušiteľovi domáhať, aby sa tohto konania zdržal a odstránil závadný stav. Ďalej môžu požadovať primerané zadosťučinenie, ktoré sa môže poskytnúť aj v peniazoch, náhradu škody a vydanie bezdôvodného obohatenia.
 
 Paragrafom 53 sa otvára Diel III upravujúci právne prostriedky ochrany proti nekalej súťaži, konkrétne jeho Oddiel 1 so všeobecnými ustanoveniami, a zakotvuje sa základný katalóg nárokov dostupných osobám poškodeným alebo ohrozeným akoukoľvek formou nekalej súťaže podľa § 44 až § 52. Katalóg nárokov je koncipovaný obdobne ako pri ochrane obchodného mena podľa § 12, zahŕňa zdržovací nárok smerujúci k zastaveniu pokračujúceho protiprávneho konania, odstraňovací nárok smerujúci k náprave už existujúceho závadného stavu, nárok na primerané zadosťučinenie, ktoré môže mať aj peňažnú formu a slúži najmä na kompenzáciu nemajetkovej ujmy, napríklad poškodenia dobrej povesti, ďalej klasický nárok na náhradu škody podľa všeobecných pravidiel zodpovednosti za škodu a napokon nárok na vydanie bezdôvodného obohatenia, ktoré rušiteľ získal na úkor poškodeného. Okruh aktívne legitimovaných osôb je vymedzený široko ako osoby, ktorých práva boli nekalou súťažou porušené alebo len ohrozené, čo umožňuje preventívnu žalobu skôr, než dôjde k reálnemu vzniku škody alebo inej ujmy.
+
+**Oprávnenie žalovať a dôkaz nemajetkovej ujmy.** Krajský súd uznal oprávnenie žalobcu domáhať sa ochrany proti nekalej súťaži aj pri využívaní vzorov na základe licencie. Pri peňažnom zadosťučinení však chýbali konkrétne skutočnosti dokladajúce tvrdené poškodenie prestíže a dobrej povesti (body 25 až 27 a 43 až 46).
+
+*Krajský súd v Košiciach, rozsudok zo dňa 29. 12. 2016, [4Cob/56/2016](https://obcan.justice.sk/content/public/item/2ddf9c6d-61da-4b04-a15a-d1cc7db8c56b), ECLI:SK:KSKE:2016:7205202147.6.*
 
 ### § 54
 

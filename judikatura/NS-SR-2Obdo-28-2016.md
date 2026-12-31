@@ -6,7 +6,7 @@
 | Spisová značka | 2Obdo/28/2016 |
 | ECLI | ECLI:SK:NSSR:2017:5113207737.1 |
 | Dátum rozhodnutia | 20. 4. 2017 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [obcan.justice.sk](https://obcan.justice.sk/content/public/item/a742fb0c-3b0a-4cfc-9d44-59842d9ec7f4) |
 
 ## Citované pasáže z odôvodnenia (doslovne z miestneho zdroja)

@@ -6,7 +6,7 @@
 | Spisová značka | 2Obdo/40/2017 |
 | ECLI | ECLI:SK:NSSR:2019:1211225996.1 |
 | Dátum rozhodnutia | 21. 3. 2019 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [obcan.justice.sk](https://obcan.justice.sk/content/public/item/a72f19a5-e978-443c-b1c2-c810fb68e03b) |
 
 ## Citované pasáže z odôvodnenia (doslovne z miestneho zdroja)

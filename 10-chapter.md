@@ -18,6 +18,10 @@ Ustanovenie § 263 je kľúčovým vyjadrením zmluvnej voľnosti, ktorá ovlád
   > „Ide o ustanovenia § 266 až 268, ktoré sú v zmysle § 263 ods. 1 Obchodného zákonníka ustanoveniami kogentnými, od ktorých sa nemožno odchýliť a ktoré riešia otázku výkladu prejavu vôle konajúcich osôb, pričom sa za rozhodujúci pokladá ich úmysel.“
   *Poznámka:* Najvyšší súd tu preberá záver svojho skoršieho rozhodnutia sp. zn. 5Cdo/164/2012.
 
+**Kogentná úprava ručenia a spotrebiteľský úver.** Krajský súd rozlíšil vzťah poskytovateľa úveru a spotrebiteľky od práv ručiteľa po zaplatení dlhu. Pri druhom vzťahu vychádzal zo zaradenia § 308 medzi kogentné ustanovenia. Záver o nadobudnutí práv veriteľa potom oddelil od hodnotenia výkonu týchto práv (body 16 až 18).
+
+*Krajský súd v Prešove, rozsudok zo dňa 14. 6. 2017, [4Cob/62/2016](https://obcan.justice.sk/content/public/item/bb0d0de6-faf7-4821-adbb-9d018590c12e), ECLI:SK:KSPO:2017:8107227526.6.*
+
 ### § 264
 
 **Doslovné znenie:**
@@ -41,10 +45,18 @@ Niektoré ustanovenia o právnych úkonoch
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2Obdo/28/2016](https://obcan.justice.sk/content/public/item/a742fb0c-3b0a-4cfc-9d44-59842d9ec7f4) — 20. 4. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-28-2016.md)
+- *NS SR* [2Obdo/28/2016](https://obcan.justice.sk/content/public/item/a742fb0c-3b0a-4cfc-9d44-59842d9ec7f4) — 20. 4. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-28-2016.md)
   > „Dovolací súd odkazuje na rozhodnutie Najvyššieho súdu Slovenskej republiky sp. zn. 4Obo/216/96, v ktorom sa vyslovil názor, že hoci pre určenie úrokov z omeškania v obchodných záväzkových vzťahoch platí zmluvná voľnosť, neznamená to, že by bola úplne neobmedzená. Úrok z omeškania má vo svojej podstate zabezpečovaciu funkciu a je akousi paušalizovanou náhradou a má veriteľovi zabezpečiť primeranú satisfakciu za nesplnenie dohodnutých povinností zo strany dlžníka. Táto satisfakcia však nemôže veriteľovi priniesť bezdôvodné zvýhodnenie, preto priznanie dohodnutého úroku v neobmedzenej výške, by mohlo druhej strane zakladať vznik bezdôvodného obohatenia v záujme predídenia ktorému je súd povinný neposkytnúť ochranu ust. § 265 Obchodného zákonníka.“
   >
   > „Napokon aj z rozhodnutia Najvyššieho súdu Slovenskej republiky ako dovolacieho súdu sp. zn. 6MObdo/5/2009 vyplýva, že ak výška dohodnutých úrokov podstatnou mierou prevyšuje hornú hranicu úrokovej sadzby, ktorú poskytovali banky v čase dohody účastníkov a nevyžadovali si to okolnosti súvisiace so záväzkom povinnej strany, resp. hroziace dôsledky nesplnenia záväzku, potom by takáto dohoda bola v rozpore so zásadami poctivého obchodného styku a právu z takejto dohody nemožno priznať ochranu.“
+
+**Ručiteľ s prístupom k úverovým prostriedkom.** Okresný súd rozlíšil splácanie úveru a ďalší osud peňazí po ich výbere. Žalobca nepreukázal, že ich odovzdal dlžníčke. Súd odmietol poskytnúť ochranu výkonu práva, pri ktorom by ručiteľ peniaze použil pre seba a po ich vrátení veriteľovi rovnakú sumu žiadal od dlžníčky.
+
+*Okresný súd Prešov, rozsudok zo dňa 15. 2. 2013, [18Cb/161/2008](https://obcan.justice.sk/content/public/item/c3741e5a-e6cb-4b7a-8e9c-467803038160), ECLI:SK:OSPO:2013:8107227526.15.*
+
+**Nadobudnutie práva a jeho výkon.** Krajský súd uznal, že ručiteľ zaplatil veriteľovi. Ochranu jeho nároku proti dlžníčke však väčšina senátu odmietla. Podľa jej hodnotenia dôkazov ručiteľ sám vybavil úver a prostriedky spotreboval bez súhlasu dlžníčky. Súd osobitne posudzoval poctivý obchodný styk a dobré mravy, ktorých obsah nepovažoval za totožný (body 16 až 21).
+
+*Krajský súd v Prešove, rozsudok zo dňa 14. 6. 2017, [4Cob/62/2016](https://obcan.justice.sk/content/public/item/bb0d0de6-faf7-4821-adbb-9d018590c12e), ECLI:SK:KSPO:2017:8107227526.6.*
 
 ### § 266
 
@@ -70,6 +82,32 @@ Ustanovenie predstavuje komplexnú výkladovú úpravu právnych úkonov v obcho
   > „Najvyšší súd vo všeobecnosti pripomína, že výklad prejavu vôle podľa interpretačných pravidiel obsiahnutých v § 266 Obchodného zákonníka je potrebný len v prípade, ak prejav vôle konajúcej osoby nie je celkom zrozumiteľný alebo určitý (4Obdo/73/2021).“
   >
   > „K tejto interpretácii by bolo dôvodné pristúpiť výlučne za predpokladu, že by súdy pripustili, že význam dotknutých právnych úkonov je aspoň do istej miery nejasný, resp. neurčitý.“
+
+#### Judikatúra k § 266 ods. 1 až 4
+
+**Ako zistiť obsah ústnej dohody o diele.** Podľa odseku 1 je rozhodujúci úmysel konajúceho, ak ho adresát poznal alebo musel poznať. Ak sa takto význam prejavu nedá určiť, podľa odseku 2 súd skúma, aký význam by mu spravidla prikladala osoba v postavení adresáta a ako sa použité výrazy chápu v obchodnom styku. Okolnosti uvedené v odseku 3 vstupujú do oboch krokov. V spore o cenu prác preto záleží aj na tom, ako strany rokovali, akú prax si zaviedli a ako sa správali pred vykonaním prác a po ňom. Následné správanie pomáha zistiť pôvodný obsah dohody. Jej platnosť súd posudzuje podľa okolností v čase uzavretia.
+
+V spore o ústnu zmluvu o dielo Najvyšší súd SR preskúmal, či súdy použili správne výkladové pravidlá. Dôkazy sám nanovo nehodnotil. Odvolaciemu súdu uložil preskúmať, či strany platne uzavreli ústnu zmluvu, a v kladnom prípade aj to, ako dohodli alebo určili cenu. Ak sa chcel odchýliť od záveru súdu prvej inštancie o uzavretí zmluvy, mal zopakovať dokazovanie. Ak sa zmluvný nárok nepreukáže, odvolací súd má opätovne posúdiť nárok z bezdôvodného obohatenia. Dovolací súd zrušil výroky I a II napadnutého rozsudku aj z procesných dôvodov a vec v tomto rozsahu vrátil na ďalšie konanie. Dovolanie proti výroku III odmietol.
+
+*Najvyšší súd Slovenskej republiky, uznesenie z 22. 8. 2024, sp. zn. 4Obdo/11/2023, [ECLI:SK:NSSR:2024:4407209639.1](https://obcan.justice.sk/content/public/item/6e4f09f9-c428-45dd-b361-bcc73e65b1d6), výroky I a II, body 42, 46 až 58 a 61 až 64.*
+
+**Pochybnosti o časovom dosahu zmeny ceny.** Dodatok uvádzal zvýšenie ceny štvrťročne a súčasne vyčíslil cenu za posledný štvrťrok 2006. Sporné bolo, či sa zvýšenie vzťahuje aj na ďalšie štvrťroky. Odvolací súd sa obmedzil na formuláciu dodatku. Nevysvetlil dostatočne, prečo neprihliadol na výpovede o úmysle strán ani na listiny o zápočte a pohybe na účte, ktorými žalobca chcel preukázať prijatie zvýšenej ceny aj po roku 2006. Opomenul aj odsek 4, podľa ktorého sa pri pochybnostiach viacvýznamový výraz vykladá na ťarchu strany, ktorá ho použila ako prvá. Najvyšší súd SR vytkol tak nesprávne právne posúdenie, ako aj rozpornosť odôvodnenia. Rozsudok zrušil a vec vrátil na ďalšie konanie. Otázku, za ktoré štvrťroky zvýšená cena patrila, sám definitívne nevyriešil.
+
+*Najvyšší súd Slovenskej republiky, uznesenie z 31. 10. 2017, sp. zn. 4Obdo/56/2016, [ECLI:SK:NSSR:2017:3710203304.1](https://www.nsud.sk/ws/opendata.php?getDecision&id=142874), body 25 až 26, 29 až 37 a 41 až 44.*
+
+**Určitosť postupovaných pohľadávok pri nepreukázanej prílohe.** Ústavný súd SR odmietol založiť záver o neurčitosti predmetu postúpenia výlučne na tom, že sa nepreukázala existencia prílohy so zoznamom pohľadávok. Zmluva označovala súpisové zložky majetku úpadcu 1 až 13, súhrnnú nominálnu hodnotu pohľadávok aj ich dlžníkov. Označenie zodpovedalo skorším zverejneniam správcu v Obchodnom vestníku. Súd mal podľa odseku 3 zohľadniť aj tieto listiny, postupníkovi známy úmysel správcu a následné správanie strán. Rozhodujúce bolo, či sa postupované pohľadávky dali odlíšiť od ostatných pohľadávok postupcu.
+
+Ak pochybnosť možno odstrániť výkladom podľa § 35 ods. 1 a 2 Občianskeho zákonníka a § 266 ods. 1 až 3 Obchodného zákonníka, všeobecný súd má uprednostniť výklad zachovávajúci platnosť právneho úkonu. Pri závere o neplatnosti musí vysvetliť jeho právny základ a uviesť skutkové zistenia, ktoré ho odôvodňujú. Ústavný súd SR v tejto veci vyslovil porušenie práva na súdnu ochranu, práva na spravodlivé súdne konanie aj majetkových práv, rozsudok krajského súdu zrušil a vec mu vrátil.
+
+*Ústavný súd Slovenskej republiky, nález z 1. 4. 2015, č. k. I. ÚS 640/2014-34, [ECLI:SK:USSR:2015:1.US.640.2014.1](https://www.ustavnysud.sk/docDownload/7c351f23-ceca-4b37-b62d-b738db84659a), výroky 1 až 3, body 24 až 32 a 34 až 37.*
+
+**Hranica výkladu pri postúpení záručných práv.** V ďalšej veci Najvyšší súd SR výslovne nadviazal na uvedený nález. Rozlíšil zrozumiteľnosť výrazu „všetky záručné práva“ medzi postupcom a postupníkom od možnosti určiť, ktoré budúce pohľadávky voči zhotoviteľovi mali prejsť na postupníka. Zmluva o dielo viazala písomnú reklamáciu na objednávateľa. Ten v čase postúpenia vady nereklamoval. Reklamáciu podal až postupník a zhotoviteľ sa na zmene dohodnutého postupu nepodieľal.
+
+Reklamácia bola za týchto okolností podmienkou vzniku prípadnej pohľadávky voči zhotoviteľovi. Samotné postúpenie pohľadávky podľa § 524 Občianskeho zákonníka nepreviedlo na postupníka právo a povinnosť objednávateľa takto reklamovať vady. Výklad preto neodstránil nedostatok určitosti postúpenia podľa § 37 ods. 1 Občianskeho zákonníka. Najvyšší súd SR dovolanie zamietol. Pre zamietnutie žaloby bol samostatne postačujúci aj ďalší dôvod. Žalobca nepreukázal, že náklady na odstránenie vád treťou osobou skutočne uhradil.
+
+Pri porovnaní s nálezom I. ÚS 640/2014 má význam rozdiel medzi preukázaním totožnosti pohľadávok podľa existujúceho súpisu a chýbajúcimi reklamáciami, od ktorých v tomto prípade závisela identifikácia budúcich pohľadávok.
+
+*Najvyšší súd Slovenskej republiky, rozsudok z 28. 5. 2024, sp. zn. 5Obdo/18/2023, [ECLI:SK:NSSR:2024:7113222053.4](https://obcan.justice.sk/content/public/item/9b8ca7c2-ccc5-40a7-ad02-42304805186f), body 71 až 73, 78 až 79, 82 až 83, 86 až 87 a 91.*
 
 ### § 267
 
@@ -97,6 +135,14 @@ Niektoré ustanovenia o uzavieraní zmluvy
 Oddiel 1
 Rokovanie o uzavretí zmluvy
 
+**Ako súd zistil vedomosť kupujúceho.** Kupujúci poznal schválený predmet a cenu, čo potvrdil výpoveďou. Sama zmluva odkazovala na uznesenie zastupiteľstva. Z rozdielu medzi schválenou výmerou a výmerou v zmluve v spojení s týmito zisteniami súd vyvodil, že kupujúci o dôvode neplatnosti vedel už pri podpise (bod 32).
+
+*Okresný súd Liptovský Mikuláš, rozsudok zo dňa 23. 2. 2017, [9Cb/249/2011](https://obcan.justice.sk/content/public/item/8ea7b121-097a-4824-ab66-df9f87f1ae5e), ECLI:SK:OSLM:2017:5611211360.19.*
+
+**Podiel oboch strán na neplatnosti.** Primátor uzavrel zmluvu mimo rozsahu uznesenia. Aj kupujúci poznal uznesenie a napriek tomu podpísal zmluvu len na časť plochy. Krajský súd prihliadol aj na vzájomnú komunikáciu strán a vylúčil, že by kupujúci o dôvode neplatnosti nevedel (bod 44).
+
+*Krajský súd v Žiline, rozsudok zo dňa 28. 2. 2018, [13Cob/140/2017](https://obcan.justice.sk/content/public/item/9d8b5ca8-1602-4ff3-b0f4-0a9ce922073f), ECLI:SK:KSZA:2018:5611211360.6.*
+
 ### § 269
 
 **Doslovné znenie:**
@@ -115,6 +161,14 @@ Ustanovenie definuje kritériá, podľa ktorých sa zmluva kvalifikuje ako niekt
   > „Vzhľadom na vyššie uvedené dovolací súd konštatuje, že priamo zo zákona o podpore vyplýva povinnosť pre poskytovateľa a prijímateľa uzatvoriť zmluvu o poskytnutí NFP podľa ust. § 269 ods. 2 Obchodného zákonníka.“
   >
   > „Zmluva o poskytnutí NFP preto predstavuje inominátnu zmluvu. To znamená, že sa nejedná o zmluvu, ktorú by bolo možné subsumovať pod niektorý zo zmluvných typov podľa jej podstatných náležitostí, ktorá skutočnosť však nevylučuje jej platné uzavretie, pokiaľ si účastníci dostatočne určia predmet svojich záväzkov.“
+
+**Zmluva po schválení príspevku.** Pri výklade vtedajšieho § 15 ods. 1 zákona č. 528/2008 Z. z. súd spojil poskytnutie peňazí so zmluvou podľa ods. 2. Po verejnoprávnom rozhodovaní o žiadosti tak vznikol súkromnoprávny vzťah. Medzi nároky spravidla uplatniteľné v civilnom procese zaradil aj vrátenie vyplateného príspevku v súvislosti s odstúpením od zmluvy.
+
+*NS SR, rozsudok zo dňa 13. 4. 2021, [2To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=175656), ECLI:SK:NSSR:2021:9516100170.1.*
+
+**Odplatnosť a rozsah záväzku.** Strany súhlasili, že za prácu patrí odmena. Rozchádzali sa v tom, či mala pokrývať iba účtovníctvo alebo aj ostatné činnosti. Keďže rozsah plnenia a obsah dohody neobjasnili ani svedkovia a listiny, súd v tomto prípade nezistil uzavretie nepomenovanej zmluvy podľa odseku 2.
+
+*Okresný súd Trenčín, rozsudok zo dňa 3. 4. 2013, [36Cb/350/2008](https://obcan.justice.sk/content/public/item/99ffe537-9dcd-41e1-a38e-318814fb73ba), ECLI:SK:OSTN:2013:3108207905.15.*
 
 ### § 270
 
@@ -509,6 +563,10 @@ Ustanovenie rieši tri samostatné otázky týkajúce sa rozsahu a prechodu prá
 
 Ustanovenie zakotvuje kľúčový regresný mechanizmus ručenia – zákonnú cesiu (prechod pohľadávky zo zákona) na ručiteľa, ktorý zabezpečený záväzok voči veriteľovi splnil namiesto dlžníka. Ide o kogentné ustanovenie (§ 263 ods. 1), ktoré ručiteľovi zaručuje, že sa nebude musieť spoliehať len na obohatenie dlžníka alebo na osobitne dojednané zmluvné nároky, ale priamo nadobúda samotné pôvodné právo veriteľa voči dlžníkovi (vrátane jeho prípadného ďalšieho zabezpečenia, napríklad záložného práva, ak existovalo) – tento mechanizmus subrogácie je typický pre väčšinu zabezpečovacích inštitútov a zaručuje, že ručiteľ nie je v horšom postavení, než v akom bol pôvodný veriteľ. Druhá časť ustanovenia dopĺňa túto hmotnoprávnu subrogáciu o praktickú, dôkaznú zložku – ručiteľ má právo požadovať od veriteľa vydanie všetkých dokladov a pomôcok potrebných na uplatnenie takto nadobudnutého nároku voči dlžníkovi (napríklad zmluvnú dokumentáciu, doklady preukazujúce výšku a splatnosť pohľadávky), bez ktorých by nadobudnuté právo mohlo byť v praxi ťažko vymožiteľné.
 
+**Vstup do práv veriteľa ešte nevyriešil spor.** Krajský súd považoval prechod práv po splnení záväzku za následok kogentnej úpravy. Samostatne skúmal, či uplatnenie nadobudnutého práva požíva ochranu podľa § 265. Väčšina senátu ju odmietla vzhľadom na to, kto skutočne spotreboval úverové prostriedky. Jeden člen senátu dospel k opačnému záveru (body 16 až 18 a 23).
+
+*Krajský súd v Prešove, rozsudok zo dňa 14. 6. 2017, [4Cob/62/2016](https://obcan.justice.sk/content/public/item/bb0d0de6-faf7-4821-adbb-9d018590c12e), ECLI:SK:KSPO:2017:8107227526.6.*
+
 ### § 309
 
 **Doslovné znenie:**
@@ -669,6 +727,10 @@ Spôsob plnenia
   > „Právnym dôsledkom uznania záväzku podľa § 323 OBZ je vznik vyvrátiteľnej domnienky, že záväzok v čase jeho uznania existoval a začatie plynutia novej štvorročnej premlčacej doby. Z právnej úpravy uznania záväzku obsiahnutej v § 323 OBZ nevyplýva, že by zákon s uznaním záväzku spájal účinky nahradenia pôvodných záväzkov novým záväzkom (privatívna novácia v zmysle § 570 ods. 1 OZ). Uvedené by bolo možné uskutočniť výlučne dohodou zmluvných strán.“
   >
   > „Právna úprava uznania záväzku takýto právny účinok s uznaním záväzku nespája.“
+
+**Obsah listiny a použiteľná úprava.** Listina z 18. júna 2004 výslovne odkazovala na § 323. Ústavný súd pri preskúmaní odôvodnenia upozornil, že predpoklady uznania obchodného záväzku sa čiastočne líšia od občianskoprávnych. Sám s konečnou platnosťou nerozhodol o premlčaní (bod 14).
+
+*Ústavný súd SR, nález zo dňa 11. 9. 2014, [II. ÚS 409/2013](https://www.ustavnysud.sk/docDownload/d1c46d43-1049-4fc6-8847-ba07e8a1a984).*
 
 ### § 324
 

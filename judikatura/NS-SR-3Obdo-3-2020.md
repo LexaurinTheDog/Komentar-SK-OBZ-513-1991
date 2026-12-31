@@ -6,7 +6,8 @@
 | Spisová značka | 3Obdo/3/2020 |
 | ECLI | ECLI:SK:NSSR:2020:7614210711.1 |
 | Dátum rozhodnutia | 27. 5. 2020 |
-| Forma | rozsudok |
+| Forma | uznesenie |
+| Pôvod pasáží | V bode 14.2 Najvyšší súd SR cituje rozsudok Najvyššieho súdu Českej republiky 23Cdo/3945/2016 z 28. marca 2017. Bod 16.1 obsahuje vlastnú úvahu slovenského dovolacieho súdu. |
 | Plný text | [nsud.sk](https://www.nsud.sk/data/att/2f9/512643.676419.pdf) |
 
 ## Citované pasáže z odôvodnenia (doslovne z miestneho zdroja)
