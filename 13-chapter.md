@@ -306,6 +306,10 @@ Mandátna zmluva
 
 Ustanovenie definuje základný typ obchodnoprávnej príkaznej zmluvy – mandátnu zmluvu, ktorou sa mandatár zaväzuje pre mandanta, na jeho účet (teda na jeho hospodárske riziko a v jeho hospodárskom záujme), za odplatu zariadiť určitú obchodnú záležitosť, a to buď uskutočnením právnych úkonov priamo v mene mandanta (teda ako jeho priamy zástupca), alebo uskutočnením inej, neprávnej (faktickej) činnosti smerujúcej k zariadeniu záležitosti. Na rozdiel od príkaznej zmluvy v občianskom práve je mandátna zmluva podľa Obchodného zákonníka koncepčne odplatná – odsek 2 zavádza vyvrátiteľnú domnienku, že ak je zariadenie záležitosti predmetom podnikateľskej činnosti mandatára (teda mandatár vykonáva takéto zariaďovanie záležitostí zárobkovo, profesionálne), odplata sa považuje za dohodnutú aj bez výslovnej dohody strán, čím sa výška odplaty rieši ďalej dispozitívnym pravidlom v § 571. Mandátna zmluva sa v systematike Obchodného zákonníka stáva vzorovým typom pre celú skupinu tzv. príkazných (zariaďovacích) zmlúv, na ktorý sa v mnohých ohľadoch odkazuje, alebo z ktorého sa preberá základná koncepcia aj pri komisionárskej zmluve, zasielateľskej zmluve a ďalších zmluvách upravených v nasledujúcich dieloch tejto hlavy.
 
+**Vklad požadovaný od mandatára.** Súd porovnal obsah dodatku s dohodnutou činnosťou mandatára. Požiadavka zaplatiť vklad 1 000 eur do spoločnosti podľa neho nezodpovedala obstarávaniu obchodných záležitostí pre mandanta. Pri zamietnutí tejto časti žaloby vychádzal z neurčitosti a nezrozumiteľnosti konkrétneho dojednania podľa § 37 Občianskeho zákonníka.
+
+*Okresný súd Trenčín, rozsudok zo dňa 12. 5. 2016, [37Cb/335/2015](https://obcan.justice.sk/content/public/item/c89f3e19-c83e-4430-a1e2-27f216b9a6b9), ECLI:SK:OSTN:2016:3115218020.5.*
+
 ### § 567
 
 **Doslovné znenie:**

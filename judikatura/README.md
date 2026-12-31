@@ -14,7 +14,7 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 80 rozhodnutí,
 | NS SR | [1Obdo/52/2015](NS-SR-1Obdo-52-2015.md) | 20. 9. 2016 | uznesenie | § 68 | [NS-SR-1Obdo-52-2015.md](NS-SR-1Obdo-52-2015.md) |
 | NS SR | [1Obdo/65/2023](NS-SR-1Obdo-65-2023.md) | 26. 2. 2025 | uznesenie | § 242 | [NS-SR-1Obdo-65-2023.md](NS-SR-1Obdo-65-2023.md) |
 | NS SR | [1Obdo/75/2021](NS-SR-1Obdo-75-2021.md) | 27. 9. 2022 | rozsudok | § 183 | [NS-SR-1Obdo-75-2021.md](NS-SR-1Obdo-75-2021.md) |
-| NS SR | [1Obo/2/2012](NS-SR-1Obo-2-2012.md) | 22. 5. 2013 | rozsudok | § 44 | [NS-SR-1Obo-2-2012.md](NS-SR-1Obo-2-2012.md) |
+| NS SR | [1Obo/2/2012](NS-SR-1Obo-2-2012.md) | 22. 5. 2013 | uznesenie | § 44 | [NS-SR-1Obo-2-2012.md](NS-SR-1Obo-2-2012.md) |
 | NS SR | [1Obo/6/2012](NS-SR-1Obo-6-2012.md) | 29. 5. 2014 | rozsudok | § 373 | [NS-SR-1Obo-6-2012.md](NS-SR-1Obo-6-2012.md) |
 | NS SR | [1Sžf/22/2016](NS-SR-1Sžf-22-2016.md) | 24. 1. 2017 | rozsudok | § 135 | [NS-SR-1Sžf-22-2016.md](NS-SR-1Sžf-22-2016.md) |
 | NS SR | [1Sžf/72/2015](NS-SR-1Sžf-72-2015.md) | 11. 4. 2017 | rozsudok | § 443 | [NS-SR-1Sžf-72-2015.md](NS-SR-1Sžf-72-2015.md) |
@@ -24,9 +24,9 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 80 rozhodnutí,
 | NS SR | [2Cdo/307/2019](NS-SR-2Cdo-307-2019.md) | 30. 9. 2020 | uznesenie | § 6 | [NS-SR-2Cdo-307-2019.md](NS-SR-2Cdo-307-2019.md) |
 | NS SR | [2Cdo/334/2021](NS-SR-2Cdo-334-2021.md) | 29. 11. 2023 | uznesenie | § 303 | [NS-SR-2Cdo-334-2021.md](NS-SR-2Cdo-334-2021.md) |
 | NS SR | [2Obdo/16/2022](NS-SR-2Obdo-16-2022.md) | 14. 6. 2023 | rozsudok | § 303 | [NS-SR-2Obdo-16-2022.md](NS-SR-2Obdo-16-2022.md) |
-| NS SR | [2Obdo/28/2016](NS-SR-2Obdo-28-2016.md) | 20. 4. 2017 | rozsudok | § 265 | [NS-SR-2Obdo-28-2016.md](NS-SR-2Obdo-28-2016.md) |
+| NS SR | [2Obdo/28/2016](NS-SR-2Obdo-28-2016.md) | 20. 4. 2017 | uznesenie | § 265 | [NS-SR-2Obdo-28-2016.md](NS-SR-2Obdo-28-2016.md) |
 | NS SR | [2Obdo/39/2019](NS-SR-2Obdo-39-2019.md) | 24. 9. 2020 | uznesenie | § 379 | [NS-SR-2Obdo-39-2019.md](NS-SR-2Obdo-39-2019.md) |
-| NS SR | [2Obdo/40/2017](NS-SR-2Obdo-40-2017.md) | 21. 3. 2019 | rozsudok | § 497 | [NS-SR-2Obdo-40-2017.md](NS-SR-2Obdo-40-2017.md) |
+| NS SR | [2Obdo/40/2017](NS-SR-2Obdo-40-2017.md) | 21. 3. 2019 | uznesenie | § 497 | [NS-SR-2Obdo-40-2017.md](NS-SR-2Obdo-40-2017.md) |
 | NS SR | [2Obdo/41/2019](NS-SR-2Obdo-41-2019.md) | 30. 7. 2020 | uznesenie | § 269 | [NS-SR-2Obdo-41-2019.md](NS-SR-2Obdo-41-2019.md) |
 | NS SR | [2Obdo/44/2020](NS-SR-2Obdo-44-2020.md) | 26. 11. 2020 | uznesenie | § 133 | [NS-SR-2Obdo-44-2020.md](NS-SR-2Obdo-44-2020.md) |
 | NS SR | [2Obdo/65/2019](NS-SR-2Obdo-65-2019.md) | 24. 9. 2020 | rozsudok | § 391; § 392 | [NS-SR-2Obdo-65-2019.md](NS-SR-2Obdo-65-2019.md) |
@@ -44,21 +44,21 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 80 rozhodnutí,
 | NS SR | [3Obdo/2/2020](NS-SR-3Obdo-2-2020.md) | 30. 3. 2020 | rozsudok | § 242 | [NS-SR-3Obdo-2-2020.md](NS-SR-3Obdo-2-2020.md) |
 | NS SR | [3Obdo/2/2025](NS-SR-3Obdo-2-2025.md) | 25. 3. 2026 | uznesenie | § 301 | [NS-SR-3Obdo-2-2025.md](NS-SR-3Obdo-2-2025.md) |
 | NS SR | [3Obdo/20/2017](NS-SR-3Obdo-20-2017.md) | 30. 5. 2017 | uznesenie | § 242 | [NS-SR-3Obdo-20-2017.md](NS-SR-3Obdo-20-2017.md) |
-| NS SR | [3Obdo/21/2019](NS-SR-3Obdo-21-2019.md) | 29. 5. 2019 | rozsudok | § 122 | [NS-SR-3Obdo-21-2019.md](NS-SR-3Obdo-21-2019.md) |
-| NS SR | [3Obdo/3/2020](NS-SR-3Obdo-3-2020.md) | 27. 5. 2020 | rozsudok | § 436; § 437; § 560 | [NS-SR-3Obdo-3-2020.md](NS-SR-3Obdo-3-2020.md) |
+| NS SR | [3Obdo/21/2019](NS-SR-3Obdo-21-2019.md) | 29. 5. 2019 | uznesenie | § 122 | [NS-SR-3Obdo-21-2019.md](NS-SR-3Obdo-21-2019.md) |
+| NS SR | [3Obdo/3/2020](NS-SR-3Obdo-3-2020.md) | 27. 5. 2020 | uznesenie | § 436; § 437; § 560 | [NS-SR-3Obdo-3-2020.md](NS-SR-3Obdo-3-2020.md) |
 | NS SR | [3Obdo/57/2019](NS-SR-3Obdo-57-2019.md) | 27. 11. 2019 | rozsudok | § 15 | [NS-SR-3Obdo-57-2019.md](NS-SR-3Obdo-57-2019.md) |
 | NS SR | [3Obdo/61/2016](NS-SR-3Obdo-61-2016.md) | 30. 11. 2016 | rozsudok | § 373 | [NS-SR-3Obdo-61-2016.md](NS-SR-3Obdo-61-2016.md) |
 | NS SR | [3Obdo/62/2016](NS-SR-3Obdo-62-2016.md) | 27. 6. 2017 | rozsudok | § 536 | [NS-SR-3Obdo-62-2016.md](NS-SR-3Obdo-62-2016.md) |
-| NS SR | [3Obdo/65/2020](NS-SR-3Obdo-65-2020.md) | 25. 11. 2020 | uznesenie | § 15; § 133 | [NS-SR-3Obdo-65-2020.md](NS-SR-3Obdo-65-2020.md) |
+| NS SR | [3Obdo/65/2020](NS-SR-3Obdo-65-2020.md) | 25. 11. 2020 | uznesenie **zrušené nálezom II. ÚS 350/2021** | § 15; § 133 | [NS-SR-3Obdo-65-2020.md](NS-SR-3Obdo-65-2020.md) |
 | NS SR | [3Obdo/80/2019](NS-SR-3Obdo-80-2019.md) | 27. 5. 2020 | rozsudok | § 351 | [NS-SR-3Obdo-80-2019.md](NS-SR-3Obdo-80-2019.md) |
 | NS SR | [3Obo/19/2016](NS-SR-3Obo-19-2016.md) | 26. 10. 2016 | rozsudok | § 125 | [NS-SR-3Obo-19-2016.md](NS-SR-3Obo-19-2016.md) |
 | NS SR | [3Obo/3/2019](NS-SR-3Obo-3-2019.md) | 13. 6. 2019 | rozsudok | § 115 | [NS-SR-3Obo-3-2019.md](NS-SR-3Obo-3-2019.md) |
 | NS SR | [3Sžf/136/2013](NS-SR-3Sžf-136-2013.md) | 12. 3. 2014 | rozsudok | § 538 | [NS-SR-3Sžf-136-2013.md](NS-SR-3Sžf-136-2013.md) |
-| NS SR | [3To/9/2018](NS-SR-3To-9-2018.md) | 18. 9. 2019 | rozsudok | § 3 | [NS-SR-3To-9-2018.md](NS-SR-3To-9-2018.md) |
-| NS SR | [4Cdo/206/2020](NS-SR-4Cdo-206-2020.md) | 21. 4. 2021 | rozsudok | § 502 | [NS-SR-4Cdo-206-2020.md](NS-SR-4Cdo-206-2020.md) |
+| NS SR | [3To/9/2018](NS-SR-3To-9-2018.md) | 18. 9. 2019 | uznesenie | § 3 | [NS-SR-3To-9-2018.md](NS-SR-3To-9-2018.md) |
+| NS SR | [4Cdo/206/2020](NS-SR-4Cdo-206-2020.md) | 21. 4. 2021 | uznesenie | § 502 | [NS-SR-4Cdo-206-2020.md](NS-SR-4Cdo-206-2020.md) |
 | NS SR | [4Cdo/33/2024](NS-SR-4Cdo-33-2024.md) | 29. 5. 2025 | rozsudok | § 392 | [NS-SR-4Cdo-33-2024.md](NS-SR-4Cdo-33-2024.md) |
 | NS SR | [4MCdo/14/2011](NS-SR-4MCdo-14-2011.md) | 28. 5. 2012 | rozsudok | § 358 | [NS-SR-4MCdo-14-2011.md](NS-SR-4MCdo-14-2011.md) |
-| NS SR | [4Obdo/108/2019](NS-SR-4Obdo-108-2019.md) | 31. 5. 2021 | rozsudok | § 365 | [NS-SR-4Obdo-108-2019.md](NS-SR-4Obdo-108-2019.md) |
+| NS SR | [4Obdo/108/2019](NS-SR-4Obdo-108-2019.md) | 31. 5. 2021 | uznesenie | § 365 | [NS-SR-4Obdo-108-2019.md](NS-SR-4Obdo-108-2019.md) |
 | NS SR | [4Obdo/11/2023](NS-SR-4Obdo-11-2023.md) | 22. 8. 2024 | uznesenie | § 263 | [NS-SR-4Obdo-11-2023.md](NS-SR-4Obdo-11-2023.md) |
 | NS SR | [4Obdo/2/2024](NS-SR-4Obdo-2-2024.md) | 20. 2. 2025 | uznesenie | § 562 | [NS-SR-4Obdo-2-2024.md](NS-SR-4Obdo-2-2024.md) |
 | NS SR | [4Obdo/39/2023](NS-SR-4Obdo-39-2023.md) | 30. 9. 2025 | uznesenie | § 131; § 183 | [NS-SR-4Obdo-39-2023.md](NS-SR-4Obdo-39-2023.md) |

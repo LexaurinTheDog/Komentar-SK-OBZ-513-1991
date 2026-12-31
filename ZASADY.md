@@ -21,7 +21,7 @@ Vyťažených bolo 93 judikatúrnych téz z 80 miestnych rozhodnutí.
 
 ### [§ 3](01-chapter.md)
 
-- *NS SR* [3To/9/2018](judikatura/NS-SR-3To-9-2018.md) ([plný text](https://www.nsud.sk/data/att/d3d/520655.333ead.pdf)) — 18. 9. 2019, rozsudok, citovaná pasáž
+- *NS SR* [3To/9/2018](judikatura/NS-SR-3To-9-2018.md) ([plný text](https://www.nsud.sk/data/att/d3d/520655.333ead.pdf)) — 18. 9. 2019, uznesenie, citovaná pasáž
   > „Uzavretím Zmluvy o NFP sa totiž deklaroval stav, že obžalovaný je žiadateľom, ktorý splnil všetky podmienky pre vznik nároku na nenávratný finančný príspevok, pričom a to je určujúce, že samotný žiadateľ sa nemôže „vyviňovať“ z následného nedostatku zisteného kontrolnou činnosťou v oblasti živnostenského oprávnenia, pretože bol plnohodnotným podnikateľom podľa § 2 ods. 2 písm. b) Obchodného zákonníka … pričom odvolací súd v tomto smere poukazuje na ustanovenie § 3 ods. 1 Obchodného zákonníka, podľa ktorého platnosť právneho úkonu nie je dotknutá tým, že určitá osoba nemá oprávnenie na podnikanie, t. j. Zmluva o NFP je platná a účastníci zmluvy ňou boli viazaní a boli povinní ju dodržiavať … a osoba, ktorá bez oprávnenia na podnikanie vykonáva túto činnosť a osoby, ktoré túto činnosť vykonávajú v jej mene a na jej účet totiž podľa § 3 ods. 2 Obchodného zákonníka zodpovedajú za škodu, ktorú tým spôsobili.“
   >
   > „Z uvedeného explicitne vyplýva zodpovednosť (sankcia) uplatňovaná aj podľa právnych noriem verejného práva vrátane trestného práva.“
@@ -68,7 +68,7 @@ Vyťažených bolo 93 judikatúrnych téz z 80 miestnych rozhodnutí.
 
 ### [§ 122](04-chapter.md)
 
-- *NS SR* [3Obdo/21/2019](judikatura/NS-SR-3Obdo-21-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/8033420f-fc41-4e47-92b0-c7ab9451f170)) — 29. 5. 2019, rozsudok, citovaná pasáž
+- *NS SR* [3Obdo/21/2019](judikatura/NS-SR-3Obdo-21-2019.md) ([plný text](https://obcan.justice.sk/content/public/item/8033420f-fc41-4e47-92b0-c7ab9451f170)) — 29. 5. 2019, uznesenie, citovaná pasáž
   > „Z predmetného ustanovenia vyplýva pre spoločnosť iba povinnosť umožniť spoločníkovi vyhotoviť si kópie jednotlivých dokladov spoločnosti (ak má na to určené technické vybavenie) za náhradu vzniknutých nákladov. Preto odvolací súd (a aj súd prvej inštancie) nesprávne uložili žalovanému povinnosť vyhotoviť žalobkyni kópie jednotlivých ňou určených dokladov spoločnosti.“
 - *NS SR* [5Obdo/23/2023](judikatura/NS-SR-5Obdo-23-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/6305d628-1abb-499d-a1a1-1ba7e793ddcf)) — 24. 9. 2024, rozsudok, citovaná pasáž
   > „Dovolací súd k aplikovateľnej právnej úprave uvádza, že zákonom č. 500/2001 Z. z., ktorým sa mení a dopĺňa Obchodný zákonník v znení neskorších predpisov, sa úprava derivatívnej žaloby spoločníka stala účinnou od 1.1.2002.“
@@ -225,7 +225,7 @@ Vyťažených bolo 93 judikatúrnych téz z 80 miestnych rozhodnutí.
 
 ### [§ 497](12-chapter.md)
 
-- *NS SR* [2Obdo/40/2017](judikatura/NS-SR-2Obdo-40-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/a72f19a5-e978-443c-b1c2-c810fb68e03b)) — 21. 3. 2019, rozsudok, citovaná pasáž
+- *NS SR* [2Obdo/40/2017](judikatura/NS-SR-2Obdo-40-2017.md) ([plný text](https://obcan.justice.sk/content/public/item/a72f19a5-e978-443c-b1c2-c810fb68e03b)) — 21. 3. 2019, uznesenie, citovaná pasáž
   > „Dovolací súd v prvom rade poukazuje na rozhodnutie Najvyššieho Slovenskej republiky, sp. zn. ObdoV/47/2001, publikované v odbornom časopise ZSP 8/2004, podľa ktorého „§ 497 Obchodného zákonníka, ani ďalšie ustanovenia o úverovej zmluve, bližšie neupravujú spôsob, akým sa majú peňažné prostriedky dlžníkovi poskytnúť a ponechávajú v tomto účastníkom úplnú zmluvnú voľnosť. Rovnako žiadne z ustanovení zákona, ktoré upravuje úverovú zmluvu, ničím neobmedzuje účel, na ktorý by bolo možné úver poskytnúť. Žiadne zákonné ustanovenie nebráni ani tomu, aby bol úver poskytnutý na splnenie dlhu toho, komu sa poskytuje alebo tretej osoby, ktorý vznikol poskytnutím iného, predchádzajúceho úveru“.“
   >
   > „Ďalším rozhodnutím Najvyššieho súdu Slovenskej republiky zo dňa 30.05.2007, č. k. 1ObdoV/28/2005, dovolací súd konštatoval, že úver charakteru „reúveru“, nie je podľa žiadnej právnej zákonnej úpravy zakázaný, a teda neprípustný.“
@@ -236,12 +236,12 @@ Vyťažených bolo 93 judikatúrnych téz z 80 miestnych rozhodnutí.
 
 ### [§ 502](12-chapter.md)
 
-- *NS SR* [4Cdo/206/2020](judikatura/NS-SR-4Cdo-206-2020.md) ([plný text](https://www.nsud.sk/data/att/af4/503276.ef807b.pdf)) — 21. 4. 2021, rozsudok, citovaná pasáž
+- *NS SR* [4Cdo/206/2020](judikatura/NS-SR-4Cdo-206-2020.md) ([plný text](https://www.nsud.sk/data/att/af4/503276.ef807b.pdf)) — 21. 4. 2021, uznesenie, citovaná pasáž
   > „Z odôvodnenia vyplýva právny záver, že dohodnutie úrokov je podstatnou náležitosťou zmluvy o úvere, t. j. zmluva o úvere teda nemôže byť dohodnutá ako bezúročná (§ 497 a § 502 ods. 1 Obchodného zákonníka), a že pri spotrebiteľských úveroch je jednou z povinných náležitostí úverovej zmluvy uvedenie doby jej trvania (§ 9 ods. 2 písm. d) Zákona o spotrebiteľských úveroch), čo znamená, že zmluva o spotrebiteľskom úvere je vždy už pri svojom vzniku časovo ohraničená. V súčasnej právnej úprave týkajúcej sa právneho inštitútu úverov (vrátane spotrebiteľských úverov) explicitné stanovenie konečného okamihu povinnosti dlžníka platiť úroky z poskytnutých peňažných prostriedkov avšak absentuje; v § 502 ods. 1 prvá veta Obchodného zákonníka sa uvádza len to, že dlžník je povinný platiť veriteľovi úroky z úveru od doby poskytnutia peňažných prostriedkov. Z uvedeného dovolací súd vyvodil, že zo žiadneho ustanovenia Obchodného zákonníka, Občianskeho zákonníka či zákona o spotrebiteľských úveroch nevyplýva zákaz dohody účastníkov úverovej zmluvy o povinnosti dlžníka platiť úroky z úveru až do úplného splatenia úveru.“
 
 ### [§ 265](10-chapter.md)
 
-- *NS SR* [2Obdo/28/2016](judikatura/NS-SR-2Obdo-28-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/a742fb0c-3b0a-4cfc-9d44-59842d9ec7f4)) — 20. 4. 2017, rozsudok, citovaná pasáž
+- *NS SR* [2Obdo/28/2016](judikatura/NS-SR-2Obdo-28-2016.md) ([plný text](https://obcan.justice.sk/content/public/item/a742fb0c-3b0a-4cfc-9d44-59842d9ec7f4)) — 20. 4. 2017, uznesenie, citovaná pasáž
   > „Dovolací súd odkazuje na rozhodnutie Najvyššieho súdu Slovenskej republiky sp. zn. 4Obo/216/96, v ktorom sa vyslovil názor, že hoci pre určenie úrokov z omeškania v obchodných záväzkových vzťahoch platí zmluvná voľnosť, neznamená to, že by bola úplne neobmedzená. Úrok z omeškania má vo svojej podstate zabezpečovaciu funkciu a je akousi paušalizovanou náhradou a má veriteľovi zabezpečiť primeranú satisfakciu za nesplnenie dohodnutých povinností zo strany dlžníka. Táto satisfakcia však nemôže veriteľovi priniesť bezdôvodné zvýhodnenie, preto priznanie dohodnutého úroku v neobmedzenej výške, by mohlo druhej strane zakladať vznik bezdôvodného obohatenia v záujme predídenia ktorému je súd povinný neposkytnúť ochranu ust. § 265 Obchodného zákonníka.“
   >
   > „Napokon aj z rozhodnutia Najvyššieho súdu Slovenskej republiky ako dovolacieho súdu sp. zn. 6MObdo/5/2009 vyplýva, že ak výška dohodnutých úrokov podstatnou mierou prevyšuje hornú hranicu úrokovej sadzby, ktorú poskytovali banky v čase dohody účastníkov a nevyžadovali si to okolnosti súvisiace so záväzkom povinnej strany, resp. hroziace dôsledky nesplnenia záväzku, potom by takáto dohoda bola v rozpore so zásadami poctivého obchodného styku a právu z takejto dohody nemožno priznať ochranu.“
@@ -287,7 +287,7 @@ Vyťažených bolo 93 judikatúrnych téz z 80 miestnych rozhodnutí.
 
 ### [§ 365](11-chapter.md)
 
-- *NS SR* [4Obdo/108/2019](judikatura/NS-SR-4Obdo-108-2019.md) ([plný text](https://www.nsud.sk/data/att/57e/502035.2863e0.pdf)) — 31. 5. 2021, rozsudok, citovaná pasáž
+- *NS SR* [4Obdo/108/2019](judikatura/NS-SR-4Obdo-108-2019.md) ([plný text](https://www.nsud.sk/data/att/57e/502035.2863e0.pdf)) — 31. 5. 2021, uznesenie, citovaná pasáž
   > „Na uvedenú situáciu reflektuje ustanovenie § 365 ods. 4 Obchodného zákonníka, v zmysle ktorého dlžník nie je v omeškaní, pokiaľ nemôže plniť svoj záväzok v dôsledku omeškania veriteľa.“
   >
   > „Z dikcie citovaného zákonného ustanovenia vyplýva, že ak dôvodom omeškania dlžníka je porušenie záväzku zo strany veriteľa tým, že neprevezme riadne ponúknuté plnenie alebo neposkytne dohodnuté potrebné spolupôsobenie, nie je dlžník v omeškaní. Nedostatok spolupôsobenia veriteľa spôsobí jeho omeškania vtedy, ak bol povinný takéto spolupôsobenie poskytnúť.“
@@ -320,7 +320,7 @@ Vyťažených bolo 93 judikatúrnych téz z 80 miestnych rozhodnutí.
 
 ### [§ 44](01-chapter.md)
 
-- *NS SR* [1Obo/2/2012](judikatura/NS-SR-1Obo-2-2012.md) ([plný text](https://obcan.justice.sk/content/public/item/c49c2e86-f4ae-464d-a748-33739b4a7a29)) — 22. 5. 2013, rozsudok, citovaná pasáž
+- *NS SR* [1Obo/2/2012](judikatura/NS-SR-1Obo-2-2012.md) ([plný text](https://obcan.justice.sk/content/public/item/c49c2e86-f4ae-464d-a748-33739b4a7a29)) — 22. 5. 2013, uznesenie, citovaná pasáž
   > „Krajský súd tak nemal preukázané kumulatívne splnenie všetkých troch podmienok definovaných v ust. § 44 ods. 1 Obchodného zákonníka, ktorých súčasné splnenie je predpokladom pre to, aby určité konanie v hospodárskej súťaži … spĺňalo znaky generálnej klauzuly nekalej súťaže podľa ust. § 44 ods. 1 Obchodného zákonníka.“
 
 ### [§ 15](01-chapter.md)
@@ -328,6 +328,7 @@ Vyťažených bolo 93 judikatúrnych téz z 80 miestnych rozhodnutí.
 - *NS SR* [3Obdo/57/2019](judikatura/NS-SR-3Obdo-57-2019.md) ([plný text](https://www.nsud.sk/data/att/2a8/643262.26125c.pdf)) — 27. 11. 2019, rozsudok, citovaná pasáž
   > „Dovolací súd preto uzatvára, že členovia dozornej rady nemajú zákonné oprávnenie uskutočňovať právne úkony s tretími osobami v mene akciovej spoločnosti. Oprávnenie členom dozornej rady zaväzovať vlastnými úkonmi akciovú spoločnosť nevyplýva ani zo znenia ustanovenia § 15 ods. 1 Obchodného zákonníka upravujúceho zákonné zastúpenie podnikateľa, keďže členov dozornej rady nemožno považovať za osoby, ktoré by boli pri prevádzkovaní podniku poverené určitou činnosťou.“
 - *NS SR* [3Obdo/65/2020](judikatura/NS-SR-3Obdo-65-2020.md) ([plný text](https://www.nsud.sk/data/att/546/507414.134813.pdf)) — 25. 11. 2020, uznesenie, citovaná pasáž
+  **Zrušené uznesenie.** Ústavný súd SR nálezom II. ÚS 350/2021 z 27. októbra 2022 (výrok 2) zrušil toto uznesenie a vec vrátil najvyššiemu súdu. Podľa bodu 35 mal súd pred odmietnutím odporu vyzvať spoločnosť na doplnenie podpisu druhého spoločne konajúceho konateľa podľa § 129 CSP.
   > „Zákon v určitých prípadoch umožňuje, aby bol dohodnutý aj spôsob, ako budú členovia štatutárneho orgánu navonok vystupovať a svojím konaním zaväzovať právnickú osobu napríklad vymedzením počtu členov, potrebných na urobenie určitého právneho úkonu (napríklad tak, že musia konať vždy aspoň dvaja členovia štatutárneho orgánu). Ak tieto podmienky splnené nie sú a koná člen štatutárneho orgánu samostatne, ešte nemusí ísť o neplatný právny úkon, ak oprávnenie konajúceho člena orgánu konať v mene spoločnosti vyplýva z iných právnych noriem (napr. podľa § 15 alebo 16 Obchodného zákonníka)“
 
 ### [§ 407](11-chapter.md)
@@ -347,6 +348,7 @@ Vyťažených bolo 93 judikatúrnych téz z 80 miestnych rozhodnutí.
 - *NS SR* [2Obdo/44/2020](judikatura/NS-SR-2Obdo-44-2020.md) ([plný text](https://www.nsud.sk/data/att/03e/638707.826303.pdf)) — 26. 11. 2020, uznesenie, citovaná pasáž
   > „Dovolací súd vzhľadom na uvedené konštatuje, že spoločné konanie za spoločnosť prokuristom a konateľom spoločnosti, nie je podľa Obchodného zákonníka prípustné a nie je ho možné vyvodzovať ani v spojení s § 2 ods. 1 písm. e/, písm. g/ zákona o obchodnom registri. Zápis skutočnosti, podľa ktorej prokurista za spoločnosť koná spoločne s aspoň jedným konateľom spoločnosti, by znamenal, že prokurista je v rovnakom postavení, ako konateľ spoločnosti, resp. štatutárnym orgánom spoločnosti, ktorým podľa § 133 ods. 1 Obchodného zákonníka, nie je.“
 - *NS SR* [3Obdo/65/2020](judikatura/NS-SR-3Obdo-65-2020.md) ([plný text](https://www.nsud.sk/data/att/546/507414.134813.pdf)) — 25. 11. 2020, uznesenie, citovaná pasáž
+  **Zrušené uznesenie.** Ústavný súd SR nálezom II. ÚS 350/2021 z 27. októbra 2022 (výrok 2) zrušil toto uznesenie a vec vrátil najvyššiemu súdu. Podľa bodu 35 mal súd pred odmietnutím odporu vyzvať spoločnosť na doplnenie podpisu druhého spoločne konajúceho konateľa podľa § 129 CSP.
   > „V tejto súvislosti dovolací súd poukazuje aj znenie ustanovenia § 135a ods. 1 Obchodného zákonníka a na povinnosť konateľov vykonávať svoju pôsobnosť s odbornou starostlivosťou a v súlade so záujmami spoločnosti, do ktorej možno okrem iného zahrnúť aj povinnosť každého z konateľov konať v mene spoločnosti ustanoveným spôsobom s vedomosťou, že ak niektorý z konateľov nebude pri výkone svojej funkcie rešpektovať ustanovený spôsob konania štatutárneho orgánu (t. j. v situácii, keď sa vyžaduje spoločné konanie dvoch konateľov, bude konať jeden konateľ samostatne), nebude možné jeho konanie považovať za konanie v mene spoločnosti s poukazom na znenie ustanovenia § 133 Obchodného zákonníka“
 
 ### [§ 194](06-chapter.md)
@@ -365,7 +367,7 @@ Vyťažených bolo 93 judikatúrnych téz z 80 miestnych rozhodnutí.
 
 ### [§ 436](11-chapter.md)
 
-- *NS SR* [3Obdo/3/2020](judikatura/NS-SR-3Obdo-3-2020.md) ([plný text](https://www.nsud.sk/data/att/2f9/512643.676419.pdf)) — 27. 5. 2020, rozsudok, citovaná pasáž
+- *NS SR* [3Obdo/3/2020](judikatura/NS-SR-3Obdo-3-2020.md) ([plný text](https://www.nsud.sk/data/att/2f9/512643.676419.pdf)) — 27. 5. 2020, uznesenie, citovaná pasáž · bod 14.2, citácia rozsudku Najvyššieho súdu Českej republiky 23Cdo/3945/2016 v slovenskom uznesení
   > „Zákon rozlišuje z hľadiska právnych následkov medzi oznámením vád (§562 ods. 2 v spojení s § 428 ods. 2 a ods. 3 Obchodného zákonníka) a oznámením voľby medzi nárokmi z týchto vád (§ 564 v spojení s § 436 a § 437 Obchodného zákonníka). Opomenutie prvého má (zásadne) za následok (na námietku zhotoviteľa) nemožnosť domôcť sa nárokov zo zodpovednosti za vady diela súdnou cestou, neoznámenie voľby nároku z vád objednávateľom je spojené s odlišnými dôsledkami. V prípade vád, ktoré predstavujú porušenie zmluvy podstatným spôsobom, zostávajú objednávateľovi, ak neoznámi voľbu svojho nároku včas, nároky, ktoré by mu patrili pri nepodstatnom porušení zmluvy, teda právo požadovať odstránenie vád diela zhotoviteľom alebo zľava z ceny diela (§ 437 ods. 1 Obchodného zákonníka).“
 
 ### [§ 391](11-chapter.md)
@@ -442,5 +444,5 @@ Vyťažených bolo 93 judikatúrnych téz z 80 miestnych rozhodnutí.
 
 ### [§ 437](11-chapter.md)
 
-- *NS SR* [3Obdo/3/2020](judikatura/NS-SR-3Obdo-3-2020.md) ([plný text](https://www.nsud.sk/data/att/2f9/512643.676419.pdf)) — 27. 5. 2020, rozsudok, citovaná pasáž
+- *NS SR* [3Obdo/3/2020](judikatura/NS-SR-3Obdo-3-2020.md) ([plný text](https://www.nsud.sk/data/att/2f9/512643.676419.pdf)) — 27. 5. 2020, uznesenie, citovaná pasáž · bod 16.1, odôvodnenie slovenského dovolacieho súdu
   > „Uvedenému záveru zodpovedá aj znenie ustanovenia § 437 ods. 3 v spojení s § 564 Obchodného zákonníka … v zmysle ktorého nemôže objednávateľ pred uplynutím dodatočnej primeranej lehoty uplatniť iné nároky z vád diela (t. j. požadovať zľavu z ceny diela alebo od zmluvy odstúpiť) okrem nároku na náhradu škody a nároku na zmluvnú pokutu, ibaže zhotoviteľ oznámil objednávateľovi, že svoju povinnosť nesplní v dodatočnej primeranej lehote. Po uplynutí primeranej dodatočnej lehoty na odstránenie vád diela opravou a rovnako tak po oznámení zhotoviteľa, že vady diela neodstráni v primeranej dodatočnej lehote, je objednávateľ oprávnený požadovať zľavu z ceny diela, prípadne môže od zmluvy odstúpiť. Tento ‚druhotný' objednávateľom zvolený nárok z vád diela potom následne nemôže objednávateľ zmeniť bez súhlasu zhotoviteľa (k tomu viď § 437 ods. 5 Obchodného zákonníka).“

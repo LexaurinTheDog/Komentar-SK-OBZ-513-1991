@@ -87,7 +87,7 @@ Ustanovenie definuje kľúčový inštitút omeškania dlžníka, ktorý je zák
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [4Obdo/108/2019](https://www.nsud.sk/data/att/57e/502035.2863e0.pdf) — 31. 5. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Obdo-108-2019.md)
+- *NS SR* [4Obdo/108/2019](https://www.nsud.sk/data/att/57e/502035.2863e0.pdf) — 31. 5. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-108-2019.md)
   > „Na uvedenú situáciu reflektuje ustanovenie § 365 ods. 4 Obchodného zákonníka, v zmysle ktorého dlžník nie je v omeškaní, pokiaľ nemôže plniť svoj záväzok v dôsledku omeškania veriteľa.“
   >
   > „Z dikcie citovaného zákonného ustanovenia vyplýva, že ak dôvodom omeškania dlžníka je porušenie záväzku zo strany veriteľa tým, že neprevezme riadne ponúknuté plnenie alebo neposkytne dohodnuté potrebné spolupôsobenie, nie je dlžník v omeškaní. Nedostatok spolupôsobenia veriteľa spôsobí jeho omeškania vtedy, ak bol povinný takéto spolupôsobenie poskytnúť.“
@@ -133,6 +133,14 @@ Ustanovenie upravuje prechod nebezpečenstva škody na veci ako sankčný dôsle
 Ustanovenie zakotvuje nárok veriteľa na úroky z omeškania ako paušalizovanú (objektívnu) náhradu za omeškanie dlžníka s peňažným plnením, ktorá vzniká automaticky bez potreby preukazovania skutočnej škody a bez potreby osobitnej výzvy či upozornenia. Podmienkou vzniku nároku je, že veriteľ sám splnil svoje zákonné a zmluvné povinnosti (napríklad riadne dodal tovar alebo poskytol službu, za ktorú sa má peňažná odmena zaplatiť) – ide o prejav zásady, že práva z omeškania nemôže požadovať strana, ktorá sama záväzok neplní. Odsek 1 uprednostňuje zmluvne dohodnutú sadzbu úroku z omeškania, odsek 2 stanovuje subsidiárnu zákonnú sadzbu určenú nariadením vlády Slovenskej republiky pre prípad, že si strany sadzbu nedohodli (v súčasnosti ide o nariadenie vlády SR č. 21/2013 Z. z., ktoré sadzbu odvodzuje od základnej úrokovej sadzby Európskej centrálnej banky navýšenej o stanovenú prirážku). Odsek 3 zavádza osobitnú ochranu spotrebiteľa v prípadoch, keď sa na záväzkový vzťah v zmysle § 262 ods. 4 uplatňuje táto obchodnoprávna úprava, hoci dlžníkom je spotrebiteľ – v takom prípade sadzba úroku z omeškania nesmie prekročiť limit ustanovený predpismi občianskeho práva (nariadenie vlády SR č. 87/1995 Z. z.), čím sa bráni obchádzaniu prísnejšej spotrebiteľskej ochrany prostredníctvom vyšších obchodnoprávnych sadzieb.
 
 Osobitné ustanovenie o sadzbe úrokov z omeškania pri omeškaní dlžníka, ktorým je subjekt verejného práva
+
+**Odlišná sadzba a začiatky omeškania.** Súd porovnal uplatnených 0,5 % denne s dohodnutými 0,05 % denne. Vo výroku I priznal dohodnutú sadzbu z troch samostatných súm po 200 eur od 1. novembra, 6. novembra a 6. decembra 2013. Pri októbrovej platbe treba odlíšiť dátum 31. októbra uvedený pri opise nároku od prvého dňa úročenia vo výroku.
+
+*Okresný súd Trenčín, rozsudok zo dňa 12. 5. 2016, [37Cb/335/2015](https://obcan.justice.sk/content/public/item/c89f3e19-c83e-4430-a1e2-27f216b9a6b9), ECLI:SK:OSTN:2016:3115218020.5.*
+
+**Omeškanie s platbou za služby spojené s nájmom.** Dodatok k zmluve počítal s mesačnou fakturáciou paušálnej platby a splatnosťou tridsať dní od vystavenia faktúry. Pri neuhradení služieb za október 2014 súd neuznal obranu založenú na platbách inej spoločnosti. Z istiny 705 eur priznal vo výroku úrok z omeškania 8,05 % ročne od 1. januára 2015 do zaplatenia.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 12. 11. 2015, [63Cb/5/2015](https://obcan.justice.sk/content/public/item/13b98dcb-2387-4fe6-835e-04ad189a011e), ECLI:SK:OSBB:2015:6115200245.8.*
 
 ### § 369a
 
@@ -242,6 +250,18 @@ Ustanovenie zakotvuje základný, generálny predpoklad zodpovednosti za škodu 
   > „Pre úspešnosť žaloby o náhradu škody je nevyhnutné, aby žalobca preukázal kumulatívne predpoklady zodpovednosti za škodu v zmysle ustanovenia § 373 Obchodného zákonníka, a to protiprávnosť konania (správania) žalovaného, existenciu škody, ako aj príčinnú súvislosť medzi protiprávnym konaním a vznikom škody.“
 - *NS SR* [1Obo/6/2012](https://www.nsud.sk/data/att/bac/663409.5e578b.pdf) — 29. 5. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Obo-6-2012.md)
   > „Pokiaľ teda dôjde k majetkovej ujme na strane účastníka zmluvy ktorá má byť spôsobená konaním druhého účastníka porušením zmluvných dojednaní, je potrebné aplikovať ust. § 373 Obchodného zákonníka z ktorého vyplýva, že kto poruší svoju povinnosť zo záväzkového vzťahu je povinný nahradiť škodu tým spôsobenú druhej strane, ibaže preukáže, že porušenie povinnosti bolo spôsobené okolnosťami vylučujúcimi zodpovednosť. Takáto formulácia zodpovednosti za škodu zodpovedá objektívnej zodpovednosti s možnosťou liberácie. pričom jedinou úlohou súdu je skúmať naplnenie liberačných dôvodov, ktoré musí preukazovať osoba v konaní žalovaná. Pokiaľ žalovaný neunesie dôkazné bremeno spočívajúce v naplnený existencie liberačných dôvodov formulovaných či už zmluvou alebo zákonom, nemôže sa svojej zodpovednosti zbaviť.“
+
+**Príčinná súvislosť pri škode spôsobenej konateľom.** Okresný súd vychádzal zo škody vyčíslenej v trestnom rozsudku a osobitne posúdil, či by bez protiprávneho konania žalovaného vznikla. Dospel k záveru, že by nevznikla. Pri objektívnej zodpovednosti považoval zistenie úmyslu v trestnom konaní za okolnosť nad rámec potrebných predpokladov (body 9 až 11).
+
+*Okresný súd Humenné, rozsudok zo dňa 27. 8. 2021, [17C/98/2008](https://obcan.justice.sk/content/public/item/aabb6c5b-f19e-4d41-9cd5-0e0758ad2e8a), ECLI:SK:OSHE:2021:8308206850.21.*
+
+**Kto vyberal hotovosť a čo porušila banka.** Súd vysvetlil, prečo ďalší výsluch o totožnosti osoby na kamerových záznamoch nepovažoval za potrebný. Banka nespochybňovala výbery inou osobou. Žalobca však nepreukázal, že banka porušila zmluvnú alebo zákonnú povinnosť.
+
+*Okresný súd Bratislava I, rozsudok zo dňa 7. 4. 2016, [32Cb/232/2010](https://obcan.justice.sk/content/public/item/bfcb1d96-ea74-448f-858e-1c559fbbb96a), ECLI:SK:OSBA1:2016:1110243769.7.*
+
+**Príčinná súvislosť pri zneužití karty.** Pri potvrdení zamietavého rozsudku krajský súd v bode 8 rozlíšil dve medzery v dokazovaní. Žalobca nepreukázal porušenie povinnosti bankou ani jednoznačnú súvislosť medzi tvrdeným porušením a škodou z výberov.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 10. 5. 2017, [3Cob/320/2016](https://obcan.justice.sk/content/public/item/647dfbbf-91bc-4023-a4ec-ac2e709b4dd3), ECLI:SK:KSBA:2017:1110243769.2.*
 
 ### § 374
 
@@ -529,6 +549,10 @@ Ustanovenie stanovuje všeobecnú (základnú) dĺžku premlčacej doby v obchod
   >
   > „Uznaním záväzku v zmysle § 407 Obchodného zákonníka sa dosiahlo len to, že pre splnenie dlhu bola poskytnutá veriteľom ďalšia lehota na plnenie. Ak splatnosť úveru bola určená dňom 30.11.2010 a k podaniu žaloby na Okresnom súde Bratislava I došlo 25.11.2014, nedošlo v zmysle § 397 Obchodného zákonníka k premlčaniu záväzku úpadcu plniť. Premlčacia doba by uplynula až dňom 30.11.2014.“
 
+**Vrátenie preplatku medzi podnikateľmi.** Rozhodujúcu súvislosť s podnikaním oboch strán súd zachoval aj pri nároku z bezdôvodného obohatenia. Od vyplatenia odmeny 5. apríla 2004 do podania žaloby 3. apríla 2008 ešte neuplynuli štyri roky. Námietke premlčania preto nevyhovel.
+
+*Okresný súd Trenčín, rozsudok zo dňa 3. 4. 2013, [36Cb/350/2008](https://obcan.justice.sk/content/public/item/99ffe537-9dcd-41e1-a38e-318814fb73ba), ECLI:SK:OSTN:2013:3108207905.15.*
+
 ### § 398
 
 **Doslovné znenie:**
@@ -583,6 +607,10 @@ Spočívanie a pretrhnutie premlčacej doby
 
 Ustanovenie upravuje pretrhnutie (nie iba stavenie) plynutia premlčacej doby v dôsledku aktívneho uplatnenia práva veriteľom súdnou cestou, čo predstavuje koncepčne odlišný, pre veriteľa priaznivejší mechanizmus než klasické „stavenie“ lehoty známe z iných právnych poriadkov. Premlčacia doba prestáva plynúť (teda sa jej dovtedajší beh zastavuje na celú dobu trvania konania) v okamihu, keď veriteľ urobí akýkoľvek právny úkon, ktorý sa podľa procesných predpisov považuje za začatie súdneho konania (podanie žaloby) alebo za uplatnenie práva v už prebiehajúcom konaní (napríklad rozšírenie žaloby o ďalší nárok, prihlásenie pohľadávky). Účelom tohto ustanovenia je chrániť veriteľa, ktorý svoje právo aktívne a včas uplatnil na príslušnom fóre, pred tým, aby mu premlčacia doba počas často zdĺhavého súdneho konania (ktoré môže trvať roky) medzitým uplynula bez jeho vlastného zavinenia. Nadväzujúce ustanovenia § 403 a § 405 podrobnejšie rozvádzajú účinky tohto pretrhnutia vo vzťahu k rozhodcovskému konaniu a k situácii, keď sa v pôvodnom konaní nerozhodlo vo veci samej.
 
+**Uplatnenie nároku jediným spoločníkom.** Najvyšší súd skúmal zápisnicu z výsluchu z 23. novembra 2001, vystupovanie jediného spoločníka ako zástupcu poškodenej spoločnosti a doplnenie z 30. januára 2002. V týchto konkrétnych súvislostiach považoval nárok proti bývalému konateľovi za riadne a včas uplatnený v adhéznom konaní s účinkom spočívania premlčacej doby (body 54 až 59 a 63 až 64).
+
+*Najvyšší súd SR, rozsudok zo dňa 24. 9. 2024, [5Obdo/23/2023](https://obcan.justice.sk/content/public/item/6305d628-1abb-499d-a1a1-1ba7e793ddcf), ECLI:SK:NSSR:2024:8308206850.1.*
+
 ### § 403
 
 **Doslovné znenie:**
@@ -612,6 +640,14 @@ Ustanovenie rieši osobitnú otázku pretrhnutia premlčania pri procesnom uplat
 > (2) Ak v čase skončenia súdneho alebo rozhodcovského konania uvedeného v odseku 1 premlčacia doba už uplynula alebo ak do jej skončenia zostáva menej ako rok, predlžuje sa premlčacia doba tak, že sa neskončí skôr než jeden rok odo dňa, keď sa skončilo súdne alebo rozhodcovské konanie.
 
 Ustanovenie rieši dôsledky situácie, keď konanie začaté podľa § 402 až § 404 (a teda spôsobilé pretrhnúť plynutie premlčacej doby) skončí bez meritórneho rozhodnutia vo veci samej – napríklad zastavením konania pre späťvzatie žaloby, odmietnutím žaloby pre nedostatok procesných podmienok, alebo iným procesným ukončením bez vecného posúdenia nároku. Odsek 1 stanovuje, že v takom prípade sa fikciou považuje, akoby premlčacia doba vôbec neprestala plynúť – účinky pretrhnutia sa teda spätne (ex tunc) rušia, čo v zásade znevýhodňuje veriteľa, ktorého konanie „stroskotalo“ na procesných dôvodoch. Odsek 2 však toto znevýhodnenie zmierňuje osobitnou ochrannou poistkou – ak by v dôsledku tejto fikcie (spätného zrušenia pretrhnutia) premlčacia doba už uplynula, alebo ak by do jej uplynutia zostávalo menej ako jeden rok, premlčacia doba sa automaticky predlžuje tak, aby sa neskončila skôr než jeden rok odo dňa skutočného skončenia daného súdneho alebo rozhodcovského konania. Táto konštrukcia dáva veriteľovi primeraný priestor na to, aby po neúspešnom (procesne stroskotanom) pokuse o uplatnenie nároku mohol nárok uplatniť znovu, tentoraz s odstránením procesnej vady, bez rizika, že medzičasom uplynie premlčacia doba.
+
+**Nadväznosť civilnej žaloby na adhézne konanie.** Po odkázaní na civilné konanie spoločnosť podala žalobu 13. júna 2008. Dňa 7. decembra 2010, až po podaní žaloby a prerušení civilného konania, oznámila, že v trestnej veci už nárok neuplatňuje. Ani neskoršie zrušenie trestného rozhodnutia s odkazom na civilné konanie za týchto okolností neviedlo k strate účinkov spočívania (body 61 až 64).
+
+*Najvyšší súd SR, rozsudok zo dňa 24. 9. 2024, [5Obdo/23/2023](https://obcan.justice.sk/content/public/item/6305d628-1abb-499d-a1a1-1ba7e793ddcf), ECLI:SK:NSSR:2024:8308206850.1.*
+
+**Prihláška v zrušenom konkurze.** Veriteľka namietala, že pred uplynutím štvorročnej doby prihlásila pohľadávky do konkurzu, ktorý bol neskôr zrušený bez rozhodnutia o ich podstate. Ústavný súd vytkol chýbajúcu odpoveď na argument o predĺžení podľa ods. 2. Výsledok posúdenia premlčania ponechal na ďalšie konanie (bod 14).
+
+*Ústavný súd SR, nález zo dňa 11. 9. 2014, [II. ÚS 409/2013](https://www.ustavnysud.sk/docDownload/d1c46d43-1049-4fc6-8847-ba07e8a1a984).*
 
 ### § 406
 
@@ -659,6 +695,10 @@ Ustanovenie zavádza kľúčovú poistku právnej istoty v podobe absolútnej (o
 
 DIEL XII
 Záväzok podriadenosti
+
+**Súdom priznaná úverová pohľadávka.** Krajský súd počítal desaťročnú hranicu od 1. januára 1997. Za podstatné považoval, že veriteľ do 1. januára 2007 nezačal s výkonom priznanej pohľadávky. Takto určený čas premlčania úverovej pohľadávky potom zohľadnil pri posúdení záložného práva podľa občianskeho práva (bod 84).
+
+*Krajský súd v Bratislave, rozsudok zo dňa 29. 11. 2016, [2Cob/5/2016](https://obcan.justice.sk/content/public/item/3c1500f1-b1f0-4be7-a129-7fe04e886757), ECLI:SK:KSBA:2016:1213241377.1.*
 
 ### § 408a
 
@@ -1028,9 +1068,13 @@ Ustanovenie upravuje systém nárokov kupujúceho pri podstatnom porušení zmlu
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [3Obdo/3/2020](https://www.nsud.sk/data/att/2f9/512643.676419.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-3-2020.md)
+- *NS SR* [3Obdo/3/2020](https://www.nsud.sk/data/att/2f9/512643.676419.pdf) — 27. 5. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-3-2020.md) · bod 14.2, citácia rozsudku Najvyššieho súdu Českej republiky 23Cdo/3945/2016 v slovenskom uznesení
   > „Zákon rozlišuje z hľadiska právnych následkov medzi oznámením vád (§562 ods. 2 v spojení s § 428 ods. 2 a ods. 3 Obchodného zákonníka) a oznámením voľby medzi nárokmi z týchto vád (§ 564 v spojení s § 436 a § 437 Obchodného zákonníka). Opomenutie prvého má (zásadne) za následok (na námietku zhotoviteľa) nemožnosť domôcť sa nárokov zo zodpovednosti za vady diela súdnou cestou, neoznámenie voľby nároku z vád objednávateľom je spojené s odlišnými dôsledkami. V prípade vád, ktoré predstavujú porušenie zmluvy podstatným spôsobom, zostávajú objednávateľovi, ak neoznámi voľbu svojho nároku včas, nároky, ktoré by mu patrili pri nepodstatnom porušení zmluvy, teda právo požadovať odstránenie vád diela zhotoviteľom alebo zľava z ceny diela (§ 437 ods. 1 Obchodného zákonníka).“
   *Poznámka:* Pasáž sa týka vád diela (§ 564 odkazuje na § 436 až 441); dovolací súd ju uvádza v úvodzovkách ako záver judikatúry Najvyššieho súdu Českej republiky, ktorý považuje za aplikovateľný na rozhodovaný spor.
+
+**Súčinnosť pri oprave vozidla.** Podľa krajského súdu splnomocnenie umožňovalo lízingovej nájomníčke reklamovať vady, nie však odstúpiť od kúpnej zmluvy. Po reklamácii nereagovala na opakované výzvy a vozidlo na opravu nesprístupnila. Súd preto potvrdil zamietnutie žaloby kupujúceho o vrátenie ceny, keďže sa nepreukázalo porušenie zmluvy zakladajúce právo odstúpiť.
+
+*Krajský súd v Nitre, rozsudok zo dňa 26. 4. 2016, [15Cob/150/2015](https://obcan.justice.sk/content/public/item/0d34280d-2151-40f6-a532-de343cd70227), ECLI:SK:KSNR:2016:4410209644.3.*
 
 ### § 437
 
@@ -1050,7 +1094,7 @@ Ustanovenie upravuje zrkadlový, avšak podstatne miernejší systém nárokov k
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [3Obdo/3/2020](https://www.nsud.sk/data/att/2f9/512643.676419.pdf) — 27. 5. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Obdo-3-2020.md)
+- *NS SR* [3Obdo/3/2020](https://www.nsud.sk/data/att/2f9/512643.676419.pdf) — 27. 5. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-3-2020.md) · bod 16.1, odôvodnenie slovenského dovolacieho súdu
   > „Uvedenému záveru zodpovedá aj znenie ustanovenia § 437 ods. 3 v spojení s § 564 Obchodného zákonníka … v zmysle ktorého nemôže objednávateľ pred uplynutím dodatočnej primeranej lehoty uplatniť iné nároky z vád diela (t. j. požadovať zľavu z ceny diela alebo od zmluvy odstúpiť) okrem nároku na náhradu škody a nároku na zmluvnú pokutu, ibaže zhotoviteľ oznámil objednávateľovi, že svoju povinnosť nesplní v dodatočnej primeranej lehote. Po uplynutí primeranej dodatočnej lehoty na odstránenie vád diela opravou a rovnako tak po oznámení zhotoviteľa, že vady diela neodstráni v primeranej dodatočnej lehote, je objednávateľ oprávnený požadovať zľavu z ceny diela, prípadne môže od zmluvy odstúpiť. Tento ‚druhotný' objednávateľom zvolený nárok z vád diela potom následne nemôže objednávateľ zmeniť bez súhlasu zhotoviteľa (k tomu viď § 437 ods. 5 Obchodného zákonníka).“
   *Poznámka:* Rozhodnutie aplikuje § 437 primerane na nároky z vád diela (§ 564).
 

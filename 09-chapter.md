@@ -310,6 +310,10 @@ Ustanovenie zakotvuje osobitný, výrazne voľnejší režim prevodu členstva p
 
 Ustanovenie taxatívne vymenúva dôvody zániku členstva v družstve a podrobnejšie upravuje dva z nich – vystúpenie a vylúčenie. Odsek 1 zaraďuje medzi dôvody zániku dohodu, jednostranné vystúpenie člena, vylúčenie zo strany družstva, majetkové dôvody spojené s konkurzom na majetok člena (tak vyhlásenie konkurzu, ako aj jeho zamietnutie pre nedostatok majetku, ktoré fakticky signalizuje insolvenciu) a napokon zánik samotného družstva ako právnickej osoby. Odsek 2 upravuje vystúpenie ako jednostranný, dobrovoľný spôsob ukončenia členstva, ktorého okamih určujú primárne stanovy, najneskôr však musí nastať do šiestich mesiacov od písomného oznámenia vystúpenia predstavenstvu, čo poskytuje družstvu primeraný čas na vyrovnanie sa s odchodom člena. Odsek 3 upravuje vylúčenie ako sankčný, na rozdiel od vystúpenia jednostranne vynútený zánik členstva zo strany družstva, ktorý predpokladá buď opakované porušovanie členských povinností napriek predchádzajúcej výstrahe, alebo iné závažné dôvody vymedzené v stanovách, pričom u fyzickej osoby pristupuje ako osobitný dôvod aj právoplatné odsúdenie za úmyselný trestný čin spáchaný proti družstvu alebo inému členovi; rozhodovanie prislúcha dispozitívne predstavenstvu, rozhodnutie sa musí členovi písomne oznámiť a proti nemu má člen právo na odvolanie k členskej schôdzi ako vyššej inštancii, čo je základná procesná záruka proti svojvoľnému vylúčeniu. Odsek 4 dopĺňa túto ochranu súdnym prieskumom – na návrh dotknutého člena súd vysloví neplatnosť rozhodnutia členskej schôdze o vylúčení, ak je v rozpore so zákonom alebo stanovami, čím sa uzatvára komplexný systém vnútornej a následne súdnej kontroly sankčného zániku členstva.
 
+**Osobitné preskúmanie vylúčenia.** Okresný súd odlíšil žalobu vylúčeného člena od preskúmania ostatných uznesení podľa § 242. V prejednávanej veci nebolo preukázané opätovné porušovanie členských povinností napriek výstrahe. Ani údaj o trestných oznámeniach v zápisnici podľa súdu nepostačoval (body 43 až 46).
+
+*Okresný súd Nové Mesto nad Váhom, rozsudok zo dňa 11. 10. 2017, [8Cb/79/2014](https://obcan.justice.sk/content/public/item/d01cd458-633e-4420-a7de-d4b05a17ed57), ECLI:SK:OSNM:2017:3514204006.10.*
+
 ### § 232
 
 **Doslovné znenie:**
@@ -446,6 +450,10 @@ Ustanovenie stanovuje spoločné predpoklady voliteľnosti do orgánov družstva
 
 Ustanovenie podrobne upravuje postavenie a pôsobnosť členskej schôdze ako najvyššieho orgánu družstva, ktorý plní obdobnú funkciu ako valné zhromaždenie pri obchodných spoločnostiach. Odsek 1 potvrdzuje jej postavenie najvyššieho orgánu zloženého priamo zo všetkých členov. Odsek 2 stanovuje minimálnu frekvenciu jej konania (aspoň raz ročne) a zveruje stanovám úpravu spôsobu oznamovania jej zvolania. Odsek 3 chráni menšinových členov a kontrolnú komisiu priznaním práva vynútiť zvolanie mimoriadnej schôdze, ak o to požiada aspoň tretina členov alebo kontrolná komisia, prípadne v ďalších prípadoch podľa stanov. Odsek 4 taxatívne vymenúva sedem oblastí vyhradenej pôsobnosti členskej schôdze – od zmeny stanov, cez voľbu a odvolávanie členov ostatných orgánov, schvaľovanie účtovných závierok, rozhodovanie o zisku a strate, o zmene základného imania, o koncepčných otázkach rozvoja družstva, až po najzávažnejšie štrukturálne rozhodnutia o splynutí, zlúčení, rozdelení, inom zrušení či zmene právnej formy družstva – ide teda o rozsahovo obdobnú, hoci na pomery družstva prispôsobenú výlučnú pôsobnosť, akú má valné zhromaždenie obchodnej spoločnosti. Odsek 5 dopĺňa túto výslovnú pôsobnosť o zvyškovú kategóriu ďalších záležitostí podľa zákona, stanov, alebo záležitostí, ktoré si schôdza sama vyhradila. Odsek 6 a 7 riešia organizačné osobitosti veľkých alebo územne rozptýlených družstiev – umožňujú konanie formou čiastkových schôdzí so sčítavaním hlasov (s výnimkou najzávažnejších rozhodnutí, ktoré čiastkové schôdze robiť nemôžu), respektíve nahradenie priamej členskej schôdze zhromaždením rovnomerne volených delegátov tam, kde by zvolávanie celej členskej základne nebolo prakticky uskutočniteľné. Odsek 8 rieši dôsledky neuznášaniaschopnosti pôvodne zvolanej schôdze zavedením inštitútu náhradnej členskej schôdze, ktorá sa musí konať do troch týždňov, musí zachovať pôvodný program a je uznášaniaschopná bez ohľadu na inak vyžadované kvórum podľa § 238 ods. 3, pričom rovnaký mechanizmus sa použije aj pri čiastkových schôdzach a schôdzach delegátov.
 
+**Žiadosť o zvolanie schôdze.** Hoci o schôdzu žiadali štyria z piatich členov, krajský súd v zákone ani v stanovách družstva nenašiel oprávnenie týchto členov zvolať ju sami. Podľa skúmaných stanov mal schôdzu zvolať predseda písomnou pozvánkou s navrhovaným programom (bod 36).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 19. 3. 2019, [16Cob/106/2018](https://obcan.justice.sk/content/public/item/98e6e673-82ab-4e71-bdc8-a8608ecbba02), ECLI:SK:KSTN:2019:3514204006.3.*
+
 ### § 240
 
 **Doslovné znenie:**
@@ -496,6 +504,14 @@ Ustanovenie zakotvuje súdny prieskum uznesení členskej schôdze ako poistku z
   > „Preto dovolací súd konštatuje, že medzi družstvom a členmi družstva, ktorí žalobu podľa § 242 Obchodného zákonníka nepodali, sa nejedná o nerozlučné spoločenstvo, ako to predpokladá ustanovenie § 77 v spojení s § 84 C.s.p.“
 - *NS SR* [3Obdo/20/2017](https://www.nsud.sk/data/att/6e3/649741.e68e1e.pdf) — 30. 5. 2017, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Obdo-20-2017.md)
   > „Dovolací súd považuje v tejto súvislosti za potrebné uviesť, že žalobou podľa § 242 Obchodného zákonníka nemožno napádať iba prijímanie uznesení členskej schôdze ako procesný postup, ako to mylne uvádza žalobca v dovolaní, ale aj či je obsah týchto uznesení, ktorý môže byť premietnutý do jednotlivých právnych úkonov (napr. zmena stanov družstva), v súlade s právnymi predpismi alebo stanovami družstva.“
+
+**Určitosť námietky člena.** Okresný súd považoval uplatnenie námietky za hmotnoprávny predpoklad žaloby. Skúmal jej včasnosť aj to, či sa dá rozpoznať napadnuté uznesenie. Preskúmanie obmedzil na dôvody, ktorých sa člen dovolával (body 34 až 36).
+
+*Okresný súd Nové Mesto nad Váhom, rozsudok zo dňa 11. 10. 2017, [8Cb/79/2014](https://obcan.justice.sk/content/public/item/d01cd458-633e-4420-a7de-d4b05a17ed57), ECLI:SK:OSNM:2017:3514204006.10.*
+
+**Postavenie nových členov predstavenstva.** Pri posudzovaní, kto konal za družstvo, najvyšší súd vychádzal z platnosti uznesení členskej schôdze až do vyslovenia ich neplatnosti súdom. Nezistil dôvod spochybniť oprávnenie nových štatutárnych zástupcov konať za družstvo (bod 16).
+
+*Najvyšší súd SR, uznesenie zo dňa 13. 12. 2019, [1Obdo/73/2018](https://obcan.justice.sk/content/public/item/562d2c01-ecac-45c0-8673-9ae51678269c), ECLI:SK:NSSR:2019:1213205892.1.*
 
 ### § 243
 
@@ -749,6 +765,14 @@ Ustanovenie upravuje osobitosti likvidácie družstva, najmä otázku ustanoveni
 
 Toto záverečné ustanovenie hlavy o družstve zakotvuje subsidiárnu použiteľnosť všeobecných ustanovení o obchodných spoločnostiach (obsiahnutých v prvom diele prvej hlavy druhej časti zákona) na všetky otázky, ktoré osobitná úprava družstva sama neupravuje. Ide o štandardnú legislatívnu techniku zabraňujúcu vzniku medzier v právnej úprave – hoci je družstvo svojou povahou odlišné od obchodných spoločností (predovšetkým svojím otvoreným, na osobe člena, nie na kapitálovej účasti založeným charakterom), zdieľa s nimi mnohé spoločné inštitúty a princípy, ako sú napríklad všeobecné otázky vzniku a zániku obchodných spoločností, zápisu do obchodného registra alebo neplatnosti spoločnosti, ktoré sa preto na družstvo použijú primerane, teda s nevyhnutnými úpravami zohľadňujúcimi jeho špecifickú právnu formu, vždy keď hlava o družstve neobsahuje vlastnú, osobitnú úpravu danej otázky.
 
+**Hranice odkazu na úpravu spoločností.** Podľa najvyššieho súdu odkaz na všeobecnú úpravu obchodných spoločností nezahŕňal § 131 ods. 5. V spore o neplatnosť uznesení členskej schôdze preto z tohto odkazu nevyvodil záväznosť rozsudku voči všetkým členom družstva (body 6 a 6.1).
+
+*Najvyšší súd SR, uznesenie zo dňa 30. 3. 2020, [3Obdo/2/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=127030), ECLI:SK:NSSR:2020:3514204006.2.*
+
+**Rozsah primeraného použitia.** Ústavný súd považoval za presvedčivé vysvetlenie najvyššieho súdu, že ustanovenia § 131 ods. 5 a § 183 nespadajú do rozsahu všeobecných ustanovení, na ktoré odkazoval § 260. Záväznosť rozsudku pre intervenientku tak zo skúmanej úpravy nevyplývala (bod 26).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 4. 2020, [II. ÚS 151/2020](https://www.ustavnysud.sk/docDownload/06f586c0-5b29-42e6-9572-dae549eb9554).*
+
 ## Tretia časť – Obchodné záväzkové vzťahy
 
 ## Hlava I – Všeobecné ustanovenia
@@ -813,6 +837,10 @@ Ustanovenie otvára tretiu časť zákona venovanú obchodným záväzkovým vz�
   > „Vychádzajúc zo všetkých vyššie uvedených skutočností tak Najvyšší súd SR dospel k záveru, že na predmetný právny vzťah nemožno aplikovať ustanovenia Obchodného zákonníka, keďže sa nejedná o relatívny ani absolútny obchodný záväzkový vzťah.“
 - *NS SR* [3Cdo/98/2024](https://obcan.justice.sk/content/public/item/e7c8cc46-c0eb-44cb-8271-6b04c659d3e6) — 18. 11. 2025, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-98-2024.md)
   > „Odvolací súd preto dospel k správnemu záveru, že „Na strane jedného účastníka záväzkového vzťahu, ktorý je predmetom tohto konania, v zmysle § 261 ods. 2 Obchodného zákonníka vystupovala právnická osoba zriadená zákonom ako verejnoprávna inštitúcia, ktorej cieľom pri uzatvorení nájomnej zmluvy bolo zabezpečiť verejné potreby, a na druhej strane vystupoval žalovaný ako podnikateľ (živnostník) pri jeho podnikateľskej činnosti. Podľa názoru odvolacieho súdu teda boli naplnené podmienky pre posúdenie záväzkového vzťahu vyplývajúceho z uzatvorenej nájomnej zmluvy v súlade s ustanovením § 261 ods. 2 Obchodného zákonníka.“
+
+**Povaha pôvodného vzťahu.** Pri hodnotení odôvodnenia o premlčaní ústavný súd vychádzal zo vzťahu medzi úpadcom a pôvodným veriteľom. Vznikol pri podnikaní oboch, preto mal krajský súd pri skúmaní uznania záväzku zohľadniť obchodnoprávnu úpravu (bod 14).
+
+*Ústavný súd SR, nález zo dňa 11. 9. 2014, [II. ÚS 409/2013](https://www.ustavnysud.sk/docDownload/d1c46d43-1049-4fc6-8847-ba07e8a1a984).*
 
 ### § 262
 

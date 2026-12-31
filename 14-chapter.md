@@ -281,6 +281,10 @@ Ustanovenie stanovuje povinnosť obchodného zástupcu obdobnú tej, ktorú § 6
 
 Ustanovenie upravuje nárok obchodného zástupcu na províziu ako odmenu za jeho činnosť. Základom je dojednaná provízia, subsidiárne provízia zodpovedajúca zvyklostiam v odbore podľa miesta výkonu činnosti s prihliadnutím na druh obchodu – zákon výslovne objasňuje, že pod pojem provízia spadá aj odmeňovanie závislé od počtu alebo úrovne (objemu) uskutočnených obchodov, čo je bežný model odmeňovania v praxi obchodného zastúpenia. Odsek 2 upravuje osud nákladov spojených s činnosťou zástupcu obdobne ako pri sprostredkovaní – patria mu popri provízii len ak to bolo dojednané, a pri pochybnostiach len vtedy, keď mu vznikol nárok na províziu z obchodu, ktorého sa náklady týkajú, čím sa viaže ich úhrada na úspešnosť konkrétneho obchodu. Odsek 3 vylučuje vznik nároku na províziu aj na dohodnuté náklady v prípade konfliktu záujmov – ak zástupca bol pri uzavieraní konkrétneho obchodu súčasne činný ako obchodný zástupca alebo sprostredkovateľ pre druhú zmluvnú stranu (teda pre osobu, s ktorou zastúpený obchod uzavrel) – toto pravidlo chráni zastúpeného pred situáciou, keď by zástupca profitoval z oboch strán tej istej transakcie na úkor svojej lojality.
 
+**Preukázanie jednotlivých provízií.** Krajský súd pri chýbajúcich poistných zmluvách skúmal, či ich nahradil iný relevantný dôkaz. Bez takého podkladu sa nedalo overiť, kto obchod uzavrel, z akého poistného a za ktoré obdobie sa mala odmena počítať ani to, či išlo o prvú alebo následnú províziu (body 113 a 119).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 23. 2. 2021, [16Cob/80/2019](https://obcan.justice.sk/content/public/item/15142061-34a4-41fd-9efe-fea57715b0ad), ECLI:SK:KSTN:2021:3108203288.2.*
+
 ### § 659a
 
 **Doslovné znenie:**
@@ -292,6 +296,10 @@ Ustanovenie upravuje nárok obchodného zástupcu na províziu ako odmenu za jeh
 > b) obchod sa uzatvoril s treťou osobou, ktorú ešte pred uzavretím obchodu získal na účel uskutočňovania obchodov tohto druhu.
 
 Ustanovenie špecifikuje dva samostatné skutkové základy, na základe ktorých vzniká obchodnému zástupcovi nárok na províziu za obchody uzatvorené počas trvania zmluvného vzťahu. Prvým je klasická príčinná súvislosť medzi činnosťou zástupcu a uzatvorením konkrétneho obchodu (písmeno a). Druhým, samostatným základom je situácia, keď obchod bol síce uzatvorený bez priamej, bezprostrednej súčinnosti zástupcu pri tejto konkrétnej transakcii, ale bol uzatvorený s treťou osobou, ktorú zástupca už predtým získal ako zákazníka práve na účel uskutočňovania obchodov daného druhu (písmeno b) – ide o uznanie hodnoty, ktorú zástupca vytvoril vybudovaním a udržiavaním zákazníckeho vzťahu, aj keď sa na jednotlivej neskoršej transakcii s daným zákazníkom už priamo nepodieľal. Toto ustanovenie tak chráni zástupcu pred stratou provízie len preto, že zastúpený s „jeho“ zákazníkom neskôr uzavrel ďalší obchod bez formálneho zapojenia zástupcu do tejto konkrétnej transakcie.
+
+**Provízie za obchody počas zastúpenia.** Nárok sa posudzoval po jednotlivých poistných zmluvách. Pri nezmenenom okruhu klientov a zmlúv sa sumy v postupne predkladaných tabuľkách líšili. Žalobkyňa nevysvetlila rozdiely ani v odvolaní a súd nepovažoval použitú sadzbu za preukázanú (body 113, 121 a 123).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 23. 2. 2021, [16Cob/80/2019](https://obcan.justice.sk/content/public/item/15142061-34a4-41fd-9efe-fea57715b0ad), ECLI:SK:KSTN:2021:3108203288.2.*
 
 ### § 659b
 
@@ -423,6 +431,14 @@ Ustanovenie komplexne upravuje zmluvu o obchodnom zastúpení na dobu neurčitú
 
 Ustanovenie priznáva obchodnému zástupcovi samostatné právo na náhradu škody vzniknutej v dôsledku skončenia zmluvného vzťahu so zastúpeným, a to v dvoch konkrétne vymedzených prípadoch. Prvým je situácia, keď zástupcovi napriek tomu, že svojou činnosťou vykonávanou v súlade so štandardom odbornej starostlivosti a dobrej viery podľa § 655 ods. 1 priniesol zastúpenému podstatné výhody, nebola vyplatená provízia, ktorá mu z tejto činnosti patrí. Druhým je situácia neuhradenia nákladov, na ktoré mal zástupca nárok podľa § 659 ods. 2. Toto ustanovenie tak dopĺňa štandardné nároky zástupcu (na províziu, na úhradu nákladov) o osobitný, škodovo koncipovaný nárok viazaný priamo na okolnosť skončenia zmluvy, čím posilňuje jeho postavenie práve v citlivej fáze ukončovania dlhodobej spolupráce, keď je riziko neuspokojenia jeho nárokov typicky najvyššie.
 
+**Výhoda pre zastúpeného po výpovedi.** Okresný súd nezistil, že žalobkyni patrili nevyplatené provízie ani že jej činnosť priniesla žalovanému po doručení výpovede podstatné výhody. Pri hodnotení následkov skončenia spolupráce zohľadnil, komu zostala správa klientov.
+
+*Okresný súd Trenčín, rozsudok zo dňa 18. 1. 2019, [36Cb/49/2008](https://obcan.justice.sk/content/public/item/cee892c8-3141-40ce-b17c-a29b7b575d04), ECLI:SK:OSTN:2019:3108203288.27.*
+
+**Škoda odvodená od nevyplatených provízií.** Krajský súd vyžadoval tvrdenia a dôkazy o konkrétnych províziách aj o podstatných výhodách pre zastúpeného. Pri jednotlivých zmluvách nebolo možné spoľahlivo preskúmať výšku ani percento provízie. Potvrdil preto zamietnutie žaloby aj z titulu náhrady škody (body 125, 130 až 133 a 139).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 23. 2. 2021, [16Cob/80/2019](https://obcan.justice.sk/content/public/item/15142061-34a4-41fd-9efe-fea57715b0ad), ECLI:SK:KSTN:2021:3108203288.2.*
+
 ### § 669
 
 **Doslovné znenie:**
@@ -442,6 +458,10 @@ Ustanovenie priznáva obchodnému zástupcovi samostatné právo na náhradu šk
 > (5) Právo obchodného zástupcu na odstupné podľa odseku 1 zanikne, ak do jedného roka od skončenia zmluvy neoznámi zastúpenému, že uplatňuje svoje práva.
 
 Ustanovenie zakotvuje jeden z najvýznamnejších inštitútov ochrany obchodného zástupcu – právo na odstupné pri skončení zmluvy, ktoré kompenzuje hodnotu zákazníckej základne, ktorú zástupca pre zastúpeného vybudoval a ktorá zastúpenému aj po skončení vzťahu naďalej prináša výhody. Odsek 1 stanovuje dve kumulatívne podmienky vzniku nároku: po prvé, zástupca musel pre zastúpeného získať nových zákazníkov alebo významne rozvinúť obchod s existujúcimi zákazníkmi tak, že z toho zastúpenému plynú podstatné výhody, a po druhé, priznanie odstupného musí byť vzhľadom na všetky okolnosti (najmä na províziu, o ktorú zástupca v súvislosti s týmito zákazníkmi po skončení zmluvy prichádza, ako aj na to, či bola dojednaná a použitá konkurenčná doložka podľa § 672a) spravodlivé. Odsek 2 stanovuje hornú hranicu odstupného – priemernú ročnú províziu vypočítanú z posledných piatich rokov trvania zmluvy, respektíve z celého obdobia jej trvania, ak bolo kratšie – čím zákon limituje maximálnu finančnú expozíciu zastúpeného. Odsek 3 objasňuje, že priznanie odstupného nevylučuje súbežný nárok na náhradu škody podľa § 668a, ktorý má odlišný právny základ a účel. Odsek 4 rozširuje nárok na odstupné aj na prípad skončenia zmluvy smrťou obchodného zástupcu, kedy nárok prechádza na jeho dedičov. Odsek 5 napokon stanovuje prekluzívnu ročnú lehotu od skončenia zmluvy na oznámenie uplatnenia práva na odstupné zastúpenému, po márnom uplynutí ktorej právo zaniká – ide o dôležitú procesnú disciplínu chrániacu zastúpeného pred neistotou trvajúcou neobmedzene dlho po skončení vzťahu.
+
+**Odstupné ako samostatný nárok.** Krajský súd odlíšil odstupné od provízií a náhrady škody. Zo žaloby ani z jej zmien nezistil skutkové tvrdenia a návrh, ktorými by sa žalobkyňa domáhala odstupného. Prvostupňovému súdu preto nevytkol, že sa týmto nárokom nezaoberal (body 113 a 114).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 23. 2. 2021, [16Cob/80/2019](https://obcan.justice.sk/content/public/item/15142061-34a4-41fd-9efe-fea57715b0ad), ECLI:SK:KSTN:2021:3108203288.2.*
 
 ### § 669a
 
@@ -478,6 +498,14 @@ Ustanovenie umožňuje výnimočné predčasné skončenie výhradného obchodn�
 > c) záväzok tretej osoby bol splnený až po skončení zmluvy.
 
 Ustanovenie rozširuje nárok obchodného zástupcu na províziu aj na obchody, ku ktorým dochádza (alebo sú dokončené) až po zániku jeho záväzku podľa § 668 (výpoveď zmluvy na dobu neurčitú) alebo § 670 (osobitná výpoveď výhradného zastúpenia na dobu určitú), ak sú splnené alternatívne uvedené podmienky – buď bol obchod uskutočnený predovšetkým vďaka činnosti zástupcu a v primeranej lehote po skončení zmluvy, alebo zastúpený či zástupca dostali objednávku tretej osoby (spĺňajúcu podmienky § 659a) ešte pred skončením zmluvy, alebo záväzok tretej osoby bol splnený až po skončení zmluvy, hoci obchod bol uzavretý skôr. Toto ustanovenie chráni zástupcu pred stratou provízie len z dôvodu formálneho časového nesúladu medzi jeho činnosťou (vykonávanou počas trvania zmluvy) a okamihom, keď sa výsledky tejto činnosti (uzavretie či splnenie obchodu) prejavia – uznáva sa tak ekonomická realita, že účinky sprostredkovateľskej či zastupiteľskej činnosti sa často prejavia s určitým časovým odstupom po jej skutočnom vykonaní.
+
+**Ďalšie trvanie poistných zmlúv po výpovedi.** Okresný súd odlíšil trvanie poistných zmlúv od pokračovania vzťahu klientov so zastúpeným. Klienti mu odvolali plnomocenstvá a zostali v správe žalobkyne. Za týchto okolností súd jej účasť na uzavretí a správe zmlúv nepovažoval za dostatočný podklad pre uplatnené provízie po skončení zastúpenia.
+
+*Okresný súd Trenčín, rozsudok zo dňa 18. 1. 2019, [36Cb/49/2008](https://obcan.justice.sk/content/public/item/cee892c8-3141-40ce-b17c-a29b7b575d04), ECLI:SK:OSTN:2019:3108203288.27.*
+
+**Výpovedná doba a základ provízie.** Krajský súd pri preskúmaní zamietnutia nároku na provízie po skončení záväzku zohľadnil nedostatky tvrdení a dôkazov o podmienkach vzniku provízií. Za tejto dôkaznej situácie by ďalší výklad zmluvy ani určenie plynutia výpovednej doby výsledok sporu nezmenili (body 113, 132 a 135).
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 23. 2. 2021, [16Cob/80/2019](https://obcan.justice.sk/content/public/item/15142061-34a4-41fd-9efe-fea57715b0ad), ECLI:SK:KSTN:2021:3108203288.2.*
 
 ### § 672
 

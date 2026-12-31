@@ -637,7 +637,7 @@ Ustanovenie definuje základné znaky zmluvy o úvere ako samostatného obchodno
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [2Obdo/40/2017](https://obcan.justice.sk/content/public/item/a72f19a5-e978-443c-b1c2-c810fb68e03b) — 21. 3. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2Obdo-40-2017.md)
+- *NS SR* [2Obdo/40/2017](https://obcan.justice.sk/content/public/item/a72f19a5-e978-443c-b1c2-c810fb68e03b) — 21. 3. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-40-2017.md)
   > „Dovolací súd v prvom rade poukazuje na rozhodnutie Najvyššieho Slovenskej republiky, sp. zn. ObdoV/47/2001, publikované v odbornom časopise ZSP 8/2004, podľa ktorého „§ 497 Obchodného zákonníka, ani ďalšie ustanovenia o úverovej zmluve, bližšie neupravujú spôsob, akým sa majú peňažné prostriedky dlžníkovi poskytnúť a ponechávajú v tomto účastníkom úplnú zmluvnú voľnosť. Rovnako žiadne z ustanovení zákona, ktoré upravuje úverovú zmluvu, ničím neobmedzuje účel, na ktorý by bolo možné úver poskytnúť. Žiadne zákonné ustanovenie nebráni ani tomu, aby bol úver poskytnutý na splnenie dlhu toho, komu sa poskytuje alebo tretej osoby, ktorý vznikol poskytnutím iného, predchádzajúceho úveru“.“
   >
   > „Ďalším rozhodnutím Najvyššieho súdu Slovenskej republiky zo dňa 30.05.2007, č. k. 1ObdoV/28/2005, dovolací súd konštatoval, že úver charakteru „reúveru“, nie je podľa žiadnej právnej zákonnej úpravy zakázaný, a teda neprípustný.“
@@ -695,7 +695,7 @@ Ustanovenie upravuje kľúčovú odplatnú zložku úverového vzťahu – povin
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [4Cdo/206/2020](https://www.nsud.sk/data/att/af4/503276.ef807b.pdf) — 21. 4. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-206-2020.md)
+- *NS SR* [4Cdo/206/2020](https://www.nsud.sk/data/att/af4/503276.ef807b.pdf) — 21. 4. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-206-2020.md)
   > „Z odôvodnenia vyplýva právny záver, že dohodnutie úrokov je podstatnou náležitosťou zmluvy o úvere, t. j. zmluva o úvere teda nemôže byť dohodnutá ako bezúročná (§ 497 a § 502 ods. 1 Obchodného zákonníka), a že pri spotrebiteľských úveroch je jednou z povinných náležitostí úverovej zmluvy uvedenie doby jej trvania (§ 9 ods. 2 písm. d) Zákona o spotrebiteľských úveroch), čo znamená, že zmluva o spotrebiteľskom úvere je vždy už pri svojom vzniku časovo ohraničená. V súčasnej právnej úprave týkajúcej sa právneho inštitútu úverov (vrátane spotrebiteľských úverov) explicitné stanovenie konečného okamihu povinnosti dlžníka platiť úroky z poskytnutých peňažných prostriedkov avšak absentuje; v § 502 ods. 1 prvá veta Obchodného zákonníka sa uvádza len to, že dlžník je povinný platiť veriteľovi úroky z úveru od doby poskytnutia peňažných prostriedkov. Z uvedeného dovolací súd vyvodil, že zo žiadneho ustanovenia Obchodného zákonníka, Občianskeho zákonníka či zákona o spotrebiteľských úveroch nevyplýva zákaz dohody účastníkov úverovej zmluvy o povinnosti dlžníka platiť úroky z úveru až do úplného splatenia úveru.“
   *Poznámka:* Dovolací súd tu rekapituluje a preberá právny záver uznesenia NS SR sp. zn. 5Cdo/42/2020.
 
@@ -1077,6 +1077,10 @@ Vykonanie diela
   > „Pre platné uzatvorenie zmluvy o dielo sa vyžaduje označenie zmluvných strán, dohoda zmluvných strán o predmete (určení) diela a o cene diela.“
   >
   > „Pokiaľ ide o otázku neplatnosti zmluvy o dielo pre neurčitosť dojednaného rozsahu diela, v zmysle judikatúry nie je možné považovať za označenie určitého diela v súlade s ustanovením § 536 ods. 1 Obchodného zákonníka, ak je dielo vymedzené len všeobecne (viď rozsudok Najvyššieho súdu Českej republiky z 24. júna 2013, sp. zn. 23Cdo/4262/2011). Za neurčite dojednaný predmet zmluvy o dielo naopak nemožno považovať prípad, ak je v samotnej zmluve dielo síce vymedzené všeobecne, ale v prílohách tvoriacich neoddeliteľnú súčasť zmluvy sú podrobne uvedené práce, ktoré majú byť vykonané, prípadne materiály, ktoré majú byť pri zhotovení diela použité (viď rozsudok Najvyššieho súdu Českej republiky zo 17. apríla 2013, sp. zn. 23Cdo/964/2012).“
+
+**Viaceré druhy práce.** Okresný súd našiel prvky diela vo vedení účtovníctva, kým obstaranie povolenia a zriadenie skladu priradil k prvkom príkazu. Toto rozlíšenie bolo iba krokom pri skúmaní dohody. Pre nedostatky v určení rozsahu činností napokon ocenil skutočne prijaté plnenia v režime bezdôvodného obohatenia.
+
+*Okresný súd Trenčín, rozsudok zo dňa 3. 4. 2013, [36Cb/350/2008](https://obcan.justice.sk/content/public/item/99ffe537-9dcd-41e1-a38e-318814fb73ba), ECLI:SK:OSTN:2013:3108207905.15.*
 
 ### § 537
 

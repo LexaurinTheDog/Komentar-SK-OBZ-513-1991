@@ -6,7 +6,7 @@
 | Spisová značka | 1Obo/2/2012 |
 | ECLI | ECLI:SK:NSSR:2013:9012899498.1 |
 | Dátum rozhodnutia | 22. 5. 2013 |
-| Forma | rozsudok |
+| Forma | uznesenie |
 | Plný text | [obcan.justice.sk](https://obcan.justice.sk/content/public/item/c49c2e86-f4ae-464d-a748-33739b4a7a29) |
 
 ## Citované pasáže z odôvodnenia (doslovne z miestneho zdroja)

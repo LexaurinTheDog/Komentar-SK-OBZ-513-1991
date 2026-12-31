@@ -1,5 +1,7 @@
 # NS SR 3Obdo/65/2020
 
+**Zrušené uznesenie.** Ústavný súd SR nálezom II. ÚS 350/2021 z 27. októbra 2022 (výrok 2) zrušil toto uznesenie a vec vrátil najvyššiemu súdu. Podľa bodu 35 mal súd pred odmietnutím odporu vyzvať spoločnosť na doplnenie podpisu druhého spoločne konajúceho konateľa podľa § 129 CSP. [Nález v plnom znení](https://www.ustavnysud.sk/docDownload/515d8857-3a21-42e4-9d97-c9f684b33003)
+
 | | |
 |---|---|
 | Súd | Najvyšší súd Slovenskej republiky |
